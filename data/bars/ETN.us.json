@@ -3,7 +3,7 @@
   "name": "Eaton Corporation",
   "market": "US",
   "yahooSymbol": "ETN",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15630,6 +15630,15 @@
       "close": 325.9200134277344,
       "adjClose": 325.9200134277344,
       "volume": 1323600
+    },
+    {
+      "date": "2026-11-30",
+      "open": 331.6700134277344,
+      "high": 333.95001220703125,
+      "low": 328.9700012207031,
+      "close": 330.4599914550781,
+      "adjClose": 330.4599914550781,
+      "volume": 3490100
     }
   ],
   "corporateActions": {
@@ -15750,9 +15759,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1736,
+    "barsAvailable": 1737,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-11-30",
     "gaps": 66
   }
 }

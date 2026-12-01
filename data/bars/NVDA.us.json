@@ -3,7 +3,7 @@
   "name": "Nvidia",
   "market": "US",
   "yahooSymbol": "NVDA",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15630,6 +15630,15 @@
       "close": 150.49000549316406,
       "adjClose": 150.49000549316406,
       "volume": 185759600
+    },
+    {
+      "date": "2026-11-30",
+      "open": 147.32000732421875,
+      "high": 153.47000122070312,
+      "low": 146.8800048828125,
+      "close": 152.5500030517578,
+      "adjClose": 152.5500030517578,
+      "volume": 281439000
     }
   ],
   "corporateActions": {
@@ -15759,9 +15768,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1736,
+    "barsAvailable": 1737,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-11-30",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "AstraZeneca",
   "market": "UK",
   "yahooSymbol": "AZN.L",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 13964,
       "adjClose": 13964,
       "volume": 1338953
+    },
+    {
+      "date": "2026-11-30",
+      "open": 13936,
+      "high": 14166,
+      "low": 13852.615234375,
+      "close": 13854,
+      "adjClose": 13854,
+      "volume": 3864594
+    },
+    {
+      "date": "2026-12-01",
+      "open": 14004,
+      "high": 14066,
+      "low": 13962,
+      "close": 13970,
+      "adjClose": 13970,
+      "volume": 184713
     }
   ],
   "corporateActions": {
@@ -15784,9 +15802,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "gaps": 56
   }
 }

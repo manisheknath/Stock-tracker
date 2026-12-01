@@ -3,7 +3,7 @@
   "name": "Sainsbury's",
   "market": "UK",
   "yahooSymbol": "SBRY.L",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 340.79998779296875,
       "adjClose": 340.79998779296875,
       "volume": 6228203
+    },
+    {
+      "date": "2026-11-30",
+      "open": 339.1000061035156,
+      "high": 340.70001220703125,
+      "low": 332.86700439453125,
+      "close": 332.8999938964844,
+      "adjClose": 332.8999938964844,
+      "volume": 13672753
+    },
+    {
+      "date": "2026-12-01",
+      "open": 336.70001220703125,
+      "high": 337.1000061035156,
+      "low": 334.29998779296875,
+      "close": 335.79998779296875,
+      "adjClose": 335.79998779296875,
+      "volume": 422165
     }
   ],
   "corporateActions": {
@@ -15780,9 +15798,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "gaps": 56
   }
 }

@@ -3,7 +3,7 @@
   "name": "Hermès",
   "market": "FR",
   "yahooSymbol": "RMS.PA",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -15945,6 +15945,24 @@
       "close": 1283.5,
       "adjClose": 1283.5,
       "volume": 55124
+    },
+    {
+      "date": "2026-11-30",
+      "open": 1267.5,
+      "high": 1269,
+      "low": 1250.5,
+      "close": 1269,
+      "adjClose": 1269,
+      "volume": 256086
+    },
+    {
+      "date": "2026-12-01",
+      "open": 1277,
+      "high": 1282.5,
+      "low": 1247,
+      "close": 1250,
+      "adjClose": 1250,
+      "volume": 12196
     }
   ],
   "corporateActions": {
@@ -16009,9 +16027,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1771,
+    "barsAvailable": 1773,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "gaps": 31
   }
 }

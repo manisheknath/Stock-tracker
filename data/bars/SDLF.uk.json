@@ -3,7 +3,7 @@
   "name": "Standard Life",
   "market": "UK",
   "yahooSymbol": "SDLF.L",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 895.5,
       "adjClose": 895.5,
       "volume": 1848673
+    },
+    {
+      "date": "2026-11-30",
+      "open": 904,
+      "high": 906.5,
+      "low": 873,
+      "close": 883,
+      "adjClose": 883,
+      "volume": 5149317
+    },
+    {
+      "date": "2026-12-01",
+      "open": 883.5,
+      "high": 891.5,
+      "low": 870,
+      "close": 871.5,
+      "adjClose": 871.5,
+      "volume": 474518
     }
   ],
   "corporateActions": {
@@ -15784,9 +15802,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "gaps": 56
   }
 }

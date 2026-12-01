@@ -3,7 +3,7 @@
   "name": "IMCD",
   "market": "NL",
   "yahooSymbol": "IMCD.AS",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -15945,6 +15945,24 @@
       "close": 106.6500015258789,
       "adjClose": 106.6500015258789,
       "volume": 158373
+    },
+    {
+      "date": "2026-11-30",
+      "open": 107,
+      "high": 108.05000305175781,
+      "low": 106.5999984741211,
+      "close": 108.05000305175781,
+      "adjClose": 108.05000305175781,
+      "volume": 278895
+    },
+    {
+      "date": "2026-12-01",
+      "open": 108.44999694824219,
+      "high": 108.69999694824219,
+      "low": 107.5,
+      "close": 107.80000305175781,
+      "adjClose": 107.80000305175781,
+      "volume": 6705
     }
   ],
   "corporateActions": {
@@ -15981,9 +15999,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1771,
+    "barsAvailable": 1773,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "gaps": 31
   }
 }

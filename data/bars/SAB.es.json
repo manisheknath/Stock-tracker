@@ -3,7 +3,7 @@
   "name": "Banco Sabadell",
   "market": "ES",
   "yahooSymbol": "SAB.MC",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -15927,6 +15927,24 @@
       "close": 3.561000108718872,
       "adjClose": 3.561000108718872,
       "volume": 11879094
+    },
+    {
+      "date": "2026-11-30",
+      "open": 3.619999885559082,
+      "high": 3.6659998893737793,
+      "low": 3.552000045776367,
+      "close": 3.556999921798706,
+      "adjClose": 3.556999921798706,
+      "volume": 62296843
+    },
+    {
+      "date": "2026-12-01",
+      "open": 3.5950000286102295,
+      "high": 3.6080000400543213,
+      "low": 3.572000026702881,
+      "close": 3.5829999446868896,
+      "adjClose": 3.5829999446868896,
+      "volume": 1667477
     }
   ],
   "corporateActions": {
@@ -15979,9 +15997,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1769,
+    "barsAvailable": 1771,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "gaps": 33
   }
 }

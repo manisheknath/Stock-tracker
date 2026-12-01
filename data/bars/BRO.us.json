@@ -3,7 +3,7 @@
   "name": "Brown & Brown",
   "market": "US",
   "yahooSymbol": "BRO",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15630,6 +15630,15 @@
       "close": 78.37999725341797,
       "adjClose": 78.37999725341797,
       "volume": 1241700
+    },
+    {
+      "date": "2026-11-30",
+      "open": 77.93000030517578,
+      "high": 78.27999877929688,
+      "low": 76.27999877929688,
+      "close": 76.70999908447266,
+      "adjClose": 76.70999908447266,
+      "volume": 3346600
     }
   ],
   "corporateActions": {
@@ -15750,9 +15759,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1736,
+    "barsAvailable": 1737,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-11-30",
     "gaps": 66
   }
 }

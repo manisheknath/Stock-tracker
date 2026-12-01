@@ -3,7 +3,7 @@
   "name": "McCormick & Company",
   "market": "US",
   "yahooSymbol": "MKC",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15630,6 +15630,15 @@
       "close": 49.65999984741211,
       "adjClose": 49.65999984741211,
       "volume": 2938600
+    },
+    {
+      "date": "2026-11-30",
+      "open": 49.16999816894531,
+      "high": 49.45000076293945,
+      "low": 47.52000045776367,
+      "close": 48.13999938964844,
+      "adjClose": 48.13999938964844,
+      "volume": 27356100
     }
   ],
   "corporateActions": {
@@ -15753,9 +15762,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1736,
+    "barsAvailable": 1737,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-11-30",
     "gaps": 66
   }
 }

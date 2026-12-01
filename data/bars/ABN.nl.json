@@ -3,7 +3,7 @@
   "name": "ABN AMRO",
   "market": "NL",
   "yahooSymbol": "ABN.AS",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -15945,6 +15945,24 @@
       "close": 38.47999954223633,
       "adjClose": 38.47999954223633,
       "volume": 1388052
+    },
+    {
+      "date": "2026-11-30",
+      "open": 38.939998626708984,
+      "high": 39.20000076293945,
+      "low": 38.59000015258789,
+      "close": 38.75,
+      "adjClose": 38.75,
+      "volume": 6449644
+    },
+    {
+      "date": "2026-12-01",
+      "open": 39.18000030517578,
+      "high": 39.36000061035156,
+      "low": 39.060001373291016,
+      "close": 39.33000183105469,
+      "adjClose": 39.33000183105469,
+      "volume": 264301
     }
   ],
   "corporateActions": {
@@ -15997,9 +16015,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1771,
+    "barsAvailable": 1773,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "gaps": 31
   }
 }

@@ -3,7 +3,7 @@
   "name": "Henry Schein",
   "market": "US",
   "yahooSymbol": "HSIC",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15630,6 +15630,15 @@
       "close": 89.25,
       "adjClose": 89.25,
       "volume": 827600
+    },
+    {
+      "date": "2026-11-30",
+      "open": 89.16000366210938,
+      "high": 89.41999816894531,
+      "low": 85.79000091552734,
+      "close": 85.87999725341797,
+      "adjClose": 85.87999725341797,
+      "volume": 2195000
     }
   ],
   "corporateActions": {
@@ -15637,9 +15646,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1736,
+    "barsAvailable": 1737,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-11-30",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Zalando",
   "market": "DE",
   "yahooSymbol": "ZAL.DE",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15855,6 +15855,24 @@
       "close": 29.829999923706055,
       "adjClose": 29.829999923706055,
       "volume": 1092409
+    },
+    {
+      "date": "2026-11-30",
+      "open": 29.700000762939453,
+      "high": 29.979999542236328,
+      "low": 29.1299991607666,
+      "close": 29.270000457763672,
+      "adjClose": 29.270000457763672,
+      "volume": 2272395
+    },
+    {
+      "date": "2026-12-01",
+      "open": 29.110000610351562,
+      "high": 29.270000457763672,
+      "low": 28.700000762939453,
+      "close": 29.100000381469727,
+      "adjClose": 29.100000381469727,
+      "volume": 194092
     }
   ],
   "corporateActions": {
@@ -15862,9 +15880,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1761,
+    "barsAvailable": 1763,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-12-01",
     "gaps": 41
   }
 }

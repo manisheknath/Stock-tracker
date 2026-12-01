@@ -3,7 +3,7 @@
   "name": "Ford Motor Company",
   "market": "US",
   "yahooSymbol": "F",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15630,6 +15630,15 @@
       "close": 12.329999923706055,
       "adjClose": 12.329999923706055,
       "volume": 20332200
+    },
+    {
+      "date": "2026-11-30",
+      "open": 12.319999694824219,
+      "high": 12.359999656677246,
+      "low": 12.100000381469727,
+      "close": 12.3100004196167,
+      "adjClose": 12.3100004196167,
+      "volume": 75890300
     }
   ],
   "corporateActions": {
@@ -15726,9 +15735,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1736,
+    "barsAvailable": 1737,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-11-30",
     "gaps": 66
   }
 }

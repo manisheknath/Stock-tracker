@@ -3,7 +3,7 @@
   "name": "Fifth Third Bancorp",
   "market": "US",
   "yahooSymbol": "FITB",
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15630,6 +15630,15 @@
       "close": 52.06999969482422,
       "adjClose": 52.06999969482422,
       "volume": 2129600
+    },
+    {
+      "date": "2026-11-30",
+      "open": 52.29999923706055,
+      "high": 52.29999923706055,
+      "low": 51.349998474121094,
+      "close": 51.36000061035156,
+      "adjClose": 51.36000061035156,
+      "volume": 8972400
     }
   ],
   "corporateActions": {
@@ -15746,9 +15755,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1736,
+    "barsAvailable": 1737,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-27",
+    "lastDate": "2026-11-30",
     "gaps": 66
   }
 }
