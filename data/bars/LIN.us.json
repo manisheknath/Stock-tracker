@@ -3,7 +3,7 @@
   "name": "Linde plc",
   "market": "US",
   "yahooSymbol": "LIN",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 530.3400268554688,
       "adjClose": 530.3400268554688,
       "volume": 3500000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 528.969970703125,
+      "high": 530.1699829101562,
+      "low": 519.6099853515625,
+      "close": 523.75,
+      "adjClose": 523.75,
+      "volume": 2814700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 522.9600219726562,
+      "high": 524.3099975585938,
+      "low": 518.5850219726562,
+      "close": 520.8099975585938,
+      "adjClose": 520.8099975585938,
+      "volume": 633144
     }
   ],
   "corporateActions": {
@@ -15755,9 +15773,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

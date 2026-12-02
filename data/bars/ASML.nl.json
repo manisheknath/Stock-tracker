@@ -3,7 +3,7 @@
   "name": "ASML Holding",
   "market": "NL",
   "yahooSymbol": "ASML.AS",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -15958,11 +15958,20 @@
     {
       "date": "2026-12-01",
       "open": 1222,
-      "high": 1222.199951171875,
-      "low": 1205.199951171875,
-      "close": 1214,
-      "adjClose": 1214,
-      "volume": 124696
+      "high": 1230,
+      "low": 1190,
+      "close": 1216.199951171875,
+      "adjClose": 1216.199951171875,
+      "volume": 774471
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1209,
+      "high": 1218.5999755859375,
+      "low": 1187.5999755859375,
+      "close": 1207.5999755859375,
+      "adjClose": 1207.5999755859375,
+      "volume": 582187
     }
   ],
   "corporateActions": {
@@ -16063,9 +16072,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1773,
+    "barsAvailable": 1774,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 31
   }
 }

@@ -3,7 +3,7 @@
   "name": "Casey's",
   "market": "US",
   "yahooSymbol": "CASY",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 687.0700073242188,
       "adjClose": 687.0700073242188,
       "volume": 684800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 683.530029296875,
+      "high": 702.47998046875,
+      "low": 683.530029296875,
+      "close": 691.5499877929688,
+      "adjClose": 691.5499877929688,
+      "volume": 438800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 693.6500244140625,
+      "high": 703.760009765625,
+      "low": 692,
+      "close": 703.3099975585938,
+      "adjClose": 703.3099975585938,
+      "volume": 59349
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

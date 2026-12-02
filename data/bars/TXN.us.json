@@ -3,7 +3,7 @@
   "name": "Texas Instruments",
   "market": "US",
   "yahooSymbol": "TXN",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 284.44000244140625,
       "adjClose": 284.44000244140625,
       "volume": 9651300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 290.6000061035156,
+      "high": 296.6300048828125,
+      "low": 288.1099853515625,
+      "close": 295,
+      "adjClose": 295,
+      "volume": 7776100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 292.6600036621094,
+      "high": 292.6600036621094,
+      "low": 283.9049987792969,
+      "close": 287.0299987792969,
+      "adjClose": 287.0299987792969,
+      "volume": 1737800
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Tata Capital",
   "market": "IN",
   "yahooSymbol": "TATACAP.NS",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -2525,7 +2525,16 @@
       "low": 336.79998779296875,
       "close": 341.8999938964844,
       "adjClose": 341.8999938964844,
-      "volume": 2194640
+      "volume": 2194647
+    },
+    {
+      "date": "2026-12-02",
+      "open": 340.79998779296875,
+      "high": 346.8999938964844,
+      "low": 338.1000061035156,
+      "close": 341,
+      "adjClose": 341,
+      "volume": 2181325
     }
   ],
   "corporateActions": {
@@ -2538,9 +2547,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 280,
+    "barsAvailable": 281,
     "firstDate": "2025-10-13",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 17
   }
 }

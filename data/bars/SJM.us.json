@@ -3,7 +3,7 @@
   "name": "J.M. Smucker Company (The)",
   "market": "US",
   "yahooSymbol": "SJM",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 130.4600067138672,
       "adjClose": 130.4600067138672,
       "volume": 2407600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 130.10000610351562,
+      "high": 131.1699981689453,
+      "low": 127.12000274658203,
+      "close": 129.05999755859375,
+      "adjClose": 129.05999755859375,
+      "volume": 1566300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 130.11000061035156,
+      "high": 131.71800231933594,
+      "low": 129.58999633789062,
+      "close": 131.57000732421875,
+      "adjClose": 131.57000732421875,
+      "volume": 346850
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

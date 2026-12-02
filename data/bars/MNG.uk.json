@@ -3,7 +3,7 @@
   "name": "M&G",
   "market": "UK",
   "yahooSymbol": "MNG.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15734,10 +15734,19 @@
       "date": "2026-12-01",
       "open": 323.1000061035156,
       "high": 325.5,
-      "low": 321.29998779296875,
-      "close": 322.29998779296875,
-      "adjClose": 322.29998779296875,
-      "volume": 401732
+      "low": 320.8999938964844,
+      "close": 322.20001220703125,
+      "adjClose": 322.20001220703125,
+      "volume": 5114680
+    },
+    {
+      "date": "2026-12-02",
+      "open": 324,
+      "high": 325.8999938964844,
+      "low": 319.3999938964844,
+      "close": 324.1000061035156,
+      "adjClose": 324.1000061035156,
+      "volume": 3463402
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

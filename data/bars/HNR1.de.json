@@ -3,7 +3,7 @@
   "name": "Hannover Re",
   "market": "DE",
   "yahooSymbol": "HNR1.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15868,11 +15868,20 @@
     {
       "date": "2026-12-01",
       "open": 297.79998779296875,
-      "high": 298,
+      "high": 298.3999938964844,
       "low": 296.3999938964844,
-      "close": 297.3999938964844,
-      "adjClose": 297.3999938964844,
-      "volume": 11363
+      "close": 296.6000061035156,
+      "adjClose": 296.6000061035156,
+      "volume": 135171
+    },
+    {
+      "date": "2026-12-02",
+      "open": 294.6000061035156,
+      "high": 296.3999938964844,
+      "low": 291.20001220703125,
+      "close": 295.20001220703125,
+      "adjClose": 295.20001220703125,
+      "volume": 157269
     }
   ],
   "corporateActions": {
@@ -15909,9 +15918,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

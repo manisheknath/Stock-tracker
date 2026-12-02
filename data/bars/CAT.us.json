@@ -3,7 +3,7 @@
   "name": "Caterpillar Inc.",
   "market": "US",
   "yahooSymbol": "CAT",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 572.280029296875,
       "adjClose": 572.280029296875,
       "volume": 6467700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 583.6099853515625,
+      "high": 593.1099853515625,
+      "low": 581.77001953125,
+      "close": 590.010009765625,
+      "adjClose": 590.010009765625,
+      "volume": 3053700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 586,
+      "high": 602.0075073242188,
+      "low": 586,
+      "close": 593.9500122070312,
+      "adjClose": 593.9500122070312,
+      "volume": 901336
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

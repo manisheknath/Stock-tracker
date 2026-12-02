@@ -3,7 +3,7 @@
   "name": "C.H. Robinson",
   "market": "US",
   "yahooSymbol": "CHRW",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 143.67999267578125,
       "adjClose": 143.67999267578125,
       "volume": 3372900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 147.05999755859375,
+      "high": 147.05999755859375,
+      "low": 141,
+      "close": 145.47999572753906,
+      "adjClose": 145.47999572753906,
+      "volume": 2042400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 146.8000030517578,
+      "high": 146.88999938964844,
+      "low": 142.80999755859375,
+      "close": 144.97999572753906,
+      "adjClose": 144.97999572753906,
+      "volume": 567135
     }
   ],
   "corporateActions": {
@@ -15755,9 +15773,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

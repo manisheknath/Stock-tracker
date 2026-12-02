@@ -3,7 +3,7 @@
   "name": "Meta Platforms",
   "market": "US",
   "yahooSymbol": "META",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15638,7 +15638,25 @@
       "low": 621.7999877929688,
       "close": 633.469970703125,
       "adjClose": 633.469970703125,
-      "volume": 19341800
+      "volume": 19381400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 633.8499755859375,
+      "high": 652.5499877929688,
+      "low": 631.7899780273438,
+      "close": 647.969970703125,
+      "adjClose": 647.969970703125,
+      "volume": 14896900
+    },
+    {
+      "date": "2026-12-02",
+      "open": 651.3800048828125,
+      "high": 655.75,
+      "low": 637.7069702148438,
+      "close": 645.1699829101562,
+      "adjClose": 645.1699829101562,
+      "volume": 4653114
     }
   ],
   "corporateActions": {
@@ -15691,9 +15709,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

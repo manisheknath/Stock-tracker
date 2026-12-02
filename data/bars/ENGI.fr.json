@@ -3,7 +3,7 @@
   "name": "Engie",
   "market": "FR",
   "yahooSymbol": "ENGI.PA",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -15960,9 +15960,18 @@
       "open": 25.450000762939453,
       "high": 25.780000686645508,
       "low": 25.450000762939453,
-      "close": 25.729999542236328,
-      "adjClose": 25.729999542236328,
-      "volume": 429946
+      "close": 25.5,
+      "adjClose": 25.5,
+      "volume": 3864166
+    },
+    {
+      "date": "2026-12-02",
+      "open": 25.540000915527344,
+      "high": 26.43000030517578,
+      "low": 25.540000915527344,
+      "close": 26.309999465942383,
+      "adjClose": 26.309999465942383,
+      "volume": 4838148
     }
   ],
   "corporateActions": {
@@ -15995,9 +16004,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1773,
+    "barsAvailable": 1774,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 31
   }
 }

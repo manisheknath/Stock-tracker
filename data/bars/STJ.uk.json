@@ -3,7 +3,7 @@
   "name": "St. James's Place",
   "market": "UK",
   "yahooSymbol": "STJ.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15734,10 +15734,19 @@
       "date": "2026-12-01",
       "open": 1062.5,
       "high": 1077,
-      "low": 1041,
-      "close": 1041,
-      "adjClose": 1041,
-      "volume": 214268
+      "low": 1029,
+      "close": 1035,
+      "adjClose": 1035,
+      "volume": 3368943
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1030,
+      "high": 1058,
+      "low": 1019.5,
+      "close": 1047,
+      "adjClose": 1047,
+      "volume": 1857325
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

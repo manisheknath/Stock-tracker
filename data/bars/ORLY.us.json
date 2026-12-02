@@ -3,7 +3,7 @@
   "name": "O'Reilly Automotive",
   "market": "US",
   "yahooSymbol": "ORLY",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 94.5999984741211,
       "adjClose": 94.5999984741211,
       "volume": 11221800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 93.38999938964844,
+      "high": 94.51000213623047,
+      "low": 92.48999786376953,
+      "close": 92.6500015258789,
+      "adjClose": 92.6500015258789,
+      "volume": 6625500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 93.06999969482422,
+      "high": 94.06999969482422,
+      "low": 92.90499877929688,
+      "close": 93.23999786376953,
+      "adjClose": 93.23999786376953,
+      "volume": 1677819
     }
   ],
   "corporateActions": {
@@ -15653,9 +15671,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

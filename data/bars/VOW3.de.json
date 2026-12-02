@@ -3,7 +3,7 @@
   "name": "Volkswagen Group",
   "market": "DE",
   "yahooSymbol": "VOW3.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15869,10 +15869,19 @@
       "date": "2026-12-01",
       "open": 69.5999984741211,
       "high": 69.83999633789062,
-      "low": 68.45999908447266,
-      "close": 68.63999938964844,
-      "adjClose": 68.63999938964844,
-      "volume": 103677
+      "low": 67.54000091552734,
+      "close": 68.05999755859375,
+      "adjClose": 68.05999755859375,
+      "volume": 959093
+    },
+    {
+      "date": "2026-12-02",
+      "open": 67.08000183105469,
+      "high": 67.62000274658203,
+      "low": 66.04000091552734,
+      "close": 66.12000274658203,
+      "adjClose": 66.12000274658203,
+      "volume": 1184681
     }
   ],
   "corporateActions": {
@@ -15913,9 +15922,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

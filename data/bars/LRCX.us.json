@@ -3,7 +3,7 @@
   "name": "Lam Research",
   "market": "US",
   "yahooSymbol": "LRCX",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 198.0800018310547,
       "adjClose": 198.0800018310547,
       "volume": 18464000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 202.3699951171875,
+      "high": 208.4199981689453,
+      "low": 198.7899932861328,
+      "close": 207.13999938964844,
+      "adjClose": 207.13999938964844,
+      "volume": 11029300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 201.53500366210938,
+      "high": 203.09500122070312,
+      "low": 195.37130737304688,
+      "close": 201.36000061035156,
+      "adjClose": 201.36000061035156,
+      "volume": 3568973
     }
   ],
   "corporateActions": {
@@ -15762,9 +15780,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Viatris",
   "market": "US",
   "yahooSymbol": "VTRS",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 20.239999771118164,
       "adjClose": 20.239999771118164,
       "volume": 17622300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 20.299999237060547,
+      "high": 20.440000534057617,
+      "low": 19.399999618530273,
+      "close": 19.43000030517578,
+      "adjClose": 19.43000030517578,
+      "volume": 10639800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 19.549999237060547,
+      "high": 20.190000534057617,
+      "low": 19.549999237060547,
+      "close": 19.940000534057617,
+      "adjClose": 19.940000534057617,
+      "volume": 3161785
     }
   ],
   "corporateActions": {
@@ -15739,9 +15757,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Archer Daniels Midland",
   "market": "US",
   "yahooSymbol": "ADM",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 67,
       "adjClose": 67,
       "volume": 4365300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 67.58000183105469,
+      "high": 69.12000274658203,
+      "low": 67.47000122070312,
+      "close": 67.86000061035156,
+      "adjClose": 67.86000061035156,
+      "volume": 3780400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 68.31999969482422,
+      "high": 68.86000061035156,
+      "low": 68.0999984741211,
+      "close": 68.25,
+      "adjClose": 68.25,
+      "volume": 452722
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

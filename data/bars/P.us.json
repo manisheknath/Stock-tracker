@@ -3,7 +3,7 @@
   "name": "Everpure",
   "market": "US",
   "yahooSymbol": "P",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 106.1500015258789,
       "adjClose": 106.1500015258789,
       "volume": 5189800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 107.85800170898438,
+      "high": 111.79000091552734,
+      "low": 106.11000061035156,
+      "close": 111.48999786376953,
+      "adjClose": 111.48999786376953,
+      "volume": 2817400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 109.8499984741211,
+      "high": 112.17900085449219,
+      "low": 108.66960144042969,
+      "close": 110.58380126953125,
+      "adjClose": 110.58380126953125,
+      "volume": 831142
     }
   ],
   "corporateActions": {
@@ -15646,9 +15664,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

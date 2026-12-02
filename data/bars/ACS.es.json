@@ -3,7 +3,7 @@
   "name": "ACS",
   "market": "ES",
   "yahooSymbol": "ACS.MC",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -15940,11 +15940,20 @@
     {
       "date": "2026-12-01",
       "open": 85.0999984741211,
-      "high": 85.1500015258789,
+      "high": 86.19999694824219,
       "low": 84.44999694824219,
-      "close": 84.8499984741211,
-      "adjClose": 84.8499984741211,
-      "volume": 54247
+      "close": 86.19999694824219,
+      "adjClose": 86.19999694824219,
+      "volume": 419687
+    },
+    {
+      "date": "2026-12-02",
+      "open": 86,
+      "high": 87.55000305175781,
+      "low": 85.80000305175781,
+      "close": 87.19999694824219,
+      "adjClose": 87.19999694824219,
+      "volume": 329046
     }
   ],
   "corporateActions": {
@@ -16017,9 +16026,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1771,
+    "barsAvailable": 1772,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 33
   }
 }

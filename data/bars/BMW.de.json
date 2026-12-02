@@ -3,7 +3,7 @@
   "name": "BMW",
   "market": "DE",
   "yahooSymbol": "BMW.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15869,10 +15869,19 @@
       "date": "2026-12-01",
       "open": 59.02000045776367,
       "high": 59.119998931884766,
-      "low": 57.84000015258789,
-      "close": 58,
-      "adjClose": 58,
-      "volume": 95484
+      "low": 57.79999923706055,
+      "close": 58.18000030517578,
+      "adjClose": 58.18000030517578,
+      "volume": 1586940
+    },
+    {
+      "date": "2026-12-02",
+      "open": 57.439998626708984,
+      "high": 58.720001220703125,
+      "low": 57.2599983215332,
+      "close": 57.79999923706055,
+      "adjClose": 57.79999923706055,
+      "volume": 1005195
     }
   ],
   "corporateActions": {
@@ -15909,9 +15918,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

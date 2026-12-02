@@ -3,7 +3,7 @@
   "name": "Deutsche Post",
   "market": "DE",
   "yahooSymbol": "DHL.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15868,11 +15868,20 @@
     {
       "date": "2026-12-01",
       "open": 58.959999084472656,
-      "high": 59.63999938964844,
+      "high": 59.65999984741211,
       "low": 58.7400016784668,
-      "close": 59.34000015258789,
-      "adjClose": 59.34000015258789,
-      "volume": 247482
+      "close": 59.400001525878906,
+      "adjClose": 59.400001525878906,
+      "volume": 2040972
+    },
+    {
+      "date": "2026-12-02",
+      "open": 58.880001068115234,
+      "high": 59.7400016784668,
+      "low": 58.41999816894531,
+      "close": 59.619998931884766,
+      "adjClose": 59.619998931884766,
+      "volume": 1705438
     }
   ],
   "corporateActions": {
@@ -15909,9 +15918,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

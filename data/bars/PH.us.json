@@ -3,7 +3,7 @@
   "name": "Parker Hannifin",
   "market": "US",
   "yahooSymbol": "PH",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 930.8800048828125,
       "adjClose": 930.8800048828125,
       "volume": 1001900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 937.4600219726562,
+      "high": 964.469970703125,
+      "low": 935,
+      "close": 958.780029296875,
+      "adjClose": 958.780029296875,
+      "volume": 527000
+    },
+    {
+      "date": "2026-12-02",
+      "open": 958.780029296875,
+      "high": 964.989990234375,
+      "low": 951.010009765625,
+      "close": 955.1453247070312,
+      "adjClose": 955.1453247070312,
+      "volume": 138822
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

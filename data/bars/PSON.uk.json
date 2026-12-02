@@ -3,7 +3,7 @@
   "name": "Pearson plc",
   "market": "UK",
   "yahooSymbol": "PSON.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15734,10 +15734,19 @@
       "date": "2026-12-01",
       "open": 1293,
       "high": 1296.5,
-      "low": 1280.5,
-      "close": 1284,
-      "adjClose": 1284,
-      "volume": 90103
+      "low": 1270,
+      "close": 1274.5,
+      "adjClose": 1274.5,
+      "volume": 1350546
+    },
+    {
+      "date": "2026-12-02",
+      "open": 1279.5,
+      "high": 1280.5,
+      "low": 1264,
+      "close": 1273,
+      "adjClose": 1273,
+      "volume": 1585698
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

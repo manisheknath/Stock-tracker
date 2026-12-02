@@ -3,7 +3,7 @@
   "name": "Indra",
   "market": "ES",
   "yahooSymbol": "IDR.MC",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -15940,11 +15940,20 @@
     {
       "date": "2026-12-01",
       "open": 59.099998474121094,
-      "high": 59.63999938964844,
+      "high": 60.2400016784668,
       "low": 58.459999084472656,
-      "close": 59.459999084472656,
-      "adjClose": 59.459999084472656,
-      "volume": 131226
+      "close": 60.099998474121094,
+      "adjClose": 60.099998474121094,
+      "volume": 789043
+    },
+    {
+      "date": "2026-12-02",
+      "open": 60.5,
+      "high": 62.099998474121094,
+      "low": 60.2599983215332,
+      "close": 62.08000183105469,
+      "adjClose": 62.08000183105469,
+      "volume": 844855
     }
   ],
   "corporateActions": {
@@ -15973,9 +15982,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1771,
+    "barsAvailable": 1772,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 33
   }
 }

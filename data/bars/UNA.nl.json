@@ -3,7 +3,7 @@
   "name": "Unilever",
   "market": "NL",
   "yahooSymbol": "UNA.AS",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -13817,10 +13817,19 @@
       "date": "2026-12-01",
       "open": 60.209999084472656,
       "high": 60.220001220703125,
-      "low": 59.619998931884766,
-      "close": 59.68000030517578,
-      "adjClose": 59.68000030517578,
-      "volume": 282871
+      "low": 59.2400016784668,
+      "close": 59.810001373291016,
+      "adjClose": 59.810001373291016,
+      "volume": 1315797
+    },
+    {
+      "date": "2026-12-02",
+      "open": 59.86000061035156,
+      "high": 60.63999938964844,
+      "low": 59.86000061035156,
+      "close": 60.63999938964844,
+      "adjClose": 60.63999938964844,
+      "volume": 891122
     }
   ],
   "corporateActions": {
@@ -13932,9 +13941,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1535,
+    "barsAvailable": 1536,
     "firstDate": "2020-12-04",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 28
   }
 }

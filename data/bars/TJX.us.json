@@ -3,7 +3,7 @@
   "name": "TJX Companies",
   "market": "US",
   "yahooSymbol": "TJX",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 138.75,
       "adjClose": 138.75,
       "volume": 11560600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 137.64999389648438,
+      "high": 139,
+      "low": 136.19000244140625,
+      "close": 136.3300018310547,
+      "adjClose": 136.3300018310547,
+      "volume": 6686400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 136,
+      "high": 136.80999755859375,
+      "low": 135.16000366210938,
+      "close": 135.93499755859375,
+      "adjClose": 135.93499755859375,
+      "volume": 1696249
     }
   ],
   "corporateActions": {
@@ -15747,9 +15765,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

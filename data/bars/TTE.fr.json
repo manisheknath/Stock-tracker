@@ -3,7 +3,7 @@
   "name": "TotalEnergies",
   "market": "FR",
   "yahooSymbol": "TTE.PA",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -15958,11 +15958,20 @@
     {
       "date": "2026-12-01",
       "open": 79.48999786376953,
-      "high": 80.0999984741211,
+      "high": 80.93000030517578,
       "low": 79.4000015258789,
-      "close": 79.94999694824219,
-      "adjClose": 79.94999694824219,
-      "volume": 370116
+      "close": 80.47000122070312,
+      "adjClose": 80.47000122070312,
+      "volume": 2808975
+    },
+    {
+      "date": "2026-12-02",
+      "open": 80.68000030517578,
+      "high": 82.72000122070312,
+      "low": 80.68000030517578,
+      "close": 82.25,
+      "adjClose": 82.25,
+      "volume": 3038586
     }
   ],
   "corporateActions": {
@@ -16087,9 +16096,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1773,
+    "barsAvailable": 1774,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 31
   }
 }

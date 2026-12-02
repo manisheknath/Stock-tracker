@@ -3,7 +3,7 @@
   "name": "Procter & Gamble",
   "market": "US",
   "yahooSymbol": "PG",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 172.9600067138672,
       "adjClose": 172.9600067138672,
       "volume": 10417900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 172.27999877929688,
+      "high": 172.94000244140625,
+      "low": 170.94000244140625,
+      "close": 172.02000427246094,
+      "adjClose": 172.02000427246094,
+      "volume": 8680800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 172.52000427246094,
+      "high": 174.02000427246094,
+      "low": 172,
+      "close": 173.85499572753906,
+      "adjClose": 173.85499572753906,
+      "volume": 3285073
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

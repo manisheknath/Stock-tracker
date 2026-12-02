@@ -3,7 +3,7 @@
   "name": "Wynn Resorts",
   "market": "US",
   "yahooSymbol": "WYNN",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 87.16999816894531,
       "adjClose": 87.16999816894531,
       "volume": 1960500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 85.9800033569336,
+      "high": 86.11000061035156,
+      "low": 83.5199966430664,
+      "close": 83.83000183105469,
+      "adjClose": 83.83000183105469,
+      "volume": 2304500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 83.62999725341797,
+      "high": 83.62999725341797,
+      "low": 81.90499877929688,
+      "close": 83.09459686279297,
+      "adjClose": 83.09459686279297,
+      "volume": 392361
     }
   ],
   "corporateActions": {
@@ -15711,9 +15729,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

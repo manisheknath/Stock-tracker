@@ -3,7 +3,7 @@
   "name": "CSX Corporation",
   "market": "US",
   "yahooSymbol": "CSX",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 51.2599983215332,
       "adjClose": 51.2599983215332,
       "volume": 12712700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 51.47999954223633,
+      "high": 52.349998474121094,
+      "low": 51.119998931884766,
+      "close": 52.040000915527344,
+      "adjClose": 52.040000915527344,
+      "volume": 9697200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 52.040000915527344,
+      "high": 52.97999954223633,
+      "low": 52.040000915527344,
+      "close": 52.5099983215332,
+      "adjClose": 52.5099983215332,
+      "volume": 2662970
     }
   ],
   "corporateActions": {
@@ -15766,9 +15784,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

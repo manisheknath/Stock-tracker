@@ -3,7 +3,7 @@
   "name": "Rio Tinto",
   "market": "UK",
   "yahooSymbol": "RIO.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15725,10 +15725,19 @@
       "date": "2026-12-01",
       "open": 6000,
       "high": 6023,
-      "low": 5964,
-      "close": 5985,
-      "adjClose": 5985,
-      "volume": 592234
+      "low": 5941,
+      "close": 5963,
+      "adjClose": 5963,
+      "volume": 2765768
+    },
+    {
+      "date": "2026-12-02",
+      "open": 6036,
+      "high": 6090.4150390625,
+      "low": 6005,
+      "close": 6034,
+      "adjClose": 6034,
+      "volume": 1996182
     }
   ],
   "corporateActions": {
@@ -15793,9 +15802,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1747,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 57
   }
 }

@@ -3,7 +3,7 @@
   "name": "CrowdStrike",
   "market": "US",
   "yahooSymbol": "CRWD",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15638,7 +15638,25 @@
       "low": 221.00999450683594,
       "close": 235.24000549316406,
       "adjClose": 235.24000549316406,
-      "volume": 17474900
+      "volume": 17588500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 230.14999389648438,
+      "high": 237.69000244140625,
+      "low": 230.02499389648438,
+      "close": 232.97000122070312,
+      "adjClose": 232.97000122070312,
+      "volume": 10475600
+    },
+    {
+      "date": "2026-12-02",
+      "open": 228.02000427246094,
+      "high": 231.05999755859375,
+      "low": 222.36000061035156,
+      "close": 230.7415008544922,
+      "adjClose": 230.7415008544922,
+      "volume": 4051732
     }
   ],
   "corporateActions": {
@@ -15653,9 +15671,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

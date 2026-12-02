@@ -3,7 +3,7 @@
   "name": "Bureau Veritas",
   "market": "FR",
   "yahooSymbol": "BVI.PA",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -15958,11 +15958,20 @@
     {
       "date": "2026-12-01",
       "open": 32.04999923706055,
-      "high": 32.34000015258789,
+      "high": 32.689998626708984,
       "low": 31.950000762939453,
-      "close": 32.29999923706055,
-      "adjClose": 32.29999923706055,
-      "volume": 129818
+      "close": 32.4900016784668,
+      "adjClose": 32.4900016784668,
+      "volume": 1442415
+    },
+    {
+      "date": "2026-12-02",
+      "open": 32.59000015258789,
+      "high": 32.84000015258789,
+      "low": 32.4900016784668,
+      "close": 32.5099983215332,
+      "adjClose": 32.5099983215332,
+      "volume": 1157120
     }
   ],
   "corporateActions": {
@@ -15995,9 +16004,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1773,
+    "barsAvailable": 1774,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 31
   }
 }

@@ -3,7 +3,7 @@
   "name": "Aptiv",
   "market": "US",
   "yahooSymbol": "APTV",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 37.709999084472656,
       "adjClose": 37.709999084472656,
       "volume": 5646900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 38,
+      "high": 38.52000045776367,
+      "low": 37.5,
+      "close": 38.310001373291016,
+      "adjClose": 38.310001373291016,
+      "volume": 3734900
+    },
+    {
+      "date": "2026-12-02",
+      "open": 38.27000045776367,
+      "high": 38.529998779296875,
+      "low": 37.52000045776367,
+      "close": 37.970001220703125,
+      "adjClose": 37.970001220703125,
+      "volume": 1316860
     }
   ],
   "corporateActions": {
@@ -15651,9 +15669,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

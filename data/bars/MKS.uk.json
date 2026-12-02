@@ -3,7 +3,7 @@
   "name": "Marks & Spencer",
   "market": "UK",
   "yahooSymbol": "MKS.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15733,11 +15733,20 @@
     {
       "date": "2026-12-01",
       "open": 432.79998779296875,
-      "high": 437.70001220703125,
+      "high": 438.5,
       "low": 429.5,
-      "close": 437.5,
-      "adjClose": 437.5,
-      "volume": 1907600
+      "close": 437.6000061035156,
+      "adjClose": 437.6000061035156,
+      "volume": 13789936
+    },
+    {
+      "date": "2026-12-02",
+      "open": 439.6000061035156,
+      "high": 439.6000061035156,
+      "low": 434.5,
+      "close": 437.70001220703125,
+      "adjClose": 437.70001220703125,
+      "volume": 9114289
     }
   ],
   "corporateActions": {
@@ -15774,9 +15783,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

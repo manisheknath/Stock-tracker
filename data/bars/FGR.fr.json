@@ -3,7 +3,7 @@
   "name": "Eiffage",
   "market": "FR",
   "yahooSymbol": "FGR.PA",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -15958,11 +15958,20 @@
     {
       "date": "2026-12-01",
       "open": 108.94999694824219,
-      "high": 109.30000305175781,
+      "high": 109.8499984741211,
       "low": 108.55000305175781,
-      "close": 109,
-      "adjClose": 109,
-      "volume": 8610
+      "close": 109.75,
+      "adjClose": 109.75,
+      "volume": 163793
+    },
+    {
+      "date": "2026-12-02",
+      "open": 109.9000015258789,
+      "high": 114.80000305175781,
+      "low": 109.9000015258789,
+      "close": 114,
+      "adjClose": 114,
+      "volume": 371118
     }
   ],
   "corporateActions": {
@@ -15995,9 +16004,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1773,
+    "barsAvailable": 1774,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 31
   }
 }

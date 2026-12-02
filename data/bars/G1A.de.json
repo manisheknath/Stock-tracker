@@ -3,7 +3,7 @@
   "name": "GEA Group",
   "market": "DE",
   "yahooSymbol": "G1A.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15869,10 +15869,19 @@
       "date": "2026-12-01",
       "open": 70.1500015258789,
       "high": 70.5999984741211,
-      "low": 69.5999984741211,
-      "close": 69.75,
-      "adjClose": 69.75,
-      "volume": 75117
+      "low": 69.44999694824219,
+      "close": 70.0999984741211,
+      "adjClose": 70.0999984741211,
+      "volume": 570013
+    },
+    {
+      "date": "2026-12-02",
+      "open": 70.3499984741211,
+      "high": 70.5999984741211,
+      "low": 69.55000305175781,
+      "close": 70.3499984741211,
+      "adjClose": 70.3499984741211,
+      "volume": 359911
     }
   ],
   "corporateActions": {
@@ -15913,9 +15922,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

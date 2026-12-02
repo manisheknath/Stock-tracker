@@ -3,7 +3,7 @@
   "name": "LondonMetric Property",
   "market": "UK",
   "yahooSymbol": "LMP.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15734,10 +15734,19 @@
       "date": "2026-12-01",
       "open": 185.6999969482422,
       "high": 186.60000610351562,
-      "low": 185.06700134277344,
-      "close": 185.55099487304688,
-      "adjClose": 185.55099487304688,
-      "volume": 673377
+      "low": 184.3000030517578,
+      "close": 185.8000030517578,
+      "adjClose": 185.8000030517578,
+      "volume": 5384446
+    },
+    {
+      "date": "2026-12-02",
+      "open": 184.8000030517578,
+      "high": 187.60000610351562,
+      "low": 184.10000610351562,
+      "close": 186.60000610351562,
+      "adjClose": 186.60000610351562,
+      "volume": 5779024
     }
   ],
   "corporateActions": {
@@ -15854,9 +15863,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

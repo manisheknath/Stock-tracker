@@ -3,7 +3,7 @@
   "name": "Dell Technologies",
   "market": "US",
   "yahooSymbol": "DELL",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15638,7 +15638,25 @@
       "low": 324.260009765625,
       "close": 328.3999938964844,
       "adjClose": 328.3999938964844,
-      "volume": 10773600
+      "volume": 10831800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 333.7799987792969,
+      "high": 353.5,
+      "low": 333.5,
+      "close": 353.010009765625,
+      "adjClose": 353.010009765625,
+      "volume": 9939100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 340.9100036621094,
+      "high": 359.4800109863281,
+      "low": 340.8699951171875,
+      "close": 353.79998779296875,
+      "adjClose": 353.79998779296875,
+      "volume": 3116982
     }
   ],
   "corporateActions": {
@@ -15730,9 +15748,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

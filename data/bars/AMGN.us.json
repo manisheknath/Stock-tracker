@@ -3,7 +3,7 @@
   "name": "Amgen",
   "market": "US",
   "yahooSymbol": "AMGN",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 466.5199890136719,
       "adjClose": 466.5199890136719,
       "volume": 5330900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 466.8599853515625,
+      "high": 473.7699890136719,
+      "low": 465.0199890136719,
+      "close": 466.6300048828125,
+      "adjClose": 466.6300048828125,
+      "volume": 2814500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 473.05999755859375,
+      "high": 485.94000244140625,
+      "low": 471.7810974121094,
+      "close": 484,
+      "adjClose": 484,
+      "volume": 1032508
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

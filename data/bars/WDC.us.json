@@ -3,7 +3,7 @@
   "name": "Western Digital",
   "market": "US",
   "yahooSymbol": "WDC",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15638,7 +15638,25 @@
       "low": 307.95001220703125,
       "close": 321.6300048828125,
       "adjClose": 321.6300048828125,
-      "volume": 15605700
+      "volume": 15632400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 332.1499938964844,
+      "high": 337.7099914550781,
+      "low": 317.44000244140625,
+      "close": 337.2200012207031,
+      "adjClose": 337.2200012207031,
+      "volume": 6681500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 328.3800048828125,
+      "high": 344.79998779296875,
+      "low": 327.4620056152344,
+      "close": 334.69500732421875,
+      "adjClose": 334.69500732421875,
+      "volume": 1621098
     }
   ],
   "corporateActions": {
@@ -15686,9 +15704,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

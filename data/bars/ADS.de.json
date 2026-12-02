@@ -3,7 +3,7 @@
   "name": "Adidas",
   "market": "DE",
   "yahooSymbol": "ADS.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15869,10 +15869,19 @@
       "date": "2026-12-01",
       "open": 171.5,
       "high": 172.1999969482422,
-      "low": 169.89999389648438,
-      "close": 171.6999969482422,
-      "adjClose": 171.6999969482422,
-      "volume": 80647
+      "low": 169.64999389648438,
+      "close": 172,
+      "adjClose": 172,
+      "volume": 392514
+    },
+    {
+      "date": "2026-12-02",
+      "open": 171.14999389648438,
+      "high": 173.3000030517578,
+      "low": 170.9499969482422,
+      "close": 171.89999389648438,
+      "adjClose": 171.89999389648438,
+      "volume": 293743
     }
   ],
   "corporateActions": {
@@ -15905,9 +15914,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

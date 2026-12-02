@@ -3,7 +3,7 @@
   "name": "ConocoPhillips",
   "market": "US",
   "yahooSymbol": "COP",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 138.47999572753906,
       "adjClose": 138.47999572753906,
       "volume": 9176900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 141,
+      "high": 142.25999450683594,
+      "low": 139.7100067138672,
+      "close": 140,
+      "adjClose": 140,
+      "volume": 6350700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 141.36000061035156,
+      "high": 142.74000549316406,
+      "low": 140.69000244140625,
+      "close": 141.51499938964844,
+      "adjClose": 141.51499938964844,
+      "volume": 1661894
     }
   ],
   "corporateActions": {
@@ -15791,9 +15809,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

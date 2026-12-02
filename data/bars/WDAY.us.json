@@ -3,7 +3,7 @@
   "name": "Workday, Inc.",
   "market": "US",
   "yahooSymbol": "WDAY",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 177.60000610351562,
       "adjClose": 177.60000610351562,
       "volume": 3165400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 174.39999389648438,
+      "high": 175.88999938964844,
+      "low": 169.85000610351562,
+      "close": 173.1999969482422,
+      "adjClose": 173.1999969482422,
+      "volume": 3425500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 173.16000366210938,
+      "high": 176.8292999267578,
+      "low": 170.8249969482422,
+      "close": 176.5449981689453,
+      "adjClose": 176.5449981689453,
+      "volume": 642562
     }
   ],
   "corporateActions": {
@@ -15646,9 +15664,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Scout24",
   "market": "DE",
   "yahooSymbol": "G24.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15869,10 +15869,19 @@
       "date": "2026-12-01",
       "open": 83.0999984741211,
       "high": 83.4000015258789,
-      "low": 82.1500015258789,
-      "close": 82.44999694824219,
-      "adjClose": 82.44999694824219,
-      "volume": 20553
+      "low": 81.75,
+      "close": 82.5,
+      "adjClose": 82.5,
+      "volume": 223771
+    },
+    {
+      "date": "2026-12-02",
+      "open": 82.44999694824219,
+      "high": 84.1500015258789,
+      "low": 81.8499984741211,
+      "close": 84.0999984741211,
+      "adjClose": 84.0999984741211,
+      "volume": 240017
     }
   ],
   "corporateActions": {
@@ -15909,9 +15918,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

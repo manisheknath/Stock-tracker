@@ -3,7 +3,7 @@
   "name": "NVR, Inc.",
   "market": "US",
   "yahooSymbol": "NVR",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 5858.52978515625,
       "adjClose": 5858.52978515625,
       "volume": 50000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 5829.06982421875,
+      "high": 5919.2900390625,
+      "low": 5731.85986328125,
+      "close": 5740.33984375,
+      "adjClose": 5740.33984375,
+      "volume": 45300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 5779.97021484375,
+      "high": 5746.490234375,
+      "low": 5676.009765625,
+      "close": 5705,
+      "adjClose": 5705,
+      "volume": 13749
     }
   ],
   "corporateActions": {
@@ -15646,9 +15664,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

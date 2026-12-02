@@ -3,7 +3,7 @@
   "name": "Emcor",
   "market": "US",
   "yahooSymbol": "EME",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 651.1500244140625,
       "adjClose": 651.1500244140625,
       "volume": 538500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 665.4500122070312,
+      "high": 677.9500122070312,
+      "low": 656.02001953125,
+      "close": 676.8699951171875,
+      "adjClose": 676.8699951171875,
+      "volume": 428500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 675.6699829101562,
+      "high": 696.010009765625,
+      "low": 671.6400756835938,
+      "close": 688.3900146484375,
+      "adjClose": 688.3900146484375,
+      "volume": 82399
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

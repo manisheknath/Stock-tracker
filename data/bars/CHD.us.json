@@ -3,7 +3,7 @@
   "name": "Church & Dwight",
   "market": "US",
   "yahooSymbol": "CHD",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 111.41999816894531,
       "adjClose": 111.41999816894531,
       "volume": 2758100
+    },
+    {
+      "date": "2026-12-01",
+      "open": 111,
+      "high": 111.4800033569336,
+      "low": 109.7300033569336,
+      "close": 110.93000030517578,
+      "adjClose": 110.93000030517578,
+      "volume": 2131500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 111.02999877929688,
+      "high": 112.43000030517578,
+      "low": 111.11799621582031,
+      "close": 112.05999755859375,
+      "adjClose": 112.05999755859375,
+      "volume": 262516
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

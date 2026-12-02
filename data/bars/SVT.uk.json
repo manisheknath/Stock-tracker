@@ -3,7 +3,7 @@
   "name": "Severn Trent",
   "market": "UK",
   "yahooSymbol": "SVT.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15734,10 +15734,19 @@
       "date": "2026-12-01",
       "open": 3290,
       "high": 3312,
+      "low": 3254,
+      "close": 3298,
+      "adjClose": 3298,
+      "volume": 861518
+    },
+    {
+      "date": "2026-12-02",
+      "open": 3312,
+      "high": 3344,
       "low": 3274,
-      "close": 3288,
-      "adjClose": 3288,
-      "volume": 197163
+      "close": 3322,
+      "adjClose": 3322,
+      "volume": 1083821
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

@@ -3,7 +3,7 @@
   "name": "HDFC Bank",
   "market": "IN",
   "yahooSymbol": "HDFCBANK.NS",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15413,7 +15413,16 @@
       "low": 861.0999755859375,
       "close": 868.0499877929688,
       "adjClose": 868.0499877929688,
-      "volume": 36074995
+      "volume": 36079524
+    },
+    {
+      "date": "2026-12-02",
+      "open": 862,
+      "high": 862,
+      "low": 850.0999755859375,
+      "close": 858.1500244140625,
+      "adjClose": 858.1500244140625,
+      "volume": 21823030
     }
   ],
   "corporateActions": {
@@ -15457,9 +15466,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1712,
+    "barsAvailable": 1713,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 93
   }
 }

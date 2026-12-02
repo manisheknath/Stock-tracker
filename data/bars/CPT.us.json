@@ -3,7 +3,7 @@
   "name": "Camden Property Trust",
   "market": "US",
   "yahooSymbol": "CPT",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 97.95999908447266,
       "adjClose": 97.95999908447266,
       "volume": 1410700
+    },
+    {
+      "date": "2026-12-01",
+      "open": 97.62000274658203,
+      "high": 98.37000274658203,
+      "low": 97.02999877929688,
+      "close": 98.04000091552734,
+      "adjClose": 98.04000091552734,
+      "volume": 1008300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 98.18000030517578,
+      "high": 98.5,
+      "low": 97.68730163574219,
+      "close": 98.06999969482422,
+      "adjClose": 98.06999969482422,
+      "volume": 222469
     }
   ],
   "corporateActions": {
@@ -15755,9 +15773,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

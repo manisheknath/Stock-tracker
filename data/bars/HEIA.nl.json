@@ -3,7 +3,7 @@
   "name": "Heineken",
   "market": "NL",
   "yahooSymbol": "HEIA.AS",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -15959,10 +15959,19 @@
       "date": "2026-12-01",
       "open": 85.13999938964844,
       "high": 85.13999938964844,
-      "low": 84.63999938964844,
-      "close": 84.66000366210938,
-      "adjClose": 84.66000366210938,
-      "volume": 30697
+      "low": 84.19999694824219,
+      "close": 84.94000244140625,
+      "adjClose": 84.94000244140625,
+      "volume": 592493
+    },
+    {
+      "date": "2026-12-02",
+      "open": 85.36000061035156,
+      "high": 86.77999877929688,
+      "low": 85.27999877929688,
+      "close": 86.5999984741211,
+      "adjClose": 86.5999984741211,
+      "volume": 711542
     }
   ],
   "corporateActions": {
@@ -16019,9 +16028,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1773,
+    "barsAvailable": 1774,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 31
   }
 }

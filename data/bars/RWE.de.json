@@ -3,7 +3,7 @@
   "name": "RWE",
   "market": "DE",
   "yahooSymbol": "RWE.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15868,11 +15868,20 @@
     {
       "date": "2026-12-01",
       "open": 58.47999954223633,
-      "high": 59.31999969482422,
+      "high": 59.47999954223633,
       "low": 58.36000061035156,
-      "close": 59.2400016784668,
-      "adjClose": 59.2400016784668,
-      "volume": 165520
+      "close": 59.02000045776367,
+      "adjClose": 59.02000045776367,
+      "volume": 1130813
+    },
+    {
+      "date": "2026-12-02",
+      "open": 59.5,
+      "high": 60.63999938964844,
+      "low": 59.2400016784668,
+      "close": 60.41999816894531,
+      "adjClose": 60.41999816894531,
+      "volume": 1236894
     }
   ],
   "corporateActions": {
@@ -15909,9 +15918,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

@@ -3,7 +3,7 @@
   "name": "Simon Property Group",
   "market": "US",
   "yahooSymbol": "SPG",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 233.24000549316406,
       "adjClose": 233.24000549316406,
       "volume": 3023300
+    },
+    {
+      "date": "2026-12-01",
+      "open": 232.77000427246094,
+      "high": 233.52999877929688,
+      "low": 231.0500030517578,
+      "close": 232.4499969482422,
+      "adjClose": 232.4499969482422,
+      "volume": 1171100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 233.50999450683594,
+      "high": 234.6199951171875,
+      "low": 232.60009765625,
+      "close": 233.02000427246094,
+      "adjClose": 233.02000427246094,
+      "volume": 245171
     }
   ],
   "corporateActions": {
@@ -15755,9 +15773,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

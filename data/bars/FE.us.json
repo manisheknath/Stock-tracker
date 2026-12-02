@@ -3,7 +3,7 @@
   "name": "FirstEnergy",
   "market": "US",
   "yahooSymbol": "FE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 46.970001220703125,
       "adjClose": 46.970001220703125,
       "volume": 5468800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 47.04999923706055,
+      "high": 47.25,
+      "low": 46.439998626708984,
+      "close": 46.880001068115234,
+      "adjClose": 46.880001068115234,
+      "volume": 5671500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 46.95000076293945,
+      "high": 47.46500015258789,
+      "low": 46.95000076293945,
+      "close": 47.38999938964844,
+      "adjClose": 47.38999938964844,
+      "volume": 1194210
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

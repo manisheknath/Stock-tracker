@@ -3,7 +3,7 @@
   "name": "Vistra Corp .",
   "market": "US",
   "yahooSymbol": "VST",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 126.87000274658203,
       "adjClose": 126.87000274658203,
       "volume": 5608400
+    },
+    {
+      "date": "2026-12-01",
+      "open": 128.75,
+      "high": 132.13999938964844,
+      "low": 127.80000305175781,
+      "close": 131.00999450683594,
+      "adjClose": 131.00999450683594,
+      "volume": 5002500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 130.83999633789062,
+      "high": 134.5399932861328,
+      "low": 130.7947998046875,
+      "close": 134.23060607910156,
+      "adjClose": 134.23060607910156,
+      "volume": 1077403
     }
   ],
   "corporateActions": {
@@ -15755,9 +15773,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

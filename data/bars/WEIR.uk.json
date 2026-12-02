@@ -3,7 +3,7 @@
   "name": "Weir",
   "market": "UK",
   "yahooSymbol": "WEIR.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15733,11 +15733,20 @@
     {
       "date": "2026-12-01",
       "open": 2210,
-      "high": 2228,
-      "low": 2208,
-      "close": 2224,
-      "adjClose": 2224,
-      "volume": 94090
+      "high": 2244,
+      "low": 2206,
+      "close": 2214,
+      "adjClose": 2214,
+      "volume": 1584019
+    },
+    {
+      "date": "2026-12-02",
+      "open": 2220,
+      "high": 2440,
+      "low": 2206,
+      "close": 2280,
+      "adjClose": 2280,
+      "volume": 4262303
     }
   ],
   "corporateActions": {
@@ -15790,9 +15799,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

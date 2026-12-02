@@ -3,7 +3,7 @@
   "name": "Arch Capital Group",
   "market": "US",
   "yahooSymbol": "ACGL",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 109.11000061035156,
       "adjClose": 109.11000061035156,
       "volume": 2822900
+    },
+    {
+      "date": "2026-12-01",
+      "open": 108.16000366210938,
+      "high": 109.4000015258789,
+      "low": 105.19999694824219,
+      "close": 105.62000274658203,
+      "adjClose": 105.62000274658203,
+      "volume": 1972600
+    },
+    {
+      "date": "2026-12-02",
+      "open": 106.13999938964844,
+      "high": 106.93000030517578,
+      "low": 106,
+      "close": 106.26000213623047,
+      "adjClose": 106.26000213623047,
+      "volume": 306526
     }
   ],
   "corporateActions": {
@@ -15651,9 +15669,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

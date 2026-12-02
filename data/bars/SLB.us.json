@@ -3,7 +3,7 @@
   "name": "Schlumberger",
   "market": "US",
   "yahooSymbol": "SLB",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 49.41999816894531,
       "adjClose": 49.41999816894531,
       "volume": 11476800
+    },
+    {
+      "date": "2026-12-01",
+      "open": 50.33000183105469,
+      "high": 50.43000030517578,
+      "low": 49.29999923706055,
+      "close": 49.58000183105469,
+      "adjClose": 49.58000183105469,
+      "volume": 9656700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 49.45000076293945,
+      "high": 49.86000061035156,
+      "low": 48.98500061035156,
+      "close": 49.29499816894531,
+      "adjClose": 49.29499816894531,
+      "volume": 3931851
     }
   ],
   "corporateActions": {
@@ -15755,9 +15773,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

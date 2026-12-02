@@ -3,7 +3,7 @@
   "name": "Imperial Brands",
   "market": "UK",
   "yahooSymbol": "IMB.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15724,11 +15724,20 @@
     {
       "date": "2026-12-01",
       "open": 3565,
-      "high": 3587,
+      "high": 3601,
       "low": 3540,
-      "close": 3576.874267578125,
-      "adjClose": 3576.874267578125,
-      "volume": 523049
+      "close": 3575,
+      "adjClose": 3575,
+      "volume": 5494748
+    },
+    {
+      "date": "2026-12-02",
+      "open": 3561,
+      "high": 3622,
+      "low": 3552,
+      "close": 3600,
+      "adjClose": 3600,
+      "volume": 4295104
     }
   ],
   "corporateActions": {
@@ -15849,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1747,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 57
   }
 }

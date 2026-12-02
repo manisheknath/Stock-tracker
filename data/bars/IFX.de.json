@@ -3,7 +3,7 @@
   "name": "Infineon Technologies",
   "market": "DE",
   "yahooSymbol": "IFX.DE",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15868,11 +15868,20 @@
     {
       "date": "2026-12-01",
       "open": 44.67499923706055,
-      "high": 45.35499954223633,
-      "low": 44.44499969482422,
-      "close": 44.80500030517578,
-      "adjClose": 44.80500030517578,
-      "volume": 822410
+      "high": 45.47999954223633,
+      "low": 43.959999084472656,
+      "close": 45.375,
+      "adjClose": 45.375,
+      "volume": 5752274
+    },
+    {
+      "date": "2026-12-02",
+      "open": 44.90999984741211,
+      "high": 45.970001220703125,
+      "low": 44.77000045776367,
+      "close": 45.72999954223633,
+      "adjClose": 45.72999954223633,
+      "volume": 4049041
     }
   ],
   "corporateActions": {
@@ -15909,9 +15918,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 41
   }
 }

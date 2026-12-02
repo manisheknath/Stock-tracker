@@ -3,7 +3,7 @@
   "name": "Power Finance Corporation",
   "market": "IN",
   "yahooSymbol": "PFC.NS",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15413,7 +15413,16 @@
       "low": 330.5,
       "close": 330.5,
       "adjClose": 330.5,
-      "volume": 5218857
+      "volume": 5235909
+    },
+    {
+      "date": "2026-12-02",
+      "open": 330.5,
+      "high": 331.1499938964844,
+      "low": 321.1000061035156,
+      "close": 322,
+      "adjClose": 322,
+      "volume": 8744510
     }
   ],
   "corporateActions": {
@@ -15537,9 +15546,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1712,
+    "barsAvailable": 1713,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 93
   }
 }

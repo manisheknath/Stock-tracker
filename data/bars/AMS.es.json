@@ -3,7 +3,7 @@
   "name": "Amadeus IT Group",
   "market": "ES",
   "yahooSymbol": "AMS.MC",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -15941,10 +15941,19 @@
       "date": "2026-12-01",
       "open": 63.619998931884766,
       "high": 63.81999969482422,
-      "low": 62.81999969482422,
-      "close": 62.880001068115234,
-      "adjClose": 62.880001068115234,
-      "volume": 76985
+      "low": 62.20000076293945,
+      "close": 62.720001220703125,
+      "adjClose": 62.720001220703125,
+      "volume": 608604
+    },
+    {
+      "date": "2026-12-02",
+      "open": 62.84000015258789,
+      "high": 63.279998779296875,
+      "low": 61.939998626708984,
+      "close": 62.900001525878906,
+      "adjClose": 62.900001525878906,
+      "volume": 489045
     }
   ],
   "corporateActions": {
@@ -15985,9 +15994,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1771,
+    "barsAvailable": 1772,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 33
   }
 }

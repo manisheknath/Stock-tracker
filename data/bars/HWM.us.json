@@ -3,7 +3,7 @@
   "name": "Howmet Aerospace",
   "market": "US",
   "yahooSymbol": "HWM",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 221.2899932861328,
       "adjClose": 221.2899932861328,
       "volume": 4100000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 223.0399932861328,
+      "high": 227,
+      "low": 221.92999267578125,
+      "close": 225.17999267578125,
+      "adjClose": 225.17999267578125,
+      "volume": 1902800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 225.3800048828125,
+      "high": 230.86000061035156,
+      "low": 225.19000244140625,
+      "close": 229.30999755859375,
+      "adjClose": 229.30999755859375,
+      "volume": 434107
     }
   ],
   "corporateActions": {
@@ -15739,9 +15757,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

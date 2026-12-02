@@ -3,7 +3,7 @@
   "name": "Coca-Cola HBC",
   "market": "UK",
   "yahooSymbol": "CCH.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15734,10 +15734,19 @@
       "date": "2026-12-01",
       "open": 4348,
       "high": 4358,
-      "low": 4300,
-      "close": 4304,
-      "adjClose": 4304,
-      "volume": 42486
+      "low": 4284,
+      "close": 4326,
+      "adjClose": 4326,
+      "volume": 529007
+    },
+    {
+      "date": "2026-12-02",
+      "open": 4366,
+      "high": 4438,
+      "low": 4339.8671875,
+      "close": 4400,
+      "adjClose": 4400,
+      "volume": 669051
     }
   ],
   "corporateActions": {
@@ -15774,9 +15783,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

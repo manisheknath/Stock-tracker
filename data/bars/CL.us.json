@@ -3,7 +3,7 @@
   "name": "Colgate-Palmolive",
   "market": "US",
   "yahooSymbol": "CL",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 98.69999694824219,
       "adjClose": 98.69999694824219,
       "volume": 6423500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 98.2300033569336,
+      "high": 98.5199966430664,
+      "low": 96.6500015258789,
+      "close": 97.12000274658203,
+      "adjClose": 97.12000274658203,
+      "volume": 4538000
+    },
+    {
+      "date": "2026-12-02",
+      "open": 97.36000061035156,
+      "high": 98.43609619140625,
+      "low": 97.12000274658203,
+      "close": 98.30000305175781,
+      "adjClose": 98.30000305175781,
+      "volume": 1259041
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

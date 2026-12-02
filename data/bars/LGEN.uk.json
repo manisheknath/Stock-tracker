@@ -3,7 +3,7 @@
   "name": "Legal & General",
   "market": "UK",
   "yahooSymbol": "LGEN.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15734,10 +15734,19 @@
       "date": "2026-12-01",
       "open": 300.6000061035156,
       "high": 302.20001220703125,
-      "low": 299.8999938964844,
-      "close": 300.8999938964844,
-      "adjClose": 300.8999938964844,
-      "volume": 2039063
+      "low": 299,
+      "close": 299.8999938964844,
+      "adjClose": 299.8999938964844,
+      "volume": 12849434
+    },
+    {
+      "date": "2026-12-02",
+      "open": 300.3999938964844,
+      "high": 303.5,
+      "low": 297,
+      "close": 302.8999938964844,
+      "adjClose": 302.8999938964844,
+      "volume": 12138821
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

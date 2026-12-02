@@ -3,7 +3,7 @@
   "name": "Wabtec",
   "market": "US",
   "yahooSymbol": "WAB",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 293.1199951171875,
       "adjClose": 293.1199951171875,
       "volume": 1564200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 295.010009765625,
+      "high": 299.7099914550781,
+      "low": 292.7300109863281,
+      "close": 299.17999267578125,
+      "adjClose": 299.17999267578125,
+      "volume": 997100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 299.7699890136719,
+      "high": 303.7099914550781,
+      "low": 299.3299865722656,
+      "close": 301.510009765625,
+      "adjClose": 301.510009765625,
+      "volume": 178475
     }
   ],
   "corporateActions": {
@@ -15759,9 +15777,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

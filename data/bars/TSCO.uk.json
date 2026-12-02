@@ -3,7 +3,7 @@
   "name": "Tesco",
   "market": "UK",
   "yahooSymbol": "TSCO.L",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15734,10 +15734,19 @@
       "date": "2026-12-01",
       "open": 537.4000244140625,
       "high": 540,
-      "low": 535.2000122070312,
-      "close": 536.2000122070312,
-      "adjClose": 536.2000122070312,
-      "volume": 836849
+      "low": 532.4000244140625,
+      "close": 537.7999877929688,
+      "adjClose": 537.7999877929688,
+      "volume": 12331479
+    },
+    {
+      "date": "2026-12-02",
+      "open": 540.4000244140625,
+      "high": 545.4000244140625,
+      "low": 537.7999877929688,
+      "close": 543.7999877929688,
+      "adjClose": 543.7999877929688,
+      "volume": 8139711
     }
   ],
   "corporateActions": {
@@ -15813,9 +15822,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-01",
+    "lastDate": "2026-12-02",
     "gaps": 56
   }
 }

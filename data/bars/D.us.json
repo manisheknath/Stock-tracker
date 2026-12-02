@@ -3,7 +3,7 @@
   "name": "Dominion Energy",
   "market": "US",
   "yahooSymbol": "D",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 68.13999938964844,
       "adjClose": 68.13999938964844,
       "volume": 6061200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 68.2300033569336,
+      "high": 68.77999877929688,
+      "low": 67.80999755859375,
+      "close": 68.66999816894531,
+      "adjClose": 68.66999816894531,
+      "volume": 4894800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 69.0999984741211,
+      "high": 70.19999694824219,
+      "low": 69.02100372314453,
+      "close": 69.9749984741211,
+      "adjClose": 69.9749984741211,
+      "volume": 1266551
     }
   ],
   "corporateActions": {
@@ -15755,9 +15773,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }

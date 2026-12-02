@@ -3,7 +3,7 @@
   "name": "Axon Enterprise",
   "market": "US",
   "yahooSymbol": "AXON",
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15639,6 +15639,24 @@
       "close": 366.4599914550781,
       "adjClose": 366.4599914550781,
       "volume": 1827500
+    },
+    {
+      "date": "2026-12-01",
+      "open": 362.7799987792969,
+      "high": 365.3900146484375,
+      "low": 351.0400085449219,
+      "close": 351.44000244140625,
+      "adjClose": 351.44000244140625,
+      "volume": 1310400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 347.4200134277344,
+      "high": 349.6000061035156,
+      "low": 338.2650146484375,
+      "close": 344.79998779296875,
+      "adjClose": 344.79998779296875,
+      "volume": 322915
     }
   ],
   "corporateActions": {
@@ -15646,9 +15664,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1737,
+    "barsAvailable": 1739,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-11-30",
+    "lastDate": "2026-12-02",
     "gaps": 66
   }
 }
