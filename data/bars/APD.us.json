@@ -3,7 +3,7 @@
   "name": "Air Products",
   "market": "US",
   "yahooSymbol": "APD",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 315.239990234375,
-      "high": 319.4200134277344,
-      "low": 313.2640075683594,
-      "close": 317.7200012207031,
-      "adjClose": 317.7200012207031,
-      "volume": 242512
+      "high": 323.5299987792969,
+      "low": 313.260009765625,
+      "close": 320.989990234375,
+      "adjClose": 320.989990234375,
+      "volume": 1573300
+    },
+    {
+      "date": "2026-12-03",
+      "open": 319,
+      "high": 325.2900085449219,
+      "low": 318.94500732421875,
+      "close": 323.6300048828125,
+      "adjClose": 323.6300048828125,
+      "volume": 730302
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

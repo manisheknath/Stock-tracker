@@ -3,7 +3,7 @@
   "name": "Willis Towers Watson",
   "market": "US",
   "yahooSymbol": "WTW",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15651,12 +15651,21 @@
     },
     {
       "date": "2026-12-02",
-      "open": 352.2200012207031,
-      "high": 355.1700134277344,
-      "low": 351.43499755859375,
-      "close": 354.3699951171875,
-      "adjClose": 354.3699951171875,
-      "volume": 92663
+      "open": 352.260009765625,
+      "high": 355.6000061035156,
+      "low": 351.4200134277344,
+      "close": 353.9599914550781,
+      "adjClose": 353.9599914550781,
+      "volume": 441600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 348.17999267578125,
+      "high": 353.94000244140625,
+      "low": 347.70001220703125,
+      "close": 353.239990234375,
+      "adjClose": 353.239990234375,
+      "volume": 445230
     }
   ],
   "corporateActions": {
@@ -15773,9 +15782,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

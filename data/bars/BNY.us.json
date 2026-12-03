@@ -3,7 +3,7 @@
   "name": "BNY Mellon",
   "market": "US",
   "yahooSymbol": "BNY",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 150.99000549316406,
-      "high": 153.125,
-      "low": 151.2100067138672,
-      "close": 151.5,
-      "adjClose": 151.5,
-      "volume": 515528
+      "high": 153.1300048828125,
+      "low": 150.25,
+      "close": 150.3699951171875,
+      "adjClose": 150.3699951171875,
+      "volume": 2498800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 148,
+      "high": 149.2550048828125,
+      "low": 147.6199951171875,
+      "close": 147.99000549316406,
+      "adjClose": 147.99000549316406,
+      "volume": 2140259
     }
   ],
   "corporateActions": {
@@ -15785,9 +15794,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

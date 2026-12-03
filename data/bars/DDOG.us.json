@@ -3,7 +3,7 @@
   "name": "Datadog",
   "market": "US",
   "yahooSymbol": "DDOG",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15651,12 +15651,21 @@
     },
     {
       "date": "2026-12-02",
-      "open": 182.75,
-      "high": 184.27999877929688,
+      "open": 182.8000030517578,
+      "high": 188.8699951171875,
       "low": 177.08999633789062,
-      "close": 184.0800018310547,
-      "adjClose": 184.0800018310547,
-      "volume": 2285300
+      "close": 188,
+      "adjClose": 188,
+      "volume": 7307400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 192.72000122070312,
+      "high": 198.79989624023438,
+      "low": 186.11740112304688,
+      "close": 190.52999877929688,
+      "adjClose": 190.52999877929688,
+      "volume": 7470730
     }
   ],
   "corporateActions": {
@@ -15664,9 +15673,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

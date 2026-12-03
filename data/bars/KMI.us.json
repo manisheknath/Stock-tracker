@@ -3,7 +3,7 @@
   "name": "Kinder Morgan",
   "market": "US",
   "yahooSymbol": "KMI",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 33.040000915527344,
-      "high": 33.654998779296875,
-      "low": 32.95000076293945,
-      "close": 33.654998779296875,
-      "adjClose": 33.654998779296875,
-      "volume": 4900238
+      "high": 33.79999923706055,
+      "low": 32.93000030517578,
+      "close": 33.5,
+      "adjClose": 33.5,
+      "volume": 14346500
+    },
+    {
+      "date": "2026-12-03",
+      "open": 33.34000015258789,
+      "high": 33.67499923706055,
+      "low": 33.095001220703125,
+      "close": 33.11000061035156,
+      "adjClose": 33.11000061035156,
+      "volume": 11887314
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

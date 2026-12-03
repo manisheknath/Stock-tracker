@@ -3,7 +3,7 @@
   "name": "Hilton Worldwide",
   "market": "US",
   "yahooSymbol": "HLT",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15651,12 +15651,21 @@
     },
     {
       "date": "2026-12-02",
-      "open": 372,
-      "high": 374.20001220703125,
+      "open": 373.8299865722656,
+      "high": 374.3299865722656,
       "low": 368.5299987792969,
-      "close": 370.8599853515625,
-      "adjClose": 370.8599853515625,
-      "volume": 301276
+      "close": 373.5899963378906,
+      "adjClose": 373.5899963378906,
+      "volume": 1191400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 369.8349914550781,
+      "high": 372.8399963378906,
+      "low": 368.239990234375,
+      "close": 368.92999267578125,
+      "adjClose": 368.92999267578125,
+      "volume": 1630548
     }
   ],
   "corporateActions": {
@@ -15745,9 +15754,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

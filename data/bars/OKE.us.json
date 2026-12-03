@@ -3,7 +3,7 @@
   "name": "Oneok",
   "market": "US",
   "yahooSymbol": "OKE",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 90.54000091552734,
-      "high": 92.05999755859375,
+      "high": 92.41000366210938,
       "low": 90.51000213623047,
-      "close": 92.05999755859375,
-      "adjClose": 92.05999755859375,
-      "volume": 687003
+      "close": 91.3499984741211,
+      "adjClose": 91.3499984741211,
+      "volume": 2454900
+    },
+    {
+      "date": "2026-12-03",
+      "open": 90.66000366210938,
+      "high": 91.4749984741211,
+      "low": 90.5,
+      "close": 90.62999725341797,
+      "adjClose": 90.62999725341797,
+      "volume": 2240321
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

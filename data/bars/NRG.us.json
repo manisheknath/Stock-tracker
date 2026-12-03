@@ -3,7 +3,7 @@
   "name": "NRG Energy",
   "market": "US",
   "yahooSymbol": "NRG",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 100.86000061035156,
-      "high": 102.9800033569336,
+      "high": 104,
       "low": 100.75,
-      "close": 102.875,
-      "adjClose": 102.875,
-      "volume": 714507
+      "close": 101.77999877929688,
+      "adjClose": 101.77999877929688,
+      "volume": 2651200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 102.27999877929688,
+      "high": 105.87000274658203,
+      "low": 102.18000030517578,
+      "close": 102.9000015258789,
+      "adjClose": 102.9000015258789,
+      "volume": 4152279
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

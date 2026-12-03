@@ -3,7 +3,7 @@
   "name": "Veeva Systems",
   "market": "US",
   "yahooSymbol": "VEEV",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 267.9100036621094,
-      "high": 272.1499938964844,
+      "high": 273.25,
       "low": 266.5899963378906,
-      "close": 271.92999267578125,
-      "adjClose": 271.92999267578125,
-      "volume": 344874
+      "close": 272.20001220703125,
+      "adjClose": 272.20001220703125,
+      "volume": 1313700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 265.9200134277344,
+      "high": 269.94000244140625,
+      "low": 264.260009765625,
+      "close": 267.4800109863281,
+      "adjClose": 267.4800109863281,
+      "volume": 1745173
     }
   ],
   "corporateActions": {
@@ -15664,9 +15673,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

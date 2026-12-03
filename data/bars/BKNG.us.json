@@ -3,7 +3,7 @@
   "name": "Booking Holdings",
   "market": "US",
   "yahooSymbol": "BKNG",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 151.0800018310547,
-      "high": 151.91000366210938,
+      "high": 153.27000427246094,
       "low": 149.1999969482422,
-      "close": 151.72500610351562,
-      "adjClose": 151.72500610351562,
-      "volume": 1527048
+      "close": 151.39999389648438,
+      "adjClose": 151.39999389648438,
+      "volume": 9246900
+    },
+    {
+      "date": "2026-12-03",
+      "open": 147.75,
+      "high": 148.89999389648438,
+      "low": 146.88999938964844,
+      "close": 147.9199981689453,
+      "adjClose": 147.9199981689453,
+      "volume": 5305790
     }
   ],
   "corporateActions": {
@@ -15716,9 +15725,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

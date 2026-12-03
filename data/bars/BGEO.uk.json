@@ -3,7 +3,7 @@
   "name": "Lion Finance Group",
   "market": "UK",
   "yahooSymbol": "BGEO.L",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15718,7 +15718,7 @@
       "high": 12330,
       "low": 12090,
       "close": 12180,
-      "adjClose": 12180,
+      "adjClose": 12176.7783203125,
       "volume": 62903
     },
     {
@@ -15727,7 +15727,7 @@
       "high": 12470,
       "low": 12050,
       "close": 12050,
-      "adjClose": 12050,
+      "adjClose": 12046.8134765625,
       "volume": 116098
     },
     {
@@ -15736,7 +15736,7 @@
       "high": 12290,
       "low": 11960,
       "close": 12090,
-      "adjClose": 12090,
+      "adjClose": 12086.802734375,
       "volume": 101152
     },
     {
@@ -15745,8 +15745,17 @@
       "high": 12390,
       "low": 11930,
       "close": 12290,
-      "adjClose": 12290,
-      "volume": 84153
+      "adjClose": 12286.75,
+      "volume": 84197
+    },
+    {
+      "date": "2026-12-03",
+      "open": 12220,
+      "high": 12330,
+      "low": 11930,
+      "close": 12310,
+      "adjClose": 12310,
+      "volume": 300908
     }
   ],
   "corporateActions": {
@@ -15803,13 +15812,17 @@
       {
         "date": "2026-09-10",
         "amount": 86.2849
+      },
+      {
+        "date": "2026-12-03",
+        "amount": 97.11461
       }
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1749,
+    "barsAvailable": 1750,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 56
   }
 }

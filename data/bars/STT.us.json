@@ -3,7 +3,7 @@
   "name": "State Street Corporation",
   "market": "US",
   "yahooSymbol": "STT",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15653,10 +15653,19 @@
       "date": "2026-12-02",
       "open": 165.6199951171875,
       "high": 168.75999450683594,
-      "low": 165.4250030517578,
-      "close": 166.4550018310547,
-      "adjClose": 166.4550018310547,
-      "volume": 321279
+      "low": 165.10000610351562,
+      "close": 166.39999389648438,
+      "adjClose": 166.39999389648438,
+      "volume": 1342300
+    },
+    {
+      "date": "2026-12-03",
+      "open": 161.36500549316406,
+      "high": 165.88999938964844,
+      "low": 160.10000610351562,
+      "close": 164.24000549316406,
+      "adjClose": 164.24000549316406,
+      "volume": 1303015
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

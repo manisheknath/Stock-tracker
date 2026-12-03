@@ -3,7 +3,7 @@
   "name": "Albemarle Corporation",
   "market": "US",
   "yahooSymbol": "ALB",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15651,12 +15651,21 @@
     },
     {
       "date": "2026-12-02",
-      "open": 83.24500274658203,
+      "open": 83.25,
       "high": 85.80000305175781,
       "low": 83.0199966430664,
-      "close": 83.87999725341797,
-      "adjClose": 83.87999725341797,
-      "volume": 723167
+      "close": 83.70999908447266,
+      "adjClose": 83.70999908447266,
+      "volume": 1963300
+    },
+    {
+      "date": "2026-12-03",
+      "open": 84.29000091552734,
+      "high": 86.87000274658203,
+      "low": 84.0199966430664,
+      "close": 85.76000213623047,
+      "adjClose": 85.76000213623047,
+      "volume": 1937216
     }
   ],
   "corporateActions": {
@@ -15773,9 +15782,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

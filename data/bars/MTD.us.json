@@ -3,7 +3,7 @@
   "name": "Mettler Toledo",
   "market": "US",
   "yahooSymbol": "MTD",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15653,10 +15653,19 @@
       "date": "2026-12-02",
       "open": 1689.27001953125,
       "high": 1720.9000244140625,
-      "low": 1687.5150146484375,
-      "close": 1711.489990234375,
-      "adjClose": 1711.489990234375,
-      "volume": 37019
+      "low": 1687.52001953125,
+      "close": 1692.97998046875,
+      "adjClose": 1692.97998046875,
+      "volume": 155000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1683.3299560546875,
+      "high": 1700.3399658203125,
+      "low": 1675.2099609375,
+      "close": 1697.699951171875,
+      "adjClose": 1697.699951171875,
+      "volume": 127997
     }
   ],
   "corporateActions": {
@@ -15664,9 +15673,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

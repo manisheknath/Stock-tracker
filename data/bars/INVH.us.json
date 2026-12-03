@@ -3,7 +3,7 @@
   "name": "Invitation Homes",
   "market": "US",
   "yahooSymbol": "INVH",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 27.690000534057617,
-      "high": 27.859899520874023,
+      "high": 28,
       "low": 27.540000915527344,
-      "close": 27.71500015258789,
-      "adjClose": 27.71500015258789,
-      "volume": 1297298
+      "close": 27.959999084472656,
+      "adjClose": 27.959999084472656,
+      "volume": 5449000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 27.8799991607666,
+      "high": 27.940000534057617,
+      "low": 27.350099563598633,
+      "close": 27.549999237060547,
+      "adjClose": 27.549999237060547,
+      "volume": 5160593
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

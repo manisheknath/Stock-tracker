@@ -3,7 +3,7 @@
   "name": "Texas Pacific Land Corporation",
   "market": "US",
   "yahooSymbol": "TPL",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15653,10 +15653,19 @@
       "date": "2026-12-02",
       "open": 277.80999755859375,
       "high": 279.4100036621094,
-      "low": 272.239990234375,
-      "close": 274.239990234375,
-      "adjClose": 274.239990234375,
-      "volume": 150894
+      "low": 272,
+      "close": 274.20001220703125,
+      "adjClose": 274.20001220703125,
+      "volume": 444000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 269.3800048828125,
+      "high": 274.989990234375,
+      "low": 267.95001220703125,
+      "close": 273.8399963378906,
+      "adjClose": 273.8399963378906,
+      "volume": 381608
     }
   ],
   "corporateActions": {
@@ -15786,9 +15795,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

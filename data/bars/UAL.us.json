@@ -3,7 +3,7 @@
   "name": "United Airlines Holdings",
   "market": "US",
   "yahooSymbol": "UAL",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 107.0999984741211,
-      "high": 108.66500091552734,
+      "high": 108.66999816894531,
       "low": 105.80000305175781,
-      "close": 107.30000305175781,
-      "adjClose": 107.30000305175781,
-      "volume": 906473
+      "close": 106.98999786376953,
+      "adjClose": 106.98999786376953,
+      "volume": 2435700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 107.08000183105469,
+      "high": 109.5999984741211,
+      "low": 106.3499984741211,
+      "close": 108.94999694824219,
+      "adjClose": 108.94999694824219,
+      "volume": 2862826
     }
   ],
   "corporateActions": {
@@ -15664,9 +15673,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

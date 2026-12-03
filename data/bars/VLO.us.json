@@ -3,7 +3,7 @@
   "name": "Valero Energy",
   "market": "US",
   "yahooSymbol": "VLO",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 349.760009765625,
-      "high": 359.8699951171875,
+      "high": 359.8900146484375,
       "low": 348.7699890136719,
-      "close": 354.26190185546875,
-      "adjClose": 354.26190185546875,
-      "volume": 693310
+      "close": 356.7200012207031,
+      "adjClose": 356.7200012207031,
+      "volume": 3031200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 350.94000244140625,
+      "high": 361.6050109863281,
+      "low": 350.510009765625,
+      "close": 356.8599853515625,
+      "adjClose": 356.8599853515625,
+      "volume": 2230528
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

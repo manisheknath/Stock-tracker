@@ -3,7 +3,7 @@
   "name": "Charles Schwab Corporation",
   "market": "US",
   "yahooSymbol": "SCHW",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15653,10 +15653,19 @@
       "date": "2026-12-02",
       "open": 94.05999755859375,
       "high": 94.76000213623047,
-      "low": 93.12000274658203,
-      "close": 93.16999816894531,
-      "adjClose": 93.16999816894531,
-      "volume": 2884411
+      "low": 92.23999786376953,
+      "close": 92.36000061035156,
+      "adjClose": 92.36000061035156,
+      "volume": 9135200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 90.16000366210938,
+      "high": 91.5999984741211,
+      "low": 89.7300033569336,
+      "close": 90.52999877929688,
+      "adjClose": 90.52999877929688,
+      "volume": 9710902
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

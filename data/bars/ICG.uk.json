@@ -3,7 +3,7 @@
   "name": "ICG",
   "market": "UK",
   "yahooSymbol": "ICG.L",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15718,7 +15718,7 @@
       "high": 1847,
       "low": 1803,
       "close": 1838,
-      "adjClose": 1838,
+      "adjClose": 1837.7109375,
       "volume": 202606
     },
     {
@@ -15727,7 +15727,7 @@
       "high": 1861,
       "low": 1824,
       "close": 1833,
-      "adjClose": 1833,
+      "adjClose": 1832.7117919921875,
       "volume": 690636
     },
     {
@@ -15736,7 +15736,7 @@
       "high": 1859,
       "low": 1816.5,
       "close": 1856,
-      "adjClose": 1856,
+      "adjClose": 1855.7081298828125,
       "volume": 494571
     },
     {
@@ -15745,8 +15745,17 @@
       "high": 1865,
       "low": 1829,
       "close": 1844,
-      "adjClose": 1844,
-      "volume": 1500021
+      "adjClose": 1843.7100830078125,
+      "volume": 1500027
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1806,
+      "high": 1824,
+      "low": 1788,
+      "close": 1798,
+      "adjClose": 1798,
+      "volume": 1314072
     }
   ],
   "corporateActions": {
@@ -15803,13 +15812,17 @@
       {
         "date": "2026-06-11",
         "amount": 59.3
+      },
+      {
+        "date": "2026-12-03",
+        "amount": 29
       }
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1749,
+    "barsAvailable": 1750,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 56
   }
 }

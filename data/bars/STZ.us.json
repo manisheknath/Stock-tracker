@@ -3,7 +3,7 @@
   "name": "Constellation Brands",
   "market": "US",
   "yahooSymbol": "STZ",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 145.0399932861328,
-      "high": 145.9949951171875,
-      "low": 144.5399932861328,
-      "close": 145.52000427246094,
-      "adjClose": 145.52000427246094,
-      "volume": 361841
+      "high": 146,
+      "low": 143.75,
+      "close": 143.88999938964844,
+      "adjClose": 143.88999938964844,
+      "volume": 1450600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 142,
+      "high": 144.89010620117188,
+      "low": 141.27999877929688,
+      "close": 144.61000061035156,
+      "adjClose": 144.61000061035156,
+      "volume": 1647270
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

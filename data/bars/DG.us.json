@@ -3,7 +3,7 @@
   "name": "Dollar General",
   "market": "US",
   "yahooSymbol": "DG",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15653,10 +15653,19 @@
       "date": "2026-12-02",
       "open": 135.19000244140625,
       "high": 135.64999389648438,
-      "low": 130.15499877929688,
-      "close": 130.49000549316406,
-      "adjClose": 130.49000549316406,
-      "volume": 1491887
+      "low": 130.0500030517578,
+      "close": 133.32000732421875,
+      "adjClose": 133.32000732421875,
+      "volume": 4985800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 126.70999908447266,
+      "high": 134.625,
+      "low": 126.70999908447266,
+      "close": 134.02000427246094,
+      "adjClose": 134.02000427246094,
+      "volume": 5027227
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

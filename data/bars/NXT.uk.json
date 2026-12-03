@@ -3,7 +3,7 @@
   "name": "Next plc",
   "market": "UK",
   "yahooSymbol": "NXT.L",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15718,7 +15718,7 @@
       "high": 16015,
       "low": 15810,
       "close": 15865,
-      "adjClose": 15865,
+      "adjClose": 15864.0234375,
       "volume": 139192
     },
     {
@@ -15727,7 +15727,7 @@
       "high": 15885,
       "low": 15710,
       "close": 15860,
-      "adjClose": 15860,
+      "adjClose": 15859.0234375,
       "volume": 545821
     },
     {
@@ -15736,7 +15736,7 @@
       "high": 15985,
       "low": 15680,
       "close": 15985,
-      "adjClose": 15985,
+      "adjClose": 15984.015625,
       "volume": 483365
     },
     {
@@ -15745,8 +15745,17 @@
       "high": 16065,
       "low": 15895,
       "close": 15915,
-      "adjClose": 15915,
-      "volume": 222209
+      "adjClose": 15914.0205078125,
+      "volume": 222229
+    },
+    {
+      "date": "2026-12-03",
+      "open": 15750,
+      "high": 15890,
+      "low": 15680,
+      "close": 15725,
+      "adjClose": 15725,
+      "volume": 154588
     }
   ],
   "corporateActions": {
@@ -15799,13 +15808,17 @@
       {
         "date": "2026-07-02",
         "amount": 181
+      },
+      {
+        "date": "2026-12-03",
+        "amount": 98
       }
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1749,
+    "barsAvailable": 1750,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 56
   }
 }

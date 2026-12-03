@@ -3,7 +3,7 @@
   "name": "HSBC",
   "market": "UK",
   "yahooSymbol": "HSBA.L",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15737,7 +15737,16 @@
       "low": 1277,
       "close": 1293,
       "adjClose": 1293,
-      "volume": 18466636
+      "volume": 22370854
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1298.4000244140625,
+      "high": 1301.5999755859375,
+      "low": 1272.4000244140625,
+      "close": 1292,
+      "adjClose": 1292,
+      "volume": 22420105
     }
   ],
   "corporateActions": {
@@ -15826,9 +15835,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 57
   }
 }

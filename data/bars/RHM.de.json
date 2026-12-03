@@ -3,7 +3,7 @@
   "name": "Rheinmetall",
   "market": "DE",
   "yahooSymbol": "RHM.DE",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15877,11 +15877,20 @@
     {
       "date": "2026-12-02",
       "open": 770,
-      "high": 775.2000122070312,
+      "high": 775.5,
       "low": 755.7999877929688,
       "close": 769.0999755859375,
       "adjClose": 769.0999755859375,
-      "volume": 176793
+      "volume": 176885
+    },
+    {
+      "date": "2026-12-03",
+      "open": 777.7999877929688,
+      "high": 787.7999877929688,
+      "low": 761.7000122070312,
+      "close": 765.4000244140625,
+      "adjClose": 765.4000244140625,
+      "volume": 222239
     }
   ],
   "corporateActions": {
@@ -15918,9 +15927,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1764,
+    "barsAvailable": 1765,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 41
   }
 }

@@ -3,7 +3,7 @@
   "name": "Lennox International",
   "market": "US",
   "yahooSymbol": "LII",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 340.5299987792969,
-      "high": 350.214599609375,
-      "low": 339.3949890136719,
-      "close": 344,
-      "adjClose": 344,
-      "volume": 304177
+      "high": 357.4599914550781,
+      "low": 339.3999938964844,
+      "close": 354.2699890136719,
+      "adjClose": 354.2699890136719,
+      "volume": 1097400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 350.3999938964844,
+      "high": 364.2900085449219,
+      "low": 352.25,
+      "close": 363.1499938964844,
+      "adjClose": 363.1499938964844,
+      "volume": 893641
     }
   ],
   "corporateActions": {
@@ -15773,9 +15782,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

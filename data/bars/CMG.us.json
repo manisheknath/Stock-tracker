@@ -3,7 +3,7 @@
   "name": "Chipotle Mexican Grill",
   "market": "US",
   "yahooSymbol": "CMG",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 38.54999923706055,
-      "high": 38.834999084472656,
+      "high": 38.84000015258789,
       "low": 37.9900016784668,
-      "close": 38.564998626708984,
-      "adjClose": 38.564998626708984,
-      "volume": 4137226
+      "close": 38.0099983215332,
+      "adjClose": 38.0099983215332,
+      "volume": 10823200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 37.63999938964844,
+      "high": 38.67559814453125,
+      "low": 37.53990173339844,
+      "close": 38.599998474121094,
+      "adjClose": 38.599998474121094,
+      "volume": 9793219
     }
   ],
   "corporateActions": {
@@ -15671,9 +15680,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

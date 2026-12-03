@@ -3,7 +3,7 @@
   "name": "Loews Corporation",
   "market": "US",
   "yahooSymbol": "L",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 109.26000213623047,
-      "high": 109.9749984741211,
-      "low": 108.97250366210938,
-      "close": 109,
-      "adjClose": 109,
-      "volume": 187009
+      "high": 109.9800033569336,
+      "low": 108.83999633789062,
+      "close": 109.20999908447266,
+      "adjClose": 109.20999908447266,
+      "volume": 840000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 107.98999786376953,
+      "high": 108.66500091552734,
+      "low": 106.94999694824219,
+      "close": 108.12999725341797,
+      "adjClose": 108.12999725341797,
+      "volume": 1090622
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

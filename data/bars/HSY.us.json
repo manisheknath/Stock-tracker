@@ -3,7 +3,7 @@
   "name": "Hershey Company (The)",
   "market": "US",
   "yahooSymbol": "HSY",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 177.4499969482422,
-      "high": 179.6199951171875,
+      "high": 180.57000732421875,
       "low": 176.00999450683594,
-      "close": 179.53500366210938,
-      "adjClose": 179.53500366210938,
-      "volume": 358681
+      "close": 177.9600067138672,
+      "adjClose": 177.9600067138672,
+      "volume": 1361600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 174.35000610351562,
+      "high": 177.64500427246094,
+      "low": 172,
+      "close": 176.9600067138672,
+      "adjClose": 176.9600067138672,
+      "volume": 3764705
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

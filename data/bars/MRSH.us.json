@@ -3,7 +3,7 @@
   "name": "Marsh McLennan",
   "market": "US",
   "yahooSymbol": "MRSH",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 212.8300018310547,
-      "high": 214.5850067138672,
+      "high": 214.91000366210938,
       "low": 212.1300048828125,
-      "close": 213.67999267578125,
-      "adjClose": 213.67999267578125,
-      "volume": 748472
+      "close": 214.41000366210938,
+      "adjClose": 214.41000366210938,
+      "volume": 2102100
+    },
+    {
+      "date": "2026-12-03",
+      "open": 211.05999755859375,
+      "high": 213.5399932861328,
+      "low": 210.24000549316406,
+      "close": 213.47000122070312,
+      "adjClose": 213.47000122070312,
+      "volume": 1774857
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

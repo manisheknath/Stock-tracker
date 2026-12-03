@@ -3,7 +3,7 @@
   "name": "Zebra Technologies",
   "market": "US",
   "yahooSymbol": "ZBRA",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 328.8599853515625,
-      "high": 334.94000244140625,
+      "high": 335,
       "low": 323.3699951171875,
-      "close": 334.7850036621094,
-      "adjClose": 334.7850036621094,
-      "volume": 90277
+      "close": 329.44000244140625,
+      "adjClose": 329.44000244140625,
+      "volume": 319900
+    },
+    {
+      "date": "2026-12-03",
+      "open": 329.44000244140625,
+      "high": 332.82000732421875,
+      "low": 325.04998779296875,
+      "close": 328.8900146484375,
+      "adjClose": 328.8900146484375,
+      "volume": 294575
     }
   ],
   "corporateActions": {
@@ -15664,9 +15673,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

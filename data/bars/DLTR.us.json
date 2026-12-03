@@ -3,7 +3,7 @@
   "name": "Dollar Tree",
   "market": "US",
   "yahooSymbol": "DLTR",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 143,
-      "high": 145.0449981689453,
+      "high": 147.91000366210938,
       "low": 141.52000427246094,
-      "close": 144.02000427246094,
-      "adjClose": 144.02000427246094,
-      "volume": 395273
+      "close": 147.69000244140625,
+      "adjClose": 147.69000244140625,
+      "volume": 2384300
+    },
+    {
+      "date": "2026-12-03",
+      "open": 145.1300048828125,
+      "high": 148.72999572753906,
+      "low": 144.25,
+      "close": 148.39999389648438,
+      "adjClose": 148.39999389648438,
+      "volume": 1792498
     }
   ],
   "corporateActions": {
@@ -15664,9 +15673,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

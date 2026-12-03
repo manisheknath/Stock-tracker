@@ -3,7 +3,7 @@
   "name": "General Dynamics",
   "market": "US",
   "yahooSymbol": "GD",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 371.6499938964844,
-      "high": 374.2200012207031,
-      "low": 370.49700927734375,
-      "close": 372.7300109863281,
-      "adjClose": 372.7300109863281,
-      "volume": 251306
+      "high": 374.3900146484375,
+      "low": 370.5,
+      "close": 371.4800109863281,
+      "adjClose": 371.4800109863281,
+      "volume": 800900
+    },
+    {
+      "date": "2026-12-03",
+      "open": 371.5,
+      "high": 375.614990234375,
+      "low": 372.1549987792969,
+      "close": 374.1700134277344,
+      "adjClose": 374.1700134277344,
+      "volume": 927710
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

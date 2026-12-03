@@ -3,7 +3,7 @@
   "name": "IHG Hotels & Resorts",
   "market": "UK",
   "yahooSymbol": "IHG.L",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "LSE",
   "bars": [
@@ -15743,10 +15743,19 @@
       "date": "2026-12-02",
       "open": 176.10000610351562,
       "high": 178.14999389648438,
-      "low": 176.10000610351562,
+      "low": 174,
       "close": 177.3000030517578,
       "adjClose": 177.3000030517578,
-      "volume": 192397
+      "volume": 193139
+    },
+    {
+      "date": "2026-12-03",
+      "open": 177.35000610351562,
+      "high": 181.39999389648438,
+      "low": 177.35000610351562,
+      "close": 181.0500030517578,
+      "adjClose": 181.0500030517578,
+      "volume": 261122
     }
   ],
   "corporateActions": {
@@ -15795,9 +15804,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1749,
+    "barsAvailable": 1750,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 56
   }
 }

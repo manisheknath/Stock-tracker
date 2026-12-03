@@ -3,7 +3,7 @@
   "name": "Ralph Lauren Corporation",
   "market": "US",
   "yahooSymbol": "RL",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 406.3999938964844,
-      "high": 410.239990234375,
+      "high": 411.5,
       "low": 402.8800048828125,
-      "close": 407,
-      "adjClose": 407,
-      "volume": 125466
+      "close": 408.9800109863281,
+      "adjClose": 408.9800109863281,
+      "volume": 515400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 403.5,
+      "high": 406,
+      "low": 398.739990234375,
+      "close": 404.55999755859375,
+      "adjClose": 404.55999755859375,
+      "volume": 451371
     }
   ],
   "corporateActions": {
@@ -15757,9 +15766,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

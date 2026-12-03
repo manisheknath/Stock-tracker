@@ -3,7 +3,7 @@
   "name": "DuPont",
   "market": "US",
   "yahooSymbol": "DD",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15654,9 +15654,18 @@
       "open": 157.75,
       "high": 158.75,
       "low": 155.8800048828125,
-      "close": 156.875,
-      "adjClose": 156.875,
-      "volume": 799355
+      "close": 156.80999755859375,
+      "adjClose": 156.80999755859375,
+      "volume": 1879600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 156.75,
+      "high": 160.33999633789062,
+      "low": 153.25999450683594,
+      "close": 160.27000427246094,
+      "adjClose": 160.27000427246094,
+      "volume": 858894
     }
   ],
   "corporateActions": {
@@ -15790,9 +15799,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

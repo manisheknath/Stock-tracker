@@ -3,7 +3,7 @@
   "name": "Altria",
   "market": "US",
   "yahooSymbol": "MO",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 76.4800033569336,
-      "high": 77.29499816894531,
+      "high": 77.44000244140625,
       "low": 76.02999877929688,
-      "close": 77.16999816894531,
-      "adjClose": 77.16999816894531,
-      "volume": 1778617
+      "close": 77.33999633789062,
+      "adjClose": 77.33999633789062,
+      "volume": 6248000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 76.95999908447266,
+      "high": 77.5,
+      "low": 76.51000213623047,
+      "close": 77.12999725341797,
+      "adjClose": 77.12999725341797,
+      "volume": 5101106
     }
   ],
   "corporateActions": {
@@ -15773,9 +15782,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

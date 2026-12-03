@@ -3,7 +3,7 @@
   "name": "Fidelity National Information Services",
   "market": "US",
   "yahooSymbol": "FIS",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 26.90999984741211,
-      "high": 27.385900497436523,
-      "low": 26.844999313354492,
-      "close": 26.844999313354492,
-      "adjClose": 26.844999313354492,
-      "volume": 1667420
+      "high": 27.389999389648438,
+      "low": 26.790000915527344,
+      "close": 26.90999984741211,
+      "adjClose": 26.90999984741211,
+      "volume": 5335600
+    },
+    {
+      "date": "2026-12-03",
+      "open": 26.25,
+      "high": 26.399999618530273,
+      "low": 25.735000610351562,
+      "close": 26.1299991607666,
+      "adjClose": 26.1299991607666,
+      "volume": 9696236
     }
   ],
   "corporateActions": {
@@ -15773,9 +15782,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

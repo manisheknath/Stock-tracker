@@ -3,7 +3,7 @@
   "name": "Quanta Services",
   "market": "US",
   "yahooSymbol": "PWR",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 652,
-      "high": 689.9498901367188,
+      "high": 689.9500122070312,
       "low": 644,
-      "close": 679.4600219726562,
-      "adjClose": 679.4600219726562,
-      "volume": 724217
+      "close": 679.75,
+      "adjClose": 679.75,
+      "volume": 1854800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 687.469970703125,
+      "high": 701.3300170898438,
+      "low": 678.155029296875,
+      "close": 680.280029296875,
+      "adjClose": 680.280029296875,
+      "volume": 1820092
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

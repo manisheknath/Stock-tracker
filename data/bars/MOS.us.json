@@ -3,7 +3,7 @@
   "name": "Mosaic Company (The)",
   "market": "US",
   "yahooSymbol": "MOS",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 21.739999771118164,
-      "high": 21.985000610351562,
-      "low": 21.498199462890625,
-      "close": 21.65999984741211,
-      "adjClose": 21.65999984741211,
-      "volume": 1794621
+      "high": 21.989999771118164,
+      "low": 21.5,
+      "close": 21.8799991607666,
+      "adjClose": 21.8799991607666,
+      "volume": 5243200
+    },
+    {
+      "date": "2026-12-03",
+      "open": 21.950000762939453,
+      "high": 22.010000228881836,
+      "low": 21.34000015258789,
+      "close": 21.8799991607666,
+      "adjClose": 21.8799991607666,
+      "volume": 6828901
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

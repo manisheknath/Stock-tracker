@@ -3,7 +3,7 @@
   "name": "Marriott International",
   "market": "US",
   "yahooSymbol": "MAR",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15651,12 +15651,21 @@
     },
     {
       "date": "2026-12-02",
-      "open": 425.7099914550781,
+      "open": 426.4599914550781,
       "high": 429.3900146484375,
-      "low": 422.25,
-      "close": 424.1650085449219,
-      "adjClose": 424.1650085449219,
-      "volume": 279062
+      "low": 422.20001220703125,
+      "close": 427.1600036621094,
+      "adjClose": 427.1600036621094,
+      "volume": 1429500
+    },
+    {
+      "date": "2026-12-03",
+      "open": 424.5,
+      "high": 427.8599853515625,
+      "low": 422.8599853515625,
+      "close": 424.04998779296875,
+      "adjClose": 424.04998779296875,
+      "volume": 974047
     }
   ],
   "corporateActions": {
@@ -15745,9 +15754,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Alexandria Real Estate Equities",
   "market": "US",
   "yahooSymbol": "ARE",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 43.290000915527344,
-      "high": 43.44499969482422,
-      "low": 39.79999923706055,
-      "close": 39.994998931884766,
-      "adjClose": 39.994998931884766,
-      "volume": 1825074
+      "high": 43.470001220703125,
+      "low": 38.540000915527344,
+      "close": 40.150001525878906,
+      "adjClose": 40.150001525878906,
+      "volume": 7027700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 39.630001068115234,
+      "high": 40,
+      "low": 38.630001068115234,
+      "close": 39.369998931884766,
+      "adjClose": 39.369998931884766,
+      "volume": 3759472
     }
   ],
   "corporateActions": {
@@ -15773,9 +15782,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Lilly (Eli)",
   "market": "US",
   "yahooSymbol": "LLY",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 1390.800048828125,
-      "high": 1423.489990234375,
-      "low": 1390.9150390625,
-      "close": 1412.989990234375,
-      "adjClose": 1412.989990234375,
-      "volume": 1324750
+      "high": 1423.5,
+      "low": 1390.550048828125,
+      "close": 1410.550048828125,
+      "adjClose": 1410.550048828125,
+      "volume": 3399900
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1413,
+      "high": 1415.8499755859375,
+      "low": 1374.1766357421875,
+      "close": 1390.949951171875,
+      "adjClose": 1390.949951171875,
+      "volume": 2378415
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

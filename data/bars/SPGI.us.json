@@ -3,7 +3,7 @@
   "name": "S&P Global",
   "market": "US",
   "yahooSymbol": "SPGI",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 463.1300048828125,
-      "high": 472.20001220703125,
+      "high": 472.45001220703125,
       "low": 463.1300048828125,
-      "close": 468.260009765625,
-      "adjClose": 468.260009765625,
-      "volume": 412996
+      "close": 468,
+      "adjClose": 468,
+      "volume": 1333000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 459.6000061035156,
+      "high": 462.05999755859375,
+      "low": 455.3699951171875,
+      "close": 461.07000732421875,
+      "adjClose": 461.07000732421875,
+      "volume": 1435605
     }
   ],
   "corporateActions": {
@@ -15784,9 +15793,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

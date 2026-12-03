@@ -3,7 +3,7 @@
   "name": "Emerson Electric",
   "market": "US",
   "yahooSymbol": "EMR",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 170,
-      "high": 170.8699951171875,
-      "low": 168.74000549316406,
-      "close": 169.4149932861328,
-      "adjClose": 169.4149932861328,
-      "volume": 905413
+      "high": 170.8800048828125,
+      "low": 167.69000244140625,
+      "close": 167.8000030517578,
+      "adjClose": 167.8000030517578,
+      "volume": 2878400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 167.38999938964844,
+      "high": 172.2899932861328,
+      "low": 167.03500366210938,
+      "close": 169.5,
+      "adjClose": 169.5,
+      "volume": 2097645
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

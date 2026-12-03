@@ -3,7 +3,7 @@
   "name": "J.B. Hunt",
   "market": "US",
   "yahooSymbol": "JBHT",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15651,12 +15651,21 @@
     },
     {
       "date": "2026-12-02",
-      "open": 240.2899932861328,
-      "high": 242.05499267578125,
+      "open": 240.0399932861328,
+      "high": 242.05999755859375,
       "low": 237,
-      "close": 239.80999755859375,
-      "adjClose": 239.80999755859375,
-      "volume": 244610
+      "close": 237.5,
+      "adjClose": 237.5,
+      "volume": 854000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 236.10000610351562,
+      "high": 239.97000122070312,
+      "low": 233.3000030517578,
+      "close": 238.92999267578125,
+      "adjClose": 238.92999267578125,
+      "volume": 1006964
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

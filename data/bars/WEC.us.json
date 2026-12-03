@@ -3,7 +3,7 @@
   "name": "WEC Energy Group",
   "market": "US",
   "yahooSymbol": "WEC",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 117.9000015258789,
-      "high": 118.91000366210938,
+      "high": 119.16000366210938,
       "low": 117.66999816894531,
-      "close": 118.69999694824219,
-      "adjClose": 118.69999694824219,
-      "volume": 390308
+      "close": 118.75,
+      "adjClose": 118.75,
+      "volume": 1846400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 118.27999877929688,
+      "high": 119.6050033569336,
+      "low": 117.66000366210938,
+      "close": 119.33000183105469,
+      "adjClose": 119.33000183105469,
+      "volume": 2014099
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

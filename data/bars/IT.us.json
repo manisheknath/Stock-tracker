@@ -3,7 +3,7 @@
   "name": "Gartner",
   "market": "US",
   "yahooSymbol": "IT",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 182.8000030517578,
-      "high": 186.24000549316406,
-      "low": 181.42750549316406,
-      "close": 186.0449981689453,
-      "adjClose": 186.0449981689453,
-      "volume": 173367
+      "high": 186.30999755859375,
+      "low": 181.10000610351562,
+      "close": 183.39999389648438,
+      "adjClose": 183.39999389648438,
+      "volume": 728800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 178.57000732421875,
+      "high": 185.27000427246094,
+      "low": 177.36000061035156,
+      "close": 185,
+      "adjClose": 185,
+      "volume": 819080
     }
   ],
   "corporateActions": {
@@ -15664,9 +15673,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

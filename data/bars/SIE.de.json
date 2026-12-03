@@ -3,7 +3,7 @@
   "name": "Siemens",
   "market": "DE",
   "yahooSymbol": "SIE.DE",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15881,7 +15881,16 @@
       "low": 257.8999938964844,
       "close": 260.95001220703125,
       "adjClose": 260.95001220703125,
-      "volume": 771741
+      "volume": 771919
+    },
+    {
+      "date": "2026-12-03",
+      "open": 263.95001220703125,
+      "high": 270.45001220703125,
+      "low": 263.3999938964844,
+      "close": 269.25,
+      "adjClose": 269.25,
+      "volume": 883836
     }
   ],
   "corporateActions": {
@@ -15918,9 +15927,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1764,
+    "barsAvailable": 1765,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 41
   }
 }

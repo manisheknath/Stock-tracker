@@ -3,7 +3,7 @@
   "name": "Public Storage",
   "market": "US",
   "yahooSymbol": "PSA",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 330,
-      "high": 333.20001220703125,
+      "high": 334.0299987792969,
       "low": 327.30999755859375,
-      "close": 332.20721435546875,
-      "adjClose": 332.20721435546875,
-      "volume": 176833
+      "close": 333.9599914550781,
+      "adjClose": 333.9599914550781,
+      "volume": 785800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 332.760009765625,
+      "high": 335.93499755859375,
+      "low": 330.4800109863281,
+      "close": 334.9599914550781,
+      "adjClose": 334.9599914550781,
+      "volume": 712246
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

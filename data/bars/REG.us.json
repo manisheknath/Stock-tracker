@@ -3,7 +3,7 @@
   "name": "Regency Centers",
   "market": "US",
   "yahooSymbol": "REG",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 74.2300033569336,
-      "high": 74.4800033569336,
-      "low": 73.7750015258789,
-      "close": 74.4000015258789,
-      "adjClose": 74.4000015258789,
-      "volume": 359770
+      "high": 74.79000091552734,
+      "low": 73.77999877929688,
+      "close": 74.75,
+      "adjClose": 74.75,
+      "volume": 1864000
+    },
+    {
+      "date": "2026-12-03",
+      "open": 74.55000305175781,
+      "high": 75.08499908447266,
+      "low": 73.66000366210938,
+      "close": 75.05000305175781,
+      "adjClose": 75.05000305175781,
+      "volume": 2368747
     }
   ],
   "corporateActions": {
@@ -15773,9 +15782,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }

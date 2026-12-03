@@ -3,7 +3,7 @@
   "name": "Experian",
   "market": "UK",
   "yahooSymbol": "EXPN.L",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15737,7 +15737,16 @@
       "low": 3093,
       "close": 3165,
       "adjClose": 3165,
-      "volume": 2488883
+      "volume": 2488915
+    },
+    {
+      "date": "2026-12-03",
+      "open": 3126,
+      "high": 3172,
+      "low": 3098,
+      "close": 3136,
+      "adjClose": 3136,
+      "volume": 1485069
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 57
   }
 }

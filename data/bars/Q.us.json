@@ -3,7 +3,7 @@
   "name": "Qnity Electronics",
   "market": "US",
   "yahooSymbol": "Q",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -2494,11 +2494,20 @@
     {
       "date": "2026-12-02",
       "open": 117.5,
-      "high": 119.78500366210938,
-      "low": 117,
-      "close": 118.86000061035156,
-      "adjClose": 118.86000061035156,
-      "volume": 809349
+      "high": 119.99800109863281,
+      "low": 116.7750015258789,
+      "close": 117.1500015258789,
+      "adjClose": 117.1500015258789,
+      "volume": 2364800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 118.41999816894531,
+      "high": 122.63999938964844,
+      "low": 116.84500122070312,
+      "close": 121.69000244140625,
+      "adjClose": 121.69000244140625,
+      "volume": 1627277
     }
   ],
   "corporateActions": {
@@ -2527,9 +2536,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 277,
+    "barsAvailable": 278,
     "firstDate": "2025-10-27",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 11
   }
 }

@@ -3,7 +3,7 @@
   "name": "Stanley Black & Decker",
   "market": "US",
   "yahooSymbol": "SWK",
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15652,11 +15652,20 @@
     {
       "date": "2026-12-02",
       "open": 111.80000305175781,
-      "high": 112.94000244140625,
+      "high": 112.94999694824219,
       "low": 110.88999938964844,
-      "close": 112.44999694824219,
-      "adjClose": 112.44999694824219,
-      "volume": 313679
+      "close": 111.86000061035156,
+      "adjClose": 111.86000061035156,
+      "volume": 1193700
+    },
+    {
+      "date": "2026-12-03",
+      "open": 112.11000061035156,
+      "high": 112.98999786376953,
+      "low": 108.76000213623047,
+      "close": 109.36000061035156,
+      "adjClose": 109.36000061035156,
+      "volume": 1841932
     }
   ],
   "corporateActions": {
@@ -15777,9 +15786,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1739,
+    "barsAvailable": 1740,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-03",
     "gaps": 66
   }
 }
