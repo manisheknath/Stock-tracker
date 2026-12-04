@@ -3,7 +3,7 @@
   "name": "Deutsche Börse",
   "market": "DE",
   "yahooSymbol": "DB1.DE",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15890,7 +15890,16 @@
       "low": 305.29998779296875,
       "close": 310.3999938964844,
       "adjClose": 310.3999938964844,
-      "volume": 573523
+      "volume": 573988
+    },
+    {
+      "date": "2026-12-04",
+      "open": 313.8999938964844,
+      "high": 316.3999938964844,
+      "low": 312.3999938964844,
+      "close": 315.1000061035156,
+      "adjClose": 315.1000061035156,
+      "volume": 74554
     }
   ],
   "corporateActions": {
@@ -15927,9 +15936,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1765,
+    "barsAvailable": 1766,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 41
   }
 }

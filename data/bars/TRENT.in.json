@@ -3,7 +3,7 @@
   "name": "Trent",
   "market": "IN",
   "yahooSymbol": "TRENT.NS",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15423,6 +15423,24 @@
       "close": 3450,
       "adjClose": 3450,
       "volume": 2459615
+    },
+    {
+      "date": "2026-12-03",
+      "open": 3451,
+      "high": 3463.199951171875,
+      "low": 3372,
+      "close": 3445,
+      "adjClose": 3445,
+      "volume": 1054703
+    },
+    {
+      "date": "2026-12-04",
+      "open": 3439.89990234375,
+      "high": 3439.89990234375,
+      "low": 3308,
+      "close": 3354.300048828125,
+      "adjClose": 3354.300048828125,
+      "volume": 866927
     }
   ],
   "corporateActions": {
@@ -15470,9 +15488,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1713,
+    "barsAvailable": 1715,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-04",
     "gaps": 93
   }
 }

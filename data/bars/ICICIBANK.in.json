@@ -3,7 +3,7 @@
   "name": "ICICI Bank",
   "market": "IN",
   "yahooSymbol": "ICICIBANK.NS",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15423,6 +15423,24 @@
       "close": 1650,
       "adjClose": 1650,
       "volume": 12884537
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1667,
+      "high": 1668.800048828125,
+      "low": 1634.9000244140625,
+      "close": 1643,
+      "adjClose": 1643,
+      "volume": 14556729
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1646.9000244140625,
+      "high": 1667.4000244140625,
+      "low": 1630.699951171875,
+      "close": 1663,
+      "adjClose": 1663,
+      "volume": 11492660
     }
   ],
   "corporateActions": {
@@ -15455,9 +15473,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1713,
+    "barsAvailable": 1715,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-04",
     "gaps": 93
   }
 }

@@ -3,7 +3,7 @@
   "name": "Munich Re",
   "market": "DE",
   "yahooSymbol": "MUV2.DE",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15887,10 +15887,19 @@
       "date": "2026-12-03",
       "open": 583.7999877929688,
       "high": 584,
-      "low": 565.5999755859375,
+      "low": 565.4000244140625,
       "close": 570,
       "adjClose": 570,
-      "volume": 342084
+      "volume": 342442
+    },
+    {
+      "date": "2026-12-04",
+      "open": 566.2000122070312,
+      "high": 569.2000122070312,
+      "low": 555.4000244140625,
+      "close": 569,
+      "adjClose": 569,
+      "volume": 109711
     }
   ],
   "corporateActions": {
@@ -15927,9 +15936,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1765,
+    "barsAvailable": 1766,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 41
   }
 }

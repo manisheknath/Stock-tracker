@@ -3,7 +3,7 @@
   "name": "SBI Life Insurance Company",
   "market": "IN",
   "yahooSymbol": "SBILIFE.NS",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15423,6 +15423,24 @@
       "close": 1842.4000244140625,
       "adjClose": 1842.4000244140625,
       "volume": 1052561
+    },
+    {
+      "date": "2026-12-03",
+      "open": 1853,
+      "high": 1857.9000244140625,
+      "low": 1823.0999755859375,
+      "close": 1841.199951171875,
+      "adjClose": 1841.199951171875,
+      "volume": 622613
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1840,
+      "high": 1850.699951171875,
+      "low": 1821.9000244140625,
+      "close": 1825.300048828125,
+      "adjClose": 1825.300048828125,
+      "volume": 580660
     }
   ],
   "corporateActions": {
@@ -15455,9 +15473,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1713,
+    "barsAvailable": 1715,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-04",
     "gaps": 93
   }
 }

@@ -3,7 +3,7 @@
   "name": "Autotrader Group",
   "market": "UK",
   "yahooSymbol": "AUTO.L",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15755,7 +15755,16 @@
       "low": 534.4000244140625,
       "close": 543,
       "adjClose": 543,
-      "volume": 1553046
+      "volume": 1553042
+    },
+    {
+      "date": "2026-12-04",
+      "open": 547.2000122070312,
+      "high": 554.7999877929688,
+      "low": 547,
+      "close": 552.9000244140625,
+      "adjClose": 552.9000244140625,
+      "volume": 223164
     }
   ],
   "corporateActions": {
@@ -15812,9 +15821,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1750,
+    "barsAvailable": 1751,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 56
   }
 }

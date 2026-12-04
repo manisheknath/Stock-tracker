@@ -3,7 +3,7 @@
   "name": "Muthoot Finance",
   "market": "IN",
   "yahooSymbol": "MUTHOOTFIN.NS",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15423,6 +15423,24 @@
       "close": 2486.10009765625,
       "adjClose": 2486.10009765625,
       "volume": 604891
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2510,
+      "high": 2579.300048828125,
+      "low": 2505.10009765625,
+      "close": 2524.699951171875,
+      "adjClose": 2524.699951171875,
+      "volume": 1101259
+    },
+    {
+      "date": "2026-12-04",
+      "open": 2535,
+      "high": 2535.10009765625,
+      "low": 2472.300048828125,
+      "close": 2485.199951171875,
+      "adjClose": 2485.199951171875,
+      "volume": 1093350
     }
   ],
   "corporateActions": {
@@ -15459,9 +15477,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1713,
+    "barsAvailable": 1715,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-04",
     "gaps": 93
   }
 }

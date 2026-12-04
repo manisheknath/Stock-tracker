@@ -3,7 +3,7 @@
   "name": "Jio Financial Services",
   "market": "IN",
   "yahooSymbol": "JIOFIN.NS",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -7296,6 +7296,24 @@
       "close": 219.3000030517578,
       "adjClose": 219.3000030517578,
       "volume": 10530577
+    },
+    {
+      "date": "2026-12-03",
+      "open": 219.4199981689453,
+      "high": 221.17999267578125,
+      "low": 218.00999450683594,
+      "close": 218.10000610351562,
+      "adjClose": 218.10000610351562,
+      "volume": 6718976
+    },
+    {
+      "date": "2026-12-04",
+      "open": 218.10000610351562,
+      "high": 218.67999267578125,
+      "low": 214.75,
+      "close": 216.5,
+      "adjClose": 216.5,
+      "volume": 9917589
     }
   ],
   "corporateActions": {
@@ -7312,9 +7330,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 810,
+    "barsAvailable": 812,
     "firstDate": "2023-08-21",
-    "lastDate": "2026-12-02",
+    "lastDate": "2026-12-04",
     "gaps": 48
   }
 }

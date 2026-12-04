@@ -3,7 +3,7 @@
   "name": "RELX",
   "market": "UK",
   "yahooSymbol": "REL.L",
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15751,11 +15751,20 @@
     {
       "date": "2026-12-03",
       "open": 3113,
-      "high": 3135.814208984375,
+      "high": 3135.81396484375,
       "low": 3067.802001953125,
       "close": 3099,
       "adjClose": 3099,
-      "volume": 2002872
+      "volume": 2123323
+    },
+    {
+      "date": "2026-12-04",
+      "open": 3180,
+      "high": 3221,
+      "low": 3152,
+      "close": 3194,
+      "adjClose": 3194,
+      "volume": 515310
     }
   ],
   "corporateActions": {
@@ -15820,9 +15829,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1750,
+    "barsAvailable": 1751,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 56
   }
 }
