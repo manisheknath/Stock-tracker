@@ -3,7 +3,7 @@
   "name": "Evergy",
   "market": "US",
   "yahooSymbol": "EVRG",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15666,6 +15666,15 @@
       "close": 88.26000213623047,
       "adjClose": 88.26000213623047,
       "volume": 1549800
+    },
+    {
+      "date": "2026-12-04",
+      "open": 88.83000183105469,
+      "high": 89.08000183105469,
+      "low": 87.91999816894531,
+      "close": 88.1500015258789,
+      "adjClose": 88.1500015258789,
+      "volume": 2132600
     }
   ],
   "corporateActions": {
@@ -15786,9 +15795,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

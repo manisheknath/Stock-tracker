@@ -3,7 +3,7 @@
   "name": "Cummins",
   "market": "US",
   "yahooSymbol": "CMI",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15666,6 +15666,15 @@
       "close": 456.510009765625,
       "adjClose": 456.510009765625,
       "volume": 1226800
+    },
+    {
+      "date": "2026-12-04",
+      "open": 449.7799987792969,
+      "high": 450.3900146484375,
+      "low": 442.510009765625,
+      "close": 444.04998779296875,
+      "adjClose": 444.04998779296875,
+      "volume": 1096500
     }
   ],
   "corporateActions": {
@@ -15786,9 +15795,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Sysco",
   "market": "US",
   "yahooSymbol": "SYY",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15666,6 +15666,15 @@
       "close": 82.16000366210938,
       "adjClose": 82.16000366210938,
       "volume": 2245200
+    },
+    {
+      "date": "2026-12-04",
+      "open": 83.30999755859375,
+      "high": 84.05999755859375,
+      "low": 82.83999633789062,
+      "close": 83.37999725341797,
+      "adjClose": 83.37999725341797,
+      "volume": 3240600
     }
   ],
   "corporateActions": {
@@ -15786,9 +15795,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "CRH plc",
   "market": "US",
   "yahooSymbol": "CRH",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15666,6 +15666,15 @@
       "close": 96.44000244140625,
       "adjClose": 96.44000244140625,
       "volume": 4403900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 96.7699966430664,
+      "high": 98.20999908447266,
+      "low": 95.5,
+      "close": 96.06999969482422,
+      "adjClose": 96.06999969482422,
+      "volume": 4372400
     }
   ],
   "corporateActions": {
@@ -15754,9 +15763,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

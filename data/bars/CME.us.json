@@ -3,7 +3,7 @@
   "name": "CME Group",
   "market": "US",
   "yahooSymbol": "CME",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15666,6 +15666,15 @@
       "close": 317.0799865722656,
       "adjClose": 317.0799865722656,
       "volume": 1584300
+    },
+    {
+      "date": "2026-12-04",
+      "open": 320.8699951171875,
+      "high": 323.44000244140625,
+      "low": 317.5199890136719,
+      "close": 319.42999267578125,
+      "adjClose": 319.42999267578125,
+      "volume": 1682700
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

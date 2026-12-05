@@ -3,7 +3,7 @@
   "name": "Morgan Stanley",
   "market": "US",
   "yahooSymbol": "MS",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15666,6 +15666,15 @@
       "close": 173.72999572753906,
       "adjClose": 173.72999572753906,
       "volume": 4408900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 172.83999633789062,
+      "high": 173.86000061035156,
+      "low": 168.85000610351562,
+      "close": 169.89999389648438,
+      "adjClose": 169.89999389648438,
+      "volume": 6537300
     }
   ],
   "corporateActions": {
@@ -15786,9 +15795,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

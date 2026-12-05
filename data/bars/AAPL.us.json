@@ -3,7 +3,7 @@
   "name": "Apple Inc.",
   "market": "US",
   "yahooSymbol": "AAPL",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15665,7 +15665,16 @@
       "low": 343.7200012207031,
       "close": 346.8500061035156,
       "adjClose": 346.8500061035156,
-      "volume": 33510000
+      "volume": 33543900
+    },
+    {
+      "date": "2026-12-04",
+      "open": 349.760009765625,
+      "high": 350.9200134277344,
+      "low": 344.2699890136719,
+      "close": 345.8699951171875,
+      "adjClose": 345.8699951171875,
+      "volume": 34364000
     }
   ],
   "corporateActions": {
@@ -15793,9 +15802,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

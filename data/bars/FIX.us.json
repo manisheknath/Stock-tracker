@@ -3,7 +3,7 @@
   "name": "Comfort Systems USA",
   "market": "US",
   "yahooSymbol": "FIX",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15666,6 +15666,15 @@
       "close": 1250.6700439453125,
       "adjClose": 1250.6700439453125,
       "volume": 365500
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1212,
+      "high": 1219.300048828125,
+      "low": 1159.510009765625,
+      "close": 1183.1700439453125,
+      "adjClose": 1183.1700439453125,
+      "volume": 443100
     }
   ],
   "corporateActions": {
@@ -15786,9 +15795,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

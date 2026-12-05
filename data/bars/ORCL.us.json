@@ -3,7 +3,7 @@
   "name": "Oracle Corporation",
   "market": "US",
   "yahooSymbol": "ORCL",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15665,7 +15665,16 @@
       "low": 104.58999633789062,
       "close": 107.69000244140625,
       "adjClose": 107.69000244140625,
-      "volume": 26789900
+      "volume": 26880700
+    },
+    {
+      "date": "2026-12-04",
+      "open": 101.4800033569336,
+      "high": 102.5,
+      "low": 96.66000366210938,
+      "close": 97.5199966430664,
+      "adjClose": 97.5199966430664,
+      "volume": 56511500
     }
   ],
   "corporateActions": {
@@ -15786,9 +15795,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }

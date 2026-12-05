@@ -3,7 +3,7 @@
   "name": "Wells Fargo",
   "market": "US",
   "yahooSymbol": "WFC",
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15666,6 +15666,15 @@
       "close": 81.05999755859375,
       "adjClose": 81.05999755859375,
       "volume": 11684300
+    },
+    {
+      "date": "2026-12-04",
+      "open": 82.26000213623047,
+      "high": 82.26000213623047,
+      "low": 80.25,
+      "close": 80.58999633789062,
+      "adjClose": 80.58999633789062,
+      "volume": 11616700
     }
   ],
   "corporateActions": {
@@ -15786,9 +15795,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1740,
+    "barsAvailable": 1741,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-03",
+    "lastDate": "2026-12-04",
     "gaps": 66
   }
 }
