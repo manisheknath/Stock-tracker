@@ -3,7 +3,7 @@
   "name": "Paccar",
   "market": "US",
   "yahooSymbol": "PCAR",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15675,6 +15675,15 @@
       "close": 113.69000244140625,
       "adjClose": 113.69000244140625,
       "volume": 4065800
+    },
+    {
+      "date": "2026-12-07",
+      "open": 113.69000244140625,
+      "high": 114.26000213623047,
+      "low": 111.37000274658203,
+      "close": 111.45999908447266,
+      "adjClose": 111.45999908447266,
+      "volume": 3953000
     }
   ],
   "corporateActions": {
@@ -15826,9 +15835,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1741,
+    "barsAvailable": 1742,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-04",
+    "lastDate": "2026-12-07",
     "gaps": 66
   }
 }

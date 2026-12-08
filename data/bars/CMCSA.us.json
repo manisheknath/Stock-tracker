@@ -3,7 +3,7 @@
   "name": "Comcast",
   "market": "US",
   "yahooSymbol": "CMCSA",
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15675,6 +15675,15 @@
       "close": 24.450000762939453,
       "adjClose": 24.450000762939453,
       "volume": 32462000
+    },
+    {
+      "date": "2026-12-07",
+      "open": 24.760000228881836,
+      "high": 25.489999771118164,
+      "low": 24.360000610351562,
+      "close": 25.15999984741211,
+      "adjClose": 25.15999984741211,
+      "volume": 46060900
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1741,
+    "barsAvailable": 1742,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-04",
+    "lastDate": "2026-12-07",
     "gaps": 66
   }
 }
