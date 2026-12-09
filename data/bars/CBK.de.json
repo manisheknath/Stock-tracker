@@ -3,7 +3,7 @@
   "name": "Commerzbank",
   "market": "DE",
   "yahooSymbol": "CBK.DE",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15900,6 +15900,15 @@
       "close": 31.440000534057617,
       "adjClose": 31.440000534057617,
       "volume": 3575445
+    },
+    {
+      "date": "2026-12-07",
+      "open": 31.219999313354492,
+      "high": 31.219999313354492,
+      "low": 30.600000381469727,
+      "close": 30.950000762939453,
+      "adjClose": 30.950000762939453,
+      "volume": 4432995
     }
   ],
   "corporateActions": {
@@ -15924,9 +15933,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-04",
+    "lastDate": "2026-12-07",
     "gaps": 41
   }
 }

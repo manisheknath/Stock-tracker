@@ -3,7 +3,7 @@
   "name": "Costco",
   "market": "US",
   "yahooSymbol": "COST",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15684,6 +15684,15 @@
       "close": 1096.72998046875,
       "adjClose": 1096.72998046875,
       "volume": 1773000
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1092.780029296875,
+      "high": 1094.989990234375,
+      "low": 1082.8199462890625,
+      "close": 1085.8599853515625,
+      "adjClose": 1085.8599853515625,
+      "volume": 1578200
     }
   ],
   "corporateActions": {
@@ -15816,9 +15825,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1742,
+    "barsAvailable": 1743,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-08",
     "gaps": 66
   }
 }

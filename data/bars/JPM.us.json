@@ -3,7 +3,7 @@
   "name": "JPMorgan Chase",
   "market": "US",
   "yahooSymbol": "JPM",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15684,6 +15684,15 @@
       "close": 314.7799987792969,
       "adjClose": 314.7799987792969,
       "volume": 5382100
+    },
+    {
+      "date": "2026-12-08",
+      "open": 315.5199890136719,
+      "high": 315.6000061035156,
+      "low": 305.3800048828125,
+      "close": 311.5299987792969,
+      "adjClose": 311.5299987792969,
+      "volume": 9980000
     }
   ],
   "corporateActions": {
@@ -15804,9 +15813,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1742,
+    "barsAvailable": 1743,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-08",
     "gaps": 66
   }
 }

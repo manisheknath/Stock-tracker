@@ -3,7 +3,7 @@
   "name": "AT&T",
   "market": "US",
   "yahooSymbol": "T",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15683,7 +15683,16 @@
       "low": 22.950000762939453,
       "close": 22.979999542236328,
       "adjClose": 22.979999542236328,
-      "volume": 52219900
+      "volume": 52322500
+    },
+    {
+      "date": "2026-12-08",
+      "open": 21.8700008392334,
+      "high": 22.920000076293945,
+      "low": 21.760000228881836,
+      "close": 22.889999389648438,
+      "adjClose": 22.889999389648438,
+      "volume": 76011800
     }
   ],
   "corporateActions": {
@@ -15811,9 +15820,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1742,
+    "barsAvailable": 1743,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-08",
     "gaps": 66
   }
 }

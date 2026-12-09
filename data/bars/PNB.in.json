@@ -3,7 +3,7 @@
   "name": "Punjab National Bank",
   "market": "IN",
   "yahooSymbol": "PNB.NS",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15455,10 +15455,19 @@
       "date": "2026-12-08",
       "open": 152.0500030517578,
       "high": 154.74000549316406,
+      "low": 150.02000427246094,
+      "close": 150.10000610351562,
+      "adjClose": 150.10000610351562,
+      "volume": 20095800
+    },
+    {
+      "date": "2026-12-09",
+      "open": 150.8000030517578,
+      "high": 154.1999969482422,
       "low": 150.25999450683594,
-      "close": 150.75,
-      "adjClose": 150.75,
-      "volume": 14937568
+      "close": 152.7100067138672,
+      "adjClose": 152.7100067138672,
+      "volume": 17559267
     }
   ],
   "corporateActions": {
@@ -15487,9 +15496,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1717,
+    "barsAvailable": 1718,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "gaps": 93
   }
 }

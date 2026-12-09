@@ -3,7 +3,7 @@
   "name": "Broadridge Financial Solutions",
   "market": "US",
   "yahooSymbol": "BR",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15684,6 +15684,15 @@
       "close": 186.75,
       "adjClose": 186.75,
       "volume": 1149200
+    },
+    {
+      "date": "2026-12-08",
+      "open": 188.8800048828125,
+      "high": 197.60000610351562,
+      "low": 188.32000732421875,
+      "close": 196.5399932861328,
+      "adjClose": 196.5399932861328,
+      "volume": 1689000
     }
   ],
   "corporateActions": {
@@ -15800,9 +15809,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1742,
+    "barsAvailable": 1743,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-08",
     "gaps": 66
   }
 }

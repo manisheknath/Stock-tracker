@@ -3,7 +3,7 @@
   "name": "Siemens Energy",
   "market": "IN",
   "yahooSymbol": "ENRIN.NS",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -3277,11 +3277,20 @@
     {
       "date": "2026-12-08",
       "open": 3273.5,
-      "high": 3339.89990234375,
+      "high": 3355,
       "low": 3268.5,
-      "close": 3326,
-      "adjClose": 3326,
-      "volume": 212243
+      "close": 3355,
+      "adjClose": 3355,
+      "volume": 318743
+    },
+    {
+      "date": "2026-12-09",
+      "open": 3303.5,
+      "high": 3368,
+      "low": 3275.300048828125,
+      "close": 3336.39990234375,
+      "adjClose": 3336.39990234375,
+      "volume": 262073
     }
   ],
   "corporateActions": {
@@ -3294,9 +3303,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 364,
+    "barsAvailable": 365,
     "firstDate": "2025-06-19",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "gaps": 20
   }
 }
