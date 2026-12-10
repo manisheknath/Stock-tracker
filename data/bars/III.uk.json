@@ -3,7 +3,7 @@
   "name": "3i",
   "market": "UK",
   "yahooSymbol": "III.L",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15774,6 +15774,33 @@
       "close": 2689,
       "adjClose": 2689,
       "volume": 1131607
+    },
+    {
+      "date": "2026-12-08",
+      "open": 2682,
+      "high": 2715,
+      "low": 2615,
+      "close": 2617,
+      "adjClose": 2617,
+      "volume": 2325155
+    },
+    {
+      "date": "2026-12-09",
+      "open": 2617,
+      "high": 2668,
+      "low": 2611.572998046875,
+      "close": 2634,
+      "adjClose": 2634,
+      "volume": 2610364
+    },
+    {
+      "date": "2026-12-10",
+      "open": 2632,
+      "high": 2653,
+      "low": 2621,
+      "close": 2628,
+      "adjClose": 2628,
+      "volume": 163602
     }
   ],
   "corporateActions": {
@@ -15838,9 +15865,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1752,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-10",
     "gaps": 56
   }
 }

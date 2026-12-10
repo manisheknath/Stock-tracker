@@ -3,7 +3,7 @@
   "name": "Associated British Foods",
   "market": "UK",
   "yahooSymbol": "ABF.L",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15745,7 +15745,7 @@
       "high": 1966.5,
       "low": 1932.5,
       "close": 1963,
-      "adjClose": 1963,
+      "adjClose": 1962.56298828125,
       "volume": 511146
     },
     {
@@ -15754,7 +15754,7 @@
       "high": 1964,
       "low": 1944,
       "close": 1949.5,
-      "adjClose": 1949.5,
+      "adjClose": 1949.0660400390625,
       "volume": 380809
     },
     {
@@ -15763,7 +15763,7 @@
       "high": 1986.5,
       "low": 1914.5,
       "close": 1955.5,
-      "adjClose": 1955.5,
+      "adjClose": 1955.064697265625,
       "volume": 532247
     },
     {
@@ -15772,8 +15772,35 @@
       "high": 1978,
       "low": 1944.5,
       "close": 1958,
-      "adjClose": 1958,
+      "adjClose": 1957.5640869140625,
       "volume": 611939
+    },
+    {
+      "date": "2026-12-08",
+      "open": 1947.5,
+      "high": 1954.5,
+      "low": 1925.635986328125,
+      "close": 1931,
+      "adjClose": 1930.570068359375,
+      "volume": 445618
+    },
+    {
+      "date": "2026-12-09",
+      "open": 1937,
+      "high": 1946.5,
+      "low": 1898.5,
+      "close": 1900,
+      "adjClose": 1899.5770263671875,
+      "volume": 488826
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1864.5,
+      "high": 1869,
+      "low": 1847.0811767578125,
+      "close": 1847.0811767578125,
+      "adjClose": 1847.0811767578125,
+      "volume": 64246
     }
   ],
   "corporateActions": {
@@ -15822,13 +15849,17 @@
       {
         "date": "2026-05-28",
         "amount": 20.7
+      },
+      {
+        "date": "2026-12-10",
+        "amount": 42.3
       }
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1752,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-10",
     "gaps": 56
   }
 }

@@ -3,7 +3,7 @@
   "name": "Bankinter",
   "market": "ES",
   "yahooSymbol": "BKT.MC",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -15990,6 +15990,24 @@
       "close": 13.25,
       "adjClose": 13.25,
       "volume": 1352595
+    },
+    {
+      "date": "2026-12-09",
+      "open": 13.354999542236328,
+      "high": 13.5649995803833,
+      "low": 13.28499984741211,
+      "close": 13.555000305175781,
+      "adjClose": 13.555000305175781,
+      "volume": 2667994
+    },
+    {
+      "date": "2026-12-10",
+      "open": 13.449999809265137,
+      "high": 13.550000190734863,
+      "low": 13.335000038146973,
+      "close": 13.484999656677246,
+      "adjClose": 13.484999656677246,
+      "volume": 175632
     }
   ],
   "corporateActions": {
@@ -16082,9 +16100,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1776,
+    "barsAvailable": 1778,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-10",
     "gaps": 33
   }
 }

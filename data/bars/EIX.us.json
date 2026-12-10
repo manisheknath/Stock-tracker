@@ -3,7 +3,7 @@
   "name": "Edison International",
   "market": "US",
   "yahooSymbol": "EIX",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15693,6 +15693,15 @@
       "close": 63.45000076293945,
       "adjClose": 63.45000076293945,
       "volume": 2247800
+    },
+    {
+      "date": "2026-12-09",
+      "open": 63.290000915527344,
+      "high": 63.97999954223633,
+      "low": 62.97999954223633,
+      "close": 63.72999954223633,
+      "adjClose": 63.72999954223633,
+      "volume": 2455300
     }
   ],
   "corporateActions": {
@@ -15809,9 +15818,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1743,
+    "barsAvailable": 1744,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Solventum",
   "market": "US",
   "yahooSymbol": "SOLV",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -6117,6 +6117,15 @@
       "close": 87.80000305175781,
       "adjClose": 87.80000305175781,
       "volume": 1157400
+    },
+    {
+      "date": "2026-12-09",
+      "open": 87.5,
+      "high": 87.95999908447266,
+      "low": 85.94000244140625,
+      "close": 86.80999755859375,
+      "adjClose": 86.80999755859375,
+      "volume": 880300
     }
   ],
   "corporateActions": {
@@ -6124,9 +6133,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 679,
+    "barsAvailable": 680,
     "firstDate": "2024-03-26",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "gaps": 27
   }
 }

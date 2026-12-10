@@ -3,7 +3,7 @@
   "name": "Rentokil Initial",
   "market": "UK",
   "yahooSymbol": "RTO.L",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15774,6 +15774,33 @@
       "close": 391.3999938964844,
       "adjClose": 391.3999938964844,
       "volume": 4124022
+    },
+    {
+      "date": "2026-12-08",
+      "open": 388.6000061035156,
+      "high": 391.70001220703125,
+      "low": 387.70001220703125,
+      "close": 390,
+      "adjClose": 390,
+      "volume": 6461981
+    },
+    {
+      "date": "2026-12-09",
+      "open": 383.29998779296875,
+      "high": 386.3999938964844,
+      "low": 378.5,
+      "close": 380,
+      "adjClose": 380,
+      "volume": 7003186
+    },
+    {
+      "date": "2026-12-10",
+      "open": 380,
+      "high": 381.70001220703125,
+      "low": 379,
+      "close": 380.29998779296875,
+      "adjClose": 380.29998779296875,
+      "volume": 445756
     }
   ],
   "corporateActions": {
@@ -15830,9 +15857,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1752,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-07",
+    "lastDate": "2026-12-10",
     "gaps": 56
   }
 }

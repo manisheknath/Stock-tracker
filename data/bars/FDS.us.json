@@ -3,7 +3,7 @@
   "name": "FactSet",
   "market": "US",
   "yahooSymbol": "FDS",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15693,6 +15693,15 @@
       "close": 338.010009765625,
       "adjClose": 338.010009765625,
       "volume": 441900
+    },
+    {
+      "date": "2026-12-09",
+      "open": 339.44000244140625,
+      "high": 340,
+      "low": 330.3999938964844,
+      "close": 330.4599914550781,
+      "adjClose": 330.4599914550781,
+      "volume": 452000
     }
   ],
   "corporateActions": {
@@ -15813,9 +15822,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1743,
+    "barsAvailable": 1744,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "gaps": 66
   }
 }

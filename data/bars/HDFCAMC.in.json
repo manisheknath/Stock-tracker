@@ -3,7 +3,7 @@
   "name": "HDFC Asset Management",
   "market": "IN",
   "yahooSymbol": "HDFCAMC.NS",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15455,19 +15455,28 @@
       "date": "2026-12-08",
       "open": 2640,
       "high": 2649.199951171875,
-      "low": 2616.10009765625,
-      "close": 2642.5,
-      "adjClose": 2642.5,
-      "volume": 245144
+      "low": 2611.39990234375,
+      "close": 2611.39990234375,
+      "adjClose": 2611.39990234375,
+      "volume": 526005
     },
     {
       "date": "2026-12-09",
       "open": 2628,
       "high": 2713.39990234375,
       "low": 2614.60009765625,
-      "close": 2672.300048828125,
-      "adjClose": 2672.300048828125,
-      "volume": 500860
+      "close": 2664.199951171875,
+      "adjClose": 2664.199951171875,
+      "volume": 849399
+    },
+    {
+      "date": "2026-12-10",
+      "open": 2666.10009765625,
+      "high": 2688.89990234375,
+      "low": 2643.199951171875,
+      "close": 2678.60009765625,
+      "adjClose": 2678.60009765625,
+      "volume": 361829
     }
   ],
   "corporateActions": {
@@ -15511,9 +15520,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1718,
+    "barsAvailable": 1719,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 93
   }
 }

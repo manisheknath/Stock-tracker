@@ -3,7 +3,7 @@
   "name": "Netflix",
   "market": "US",
   "yahooSymbol": "NFLX",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15692,7 +15692,16 @@
       "low": 58.790000915527344,
       "close": 59.459999084472656,
       "adjClose": 59.459999084472656,
-      "volume": 29266900
+      "volume": 29290900
+    },
+    {
+      "date": "2026-12-09",
+      "open": 59.86000061035156,
+      "high": 60.63999938964844,
+      "low": 59.11000061035156,
+      "close": 59.939998626708984,
+      "adjClose": 59.939998626708984,
+      "volume": 27365900
     }
   ],
   "corporateActions": {
@@ -15707,9 +15716,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1743,
+    "barsAvailable": 1744,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "gaps": 66
   }
 }

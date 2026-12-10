@@ -3,7 +3,7 @@
   "name": "Hasbro",
   "market": "US",
   "yahooSymbol": "HAS",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15693,6 +15693,15 @@
       "close": 117.08000183105469,
       "adjClose": 117.08000183105469,
       "volume": 3066500
+    },
+    {
+      "date": "2026-12-09",
+      "open": 117,
+      "high": 120.83000183105469,
+      "low": 117,
+      "close": 120.19999694824219,
+      "adjClose": 120.19999694824219,
+      "volume": 2965700
     }
   ],
   "corporateActions": {
@@ -15813,9 +15822,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1743,
+    "barsAvailable": 1744,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-08",
+    "lastDate": "2026-12-09",
     "gaps": 66
   }
 }

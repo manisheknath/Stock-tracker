@@ -3,7 +3,7 @@
   "name": "Indian Oil Corporation",
   "market": "IN",
   "yahooSymbol": "IOC.NS",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15463,11 +15463,20 @@
     {
       "date": "2026-12-09",
       "open": 147.6999969482422,
-      "high": 148.10000610351562,
+      "high": 149,
       "low": 147,
-      "close": 147.6300048828125,
-      "adjClose": 147.6300048828125,
-      "volume": 2632110
+      "close": 148.75999450683594,
+      "adjClose": 148.75999450683594,
+      "volume": 7481457
+    },
+    {
+      "date": "2026-12-10",
+      "open": 149.6999969482422,
+      "high": 149.6999969482422,
+      "low": 145.16000366210938,
+      "close": 145.8699951171875,
+      "adjClose": 145.8699951171875,
+      "volume": 8924393
     }
   ],
   "corporateActions": {
@@ -15539,9 +15548,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1718,
+    "barsAvailable": 1719,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 93
   }
 }

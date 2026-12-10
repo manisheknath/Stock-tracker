@@ -3,7 +3,7 @@
   "name": "BSE",
   "market": "IN",
   "yahooSymbol": "BSE.NS",
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15465,9 +15465,18 @@
       "open": 4050,
       "high": 4175,
       "low": 4025.300048828125,
-      "close": 4112,
-      "adjClose": 4112,
-      "volume": 2485185
+      "close": 4114.5,
+      "adjClose": 4114.5,
+      "volume": 3571335
+    },
+    {
+      "date": "2026-12-10",
+      "open": 4105,
+      "high": 4122,
+      "low": 4005.60009765625,
+      "close": 4039,
+      "adjClose": 4039,
+      "volume": 3212432
     }
   ],
   "corporateActions": {
@@ -15517,9 +15526,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1718,
+    "barsAvailable": 1719,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 93
   }
 }
