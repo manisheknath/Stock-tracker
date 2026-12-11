@@ -3,7 +3,7 @@
   "name": "Spirax Group",
   "market": "UK",
   "yahooSymbol": "SPX.L",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15797,10 +15797,19 @@
       "date": "2026-12-10",
       "open": 7745,
       "high": 7775,
-      "low": 7710,
-      "close": 7717.5,
-      "adjClose": 7717.5,
-      "volume": 11025
+      "low": 7625,
+      "close": 7635,
+      "adjClose": 7635,
+      "volume": 129868
+    },
+    {
+      "date": "2026-12-11",
+      "open": 7495,
+      "high": 7575,
+      "low": 7480,
+      "close": 7570.546875,
+      "adjClose": 7570.546875,
+      "volume": 18710
     }
   ],
   "corporateActions": {
@@ -15865,9 +15874,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 56
   }
 }

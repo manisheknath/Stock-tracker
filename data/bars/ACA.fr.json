@@ -3,7 +3,7 @@
   "name": "Crédit Agricole",
   "market": "FR",
   "yahooSymbol": "ACA.PA",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16022,10 +16022,19 @@
       "date": "2026-12-10",
       "open": 15.760000228881836,
       "high": 15.835000038146973,
-      "low": 15.680000305175781,
-      "close": 15.729999542236328,
-      "adjClose": 15.729999542236328,
-      "volume": 437995
+      "low": 15.569999694824219,
+      "close": 15.640000343322754,
+      "adjClose": 15.640000343322754,
+      "volume": 6100338
+    },
+    {
+      "date": "2026-12-11",
+      "open": 15.390000343322754,
+      "high": 15.414999961853027,
+      "low": 15.260000228881836,
+      "close": 15.399999618530273,
+      "adjClose": 15.399999618530273,
+      "volume": 984103
     }
   ],
   "corporateActions": {
@@ -16062,9 +16071,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1780,
+    "barsAvailable": 1781,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 31
   }
 }

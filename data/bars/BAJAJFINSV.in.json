@@ -3,7 +3,7 @@
   "name": "Bajaj Finserv",
   "market": "IN",
   "yahooSymbol": "BAJAJFINSV.NS",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15476,7 +15476,16 @@
       "low": 1824,
       "close": 1835.5,
       "adjClose": 1835.5,
-      "volume": 1000513
+      "volume": 980295
+    },
+    {
+      "date": "2026-12-11",
+      "open": 1821,
+      "high": 1881,
+      "low": 1815.699951171875,
+      "close": 1865,
+      "adjClose": 1865,
+      "volume": 938505
     }
   ],
   "corporateActions": {
@@ -15520,9 +15529,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1719,
+    "barsAvailable": 1720,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 93
   }
 }

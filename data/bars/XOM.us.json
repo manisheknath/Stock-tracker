@@ -3,7 +3,7 @@
   "name": "ExxonMobil",
   "market": "US",
   "yahooSymbol": "XOM",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 163.30999755859375,
       "adjClose": 163.30999755859375,
       "volume": 11764000
+    },
+    {
+      "date": "2026-12-10",
+      "open": 162.8000030517578,
+      "high": 163.63999938964844,
+      "low": 160.0399932861328,
+      "close": 161.00999450683594,
+      "adjClose": 161.00999450683594,
+      "volume": 11111700
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Erie Indemnity",
   "market": "US",
   "yahooSymbol": "ERIE",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 274.45001220703125,
       "adjClose": 274.45001220703125,
       "volume": 126000
+    },
+    {
+      "date": "2026-12-10",
+      "open": 274.1000061035156,
+      "high": 274.1000061035156,
+      "low": 263.44000244140625,
+      "close": 268.42999267578125,
+      "adjClose": 268.42999267578125,
+      "volume": 115200
     }
   ],
   "corporateActions": {
@@ -15826,9 +15835,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

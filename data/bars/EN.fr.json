@@ -3,7 +3,7 @@
   "name": "Bouygues",
   "market": "FR",
   "yahooSymbol": "EN.PA",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16022,10 +16022,19 @@
       "date": "2026-12-10",
       "open": 45.79999923706055,
       "high": 46.09000015258789,
-      "low": 45.65999984741211,
-      "close": 45.77000045776367,
-      "adjClose": 45.77000045776367,
-      "volume": 91246
+      "low": 45.349998474121094,
+      "close": 45.45000076293945,
+      "adjClose": 45.45000076293945,
+      "volume": 675951
+    },
+    {
+      "date": "2026-12-11",
+      "open": 44.77000045776367,
+      "high": 45.15999984741211,
+      "low": 44.5,
+      "close": 45.130001068115234,
+      "adjClose": 45.130001068115234,
+      "volume": 83673
     }
   ],
   "corporateActions": {
@@ -16062,9 +16071,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1780,
+    "barsAvailable": 1781,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 31
   }
 }

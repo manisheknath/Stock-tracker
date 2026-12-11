@@ -3,7 +3,7 @@
   "name": "Ares Management",
   "market": "US",
   "yahooSymbol": "ARES",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 134.47000122070312,
       "adjClose": 134.47000122070312,
       "volume": 2013900
+    },
+    {
+      "date": "2026-12-10",
+      "open": 132.4499969482422,
+      "high": 134,
+      "low": 128.24000549316406,
+      "close": 128.25,
+      "adjClose": 128.25,
+      "volume": 2169600
     }
   ],
   "corporateActions": {
@@ -15818,9 +15827,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

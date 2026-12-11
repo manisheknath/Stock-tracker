@@ -3,7 +3,7 @@
   "name": "Next plc",
   "market": "UK",
   "yahooSymbol": "NXT.L",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15797,10 +15797,19 @@
       "date": "2026-12-10",
       "open": 15800,
       "high": 15830,
-      "low": 15680,
-      "close": 15680,
-      "adjClose": 15680,
-      "volume": 20794
+      "low": 15455,
+      "close": 15515,
+      "adjClose": 15515,
+      "volume": 183687
+    },
+    {
+      "date": "2026-12-11",
+      "open": 15330,
+      "high": 15565,
+      "low": 15300,
+      "close": 15565,
+      "adjClose": 15565,
+      "volume": 10971
     }
   ],
   "corporateActions": {
@@ -15861,9 +15870,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 56
   }
 }

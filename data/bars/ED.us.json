@@ -3,7 +3,7 @@
   "name": "Consolidated Edison",
   "market": "US",
   "yahooSymbol": "ED",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 118.88999938964844,
       "adjClose": 118.88999938964844,
       "volume": 2208200
+    },
+    {
+      "date": "2026-12-10",
+      "open": 118.33999633789062,
+      "high": 118.91000366210938,
+      "low": 117.44000244140625,
+      "close": 118.7699966430664,
+      "adjClose": 118.7699966430664,
+      "volume": 1952900
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Microsoft",
   "market": "US",
   "yahooSymbol": "MSFT",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15701,7 +15701,16 @@
       "low": 453.54998779296875,
       "close": 457.8900146484375,
       "adjClose": 457.8900146484375,
-      "volume": 26830000
+      "volume": 26886400
+    },
+    {
+      "date": "2026-12-10",
+      "open": 452.7200012207031,
+      "high": 463.3599853515625,
+      "low": 440.6499938964844,
+      "close": 441.6000061035156,
+      "adjClose": 441.6000061035156,
+      "volume": 25791000
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

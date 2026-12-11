@@ -3,7 +3,7 @@
   "name": "Regions Financial Corporation",
   "market": "US",
   "yahooSymbol": "RF",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 25.780000686645508,
       "adjClose": 25.780000686645508,
       "volume": 13621200
+    },
+    {
+      "date": "2026-12-10",
+      "open": 25.559999465942383,
+      "high": 25.889999389648438,
+      "low": 24.940000534057617,
+      "close": 25,
+      "adjClose": 25,
+      "volume": 19028400
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

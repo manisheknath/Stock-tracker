@@ -3,7 +3,7 @@
   "name": "BAE Systems",
   "market": "UK",
   "yahooSymbol": "BA.L",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15796,11 +15796,20 @@
     {
       "date": "2026-12-10",
       "open": 2119,
-      "high": 2122,
+      "high": 2152,
       "low": 2099,
-      "close": 2115,
-      "adjClose": 2115,
-      "volume": 744282
+      "close": 2152,
+      "adjClose": 2152,
+      "volume": 6794347
+    },
+    {
+      "date": "2026-12-11",
+      "open": 2122,
+      "high": 2144,
+      "low": 2113,
+      "close": 2142,
+      "adjClose": 2142,
+      "volume": 442125
     }
   ],
   "corporateActions": {
@@ -15865,9 +15874,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 56
   }
 }

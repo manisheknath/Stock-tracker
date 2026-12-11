@@ -3,7 +3,7 @@
   "name": "Kraft Heinz",
   "market": "US",
   "yahooSymbol": "KHC",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 24.6299991607666,
       "adjClose": 24.6299991607666,
       "volume": 19453700
+    },
+    {
+      "date": "2026-12-10",
+      "open": 24.469999313354492,
+      "high": 25.010000228881836,
+      "low": 24.18000030517578,
+      "close": 25,
+      "adjClose": 25,
+      "volume": 24287300
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

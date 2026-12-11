@@ -3,7 +3,7 @@
   "name": "Schneider Electric",
   "market": "FR",
   "yahooSymbol": "SU.PA",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16021,11 +16021,20 @@
     {
       "date": "2026-12-10",
       "open": 228.10000610351562,
-      "high": 231.5500030517578,
+      "high": 232.75,
       "low": 227.85000610351562,
-      "close": 230.85000610351562,
-      "adjClose": 230.85000610351562,
-      "volume": 88269
+      "close": 228.5500030517578,
+      "adjClose": 228.5500030517578,
+      "volume": 898482
+    },
+    {
+      "date": "2026-12-11",
+      "open": 222.5,
+      "high": 223.3000030517578,
+      "low": 219.8000030517578,
+      "close": 223.10000610351562,
+      "adjClose": 223.10000610351562,
+      "volume": 246280
     }
   ],
   "corporateActions": {
@@ -16062,9 +16071,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1780,
+    "barsAvailable": 1781,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 31
   }
 }

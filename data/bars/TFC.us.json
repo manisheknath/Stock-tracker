@@ -3,7 +3,7 @@
   "name": "Truist Financial",
   "market": "US",
   "yahooSymbol": "TFC",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 44.45000076293945,
       "adjClose": 44.45000076293945,
       "volume": 11288000
+    },
+    {
+      "date": "2026-12-10",
+      "open": 44.06999969482422,
+      "high": 44.470001220703125,
+      "low": 42.88999938964844,
+      "close": 42.93000030517578,
+      "adjClose": 42.93000030517578,
+      "volume": 8104100
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

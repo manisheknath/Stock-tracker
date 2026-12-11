@@ -3,7 +3,7 @@
   "name": "Chubb Limited",
   "market": "US",
   "yahooSymbol": "CB",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 372.1199951171875,
       "adjClose": 372.1199951171875,
       "volume": 2050000
+    },
+    {
+      "date": "2026-12-10",
+      "open": 368.8800048828125,
+      "high": 372.1099853515625,
+      "low": 365.489990234375,
+      "close": 366.3399963378906,
+      "adjClose": 366.3399963378906,
+      "volume": 1509900
     }
   ],
   "corporateActions": {
@@ -15810,9 +15819,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

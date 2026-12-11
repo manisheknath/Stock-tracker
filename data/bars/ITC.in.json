@@ -3,7 +3,7 @@
   "name": "ITC",
   "market": "IN",
   "yahooSymbol": "ITC.NS",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15476,7 +15476,16 @@
       "low": 299.25,
       "close": 301.1000061035156,
       "adjClose": 301.1000061035156,
-      "volume": 8031696
+      "volume": 7775233
+    },
+    {
+      "date": "2026-12-11",
+      "open": 301,
+      "high": 306.45001220703125,
+      "low": 299.1000061035156,
+      "close": 305.5,
+      "adjClose": 305.5,
+      "volume": 15347036
     }
   ],
   "corporateActions": {
@@ -15537,9 +15546,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1719,
+    "barsAvailable": 1720,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 93
   }
 }

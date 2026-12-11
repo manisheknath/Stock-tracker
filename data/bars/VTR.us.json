@@ -3,7 +3,7 @@
   "name": "Ventas",
   "market": "US",
   "yahooSymbol": "VTR",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 88.79000091552734,
       "adjClose": 88.79000091552734,
       "volume": 3533100
+    },
+    {
+      "date": "2026-12-10",
+      "open": 88.5999984741211,
+      "high": 89.06999969482422,
+      "low": 87.88999938964844,
+      "close": 88.1500015258789,
+      "adjClose": 88.1500015258789,
+      "volume": 2650100
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

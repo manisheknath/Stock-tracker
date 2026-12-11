@@ -3,7 +3,7 @@
   "name": "Bajaj Finance",
   "market": "IN",
   "yahooSymbol": "BAJFINANCE.NS",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15476,7 +15476,16 @@
       "low": 1073.4000244140625,
       "close": 1073.4000244140625,
       "adjClose": 1073.4000244140625,
-      "volume": 3489852
+      "volume": 3128687
+    },
+    {
+      "date": "2026-12-11",
+      "open": 1070,
+      "high": 1103,
+      "low": 1064,
+      "close": 1096,
+      "adjClose": 1096,
+      "volume": 6074550
     }
   ],
   "corporateActions": {
@@ -15524,9 +15533,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1719,
+    "barsAvailable": 1720,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 93
   }
 }

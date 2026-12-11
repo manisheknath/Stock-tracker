@@ -3,7 +3,7 @@
   "name": "EasyJet",
   "market": "UK",
   "yahooSymbol": "EZJ.L",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15797,10 +15797,19 @@
       "date": "2026-12-10",
       "open": 694.5999755859375,
       "high": 694.5999755859375,
-      "low": 693,
+      "low": 692.5999755859375,
       "close": 693.2000122070312,
       "adjClose": 693.2000122070312,
-      "volume": 158880
+      "volume": 1421998
+    },
+    {
+      "date": "2026-12-11",
+      "open": 693,
+      "high": 695,
+      "low": 693,
+      "close": 693.5999755859375,
+      "adjClose": 693.5999755859375,
+      "volume": 1775297
     }
   ],
   "corporateActions": {
@@ -15825,9 +15834,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 56
   }
 }

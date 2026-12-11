@@ -3,7 +3,7 @@
   "name": "EQT Corporation",
   "market": "US",
   "yahooSymbol": "EQT",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 51.11000061035156,
       "adjClose": 51.11000061035156,
       "volume": 7742800
+    },
+    {
+      "date": "2026-12-10",
+      "open": 51,
+      "high": 51.34000015258789,
+      "low": 49.900001525878906,
+      "close": 50.93000030517578,
+      "adjClose": 50.93000030517578,
+      "volume": 8349000
     }
   ],
   "corporateActions": {
@@ -15794,9 +15803,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "EOG Resources",
   "market": "US",
   "yahooSymbol": "EOG",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 150.11000061035156,
       "adjClose": 150.11000061035156,
       "volume": 3141300
+    },
+    {
+      "date": "2026-12-10",
+      "open": 149.49000549316406,
+      "high": 151.2100067138672,
+      "low": 147.2899932861328,
+      "close": 147.92999267578125,
+      "adjClose": 147.92999267578125,
+      "volume": 3836000
     }
   ],
   "corporateActions": {
@@ -15850,9 +15859,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

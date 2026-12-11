@@ -3,7 +3,7 @@
   "name": "Uber",
   "market": "US",
   "yahooSymbol": "UBER",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15701,7 +15701,16 @@
       "low": 60.77000045776367,
       "close": 61.56999969482422,
       "adjClose": 61.56999969482422,
-      "volume": 27734800
+      "volume": 27753700
+    },
+    {
+      "date": "2026-12-10",
+      "open": 60.92499923706055,
+      "high": 62.40999984741211,
+      "low": 60.470001220703125,
+      "close": 60.54999923706055,
+      "adjClose": 60.54999923706055,
+      "volume": 22860500
     }
   ],
   "corporateActions": {
@@ -15709,9 +15718,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

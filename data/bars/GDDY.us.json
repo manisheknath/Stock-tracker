@@ -3,7 +3,7 @@
   "name": "GoDaddy",
   "market": "US",
   "yahooSymbol": "GDDY",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 102.0999984741211,
       "adjClose": 102.0999984741211,
       "volume": 2833900
+    },
+    {
+      "date": "2026-12-10",
+      "open": 100.16000366210938,
+      "high": 103.95999908447266,
+      "low": 99,
+      "close": 99.5,
+      "adjClose": 99.5,
+      "volume": 2326400
     }
   ],
   "corporateActions": {
@@ -15709,9 +15718,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

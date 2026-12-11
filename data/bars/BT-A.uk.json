@@ -3,7 +3,7 @@
   "name": "BT Group",
   "market": "UK",
   "yahooSymbol": "BT-A.L",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15796,11 +15796,20 @@
     {
       "date": "2026-12-10",
       "open": 214.6999969482422,
-      "high": 216.3000030517578,
+      "high": 217.60000610351562,
       "low": 214.1999969482422,
-      "close": 214.89999389648438,
-      "adjClose": 214.89999389648438,
-      "volume": 2715507
+      "close": 216,
+      "adjClose": 216,
+      "volume": 15195436
+    },
+    {
+      "date": "2026-12-11",
+      "open": 216,
+      "high": 217.4499969482422,
+      "low": 215.3000030517578,
+      "close": 217.2899932861328,
+      "adjClose": 217.2899932861328,
+      "volume": 1255830
     }
   ],
   "corporateActions": {
@@ -15849,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 56
   }
 }

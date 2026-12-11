@@ -3,7 +3,7 @@
   "name": "Citizens Financial Group",
   "market": "US",
   "yahooSymbol": "CFG",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 57.88999938964844,
       "adjClose": 57.88999938964844,
       "volume": 4958900
+    },
+    {
+      "date": "2026-12-10",
+      "open": 57.38999938964844,
+      "high": 58,
+      "low": 55.71500015258789,
+      "close": 55.72999954223633,
+      "adjClose": 55.72999954223633,
+      "volume": 5096300
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }

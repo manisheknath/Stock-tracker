@@ -3,7 +3,7 @@
   "name": "Starbucks",
   "market": "US",
   "yahooSymbol": "SBUX",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15702,6 +15702,15 @@
       "close": 108.08000183105469,
       "adjClose": 108.08000183105469,
       "volume": 5722900
+    },
+    {
+      "date": "2026-12-10",
+      "open": 106.80999755859375,
+      "high": 107.20999908447266,
+      "low": 103.72000122070312,
+      "close": 104.19000244140625,
+      "adjClose": 104.19000244140625,
+      "volume": 6995500
     }
   ],
   "corporateActions": {
@@ -15822,9 +15831,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1744,
+    "barsAvailable": 1745,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "gaps": 66
   }
 }
