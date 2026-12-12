@@ -3,7 +3,7 @@
   "name": "PulteGroup",
   "market": "US",
   "yahooSymbol": "PHM",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 123.69000244140625,
       "adjClose": 123.69000244140625,
       "volume": 2189000
+    },
+    {
+      "date": "2026-12-11",
+      "open": 125.41000366210938,
+      "high": 128.35000610351562,
+      "low": 123.94999694824219,
+      "close": 123.95999908447266,
+      "adjClose": 123.95999908447266,
+      "volume": 1856300
     }
   ],
   "corporateActions": {
@@ -15827,9 +15836,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Becton Dickinson",
   "market": "US",
   "yahooSymbol": "BDX",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 205.3000030517578,
       "adjClose": 205.3000030517578,
       "volume": 2027200
+    },
+    {
+      "date": "2026-12-11",
+      "open": 206.2899932861328,
+      "high": 212.13999938964844,
+      "low": 205.55999755859375,
+      "close": 209.72999572753906,
+      "adjClose": 209.72999572753906,
+      "volume": 2418800
     }
   ],
   "corporateActions": {
@@ -15844,9 +15853,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

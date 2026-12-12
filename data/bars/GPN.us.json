@@ -3,7 +3,7 @@
   "name": "Global Payments",
   "market": "US",
   "yahooSymbol": "GPN",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 86.4800033569336,
       "adjClose": 86.4800033569336,
       "volume": 2971800
+    },
+    {
+      "date": "2026-12-11",
+      "open": 86.69999694824219,
+      "high": 88.5,
+      "low": 86.22000122070312,
+      "close": 86.77999877929688,
+      "adjClose": 86.77999877929688,
+      "volume": 2145600
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

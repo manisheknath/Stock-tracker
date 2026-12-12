@@ -3,7 +3,7 @@
   "name": "Dow Inc.",
   "market": "US",
   "yahooSymbol": "DOW",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 27.010000228881836,
       "adjClose": 27.010000228881836,
       "volume": 8201100
+    },
+    {
+      "date": "2026-12-11",
+      "open": 26.549999237060547,
+      "high": 26.860000610351562,
+      "low": 25.604999542236328,
+      "close": 25.610000610351562,
+      "adjClose": 25.610000610351562,
+      "volume": 11379800
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

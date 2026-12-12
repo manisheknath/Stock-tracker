@@ -3,7 +3,7 @@
   "name": "Equifax",
   "market": "US",
   "yahooSymbol": "EFX",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 174.22000122070312,
       "adjClose": 174.22000122070312,
       "volume": 948400
+    },
+    {
+      "date": "2026-12-11",
+      "open": 174.97999572753906,
+      "high": 178.39999389648438,
+      "low": 172.77999877929688,
+      "close": 175.8300018310547,
+      "adjClose": 175.8300018310547,
+      "volume": 1309300
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

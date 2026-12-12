@@ -3,7 +3,7 @@
   "name": "U.S. Bancorp",
   "market": "US",
   "yahooSymbol": "USB",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 53.41999816894531,
       "adjClose": 53.41999816894531,
       "volume": 10447600
+    },
+    {
+      "date": "2026-12-11",
+      "open": 53,
+      "high": 53.630001068115234,
+      "low": 52.43000030517578,
+      "close": 52.4900016784668,
+      "adjClose": 52.4900016784668,
+      "volume": 10931900
     }
   ],
   "corporateActions": {
@@ -15827,9 +15836,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

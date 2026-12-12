@@ -3,7 +3,7 @@
   "name": "Equinix",
   "market": "US",
   "yahooSymbol": "EQIX",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 978.3800048828125,
       "adjClose": 978.3800048828125,
       "volume": 363800
+    },
+    {
+      "date": "2026-12-11",
+      "open": 986,
+      "high": 1002.0700073242188,
+      "low": 976.4000244140625,
+      "close": 985.8099975585938,
+      "adjClose": 985.8099975585938,
+      "volume": 555300
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

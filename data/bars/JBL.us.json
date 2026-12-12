@@ -3,7 +3,7 @@
   "name": "Jabil",
   "market": "US",
   "yahooSymbol": "JBL",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 231.05999755859375,
       "adjClose": 231.05999755859375,
       "volume": 979900
+    },
+    {
+      "date": "2026-12-11",
+      "open": 231.99000549316406,
+      "high": 234.7899932861328,
+      "low": 228.25,
+      "close": 233.00999450683594,
+      "adjClose": 233.00999450683594,
+      "volume": 1746300
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

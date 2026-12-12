@@ -3,7 +3,7 @@
   "name": "UnitedHealth Group",
   "market": "US",
   "yahooSymbol": "UNH",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 346.0199890136719,
       "adjClose": 346.0199890136719,
       "volume": 7548800
+    },
+    {
+      "date": "2026-12-11",
+      "open": 345.5,
+      "high": 346.25,
+      "low": 339.8900146484375,
+      "close": 341.69000244140625,
+      "adjClose": 341.69000244140625,
+      "volume": 7933700
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

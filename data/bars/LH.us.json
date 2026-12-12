@@ -3,7 +3,7 @@
   "name": "Labcorp",
   "market": "US",
   "yahooSymbol": "LH",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 378.0799865722656,
       "adjClose": 378.0799865722656,
       "volume": 605000
+    },
+    {
+      "date": "2026-12-11",
+      "open": 378.489990234375,
+      "high": 381.8500061035156,
+      "low": 377.510009765625,
+      "close": 377.94000244140625,
+      "adjClose": 377.94000244140625,
+      "volume": 734900
     }
   ],
   "corporateActions": {
@@ -15802,9 +15811,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

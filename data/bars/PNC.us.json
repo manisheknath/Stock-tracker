@@ -3,7 +3,7 @@
   "name": "PNC Financial Services",
   "market": "US",
   "yahooSymbol": "PNC",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 200.75,
       "adjClose": 200.75,
       "volume": 2353100
+    },
+    {
+      "date": "2026-12-11",
+      "open": 199.27999877929688,
+      "high": 201.0399932861328,
+      "low": 197.42999267578125,
+      "close": 197.44000244140625,
+      "adjClose": 197.44000244140625,
+      "volume": 3131300
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

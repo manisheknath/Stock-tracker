@@ -3,7 +3,7 @@
   "name": "Entergy",
   "market": "US",
   "yahooSymbol": "ETR",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 104.48999786376953,
       "adjClose": 104.48999786376953,
       "volume": 3421500
+    },
+    {
+      "date": "2026-12-11",
+      "open": 104.80000305175781,
+      "high": 104.80000305175781,
+      "low": 100.19999694824219,
+      "close": 100.44000244140625,
+      "adjClose": 100.44000244140625,
+      "volume": 5227700
     }
   ],
   "corporateActions": {
@@ -15838,9 +15847,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

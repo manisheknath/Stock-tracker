@@ -3,7 +3,7 @@
   "name": "Veralto",
   "market": "US",
   "yahooSymbol": "VLTO",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -7206,6 +7206,15 @@
       "close": 115.5199966430664,
       "adjClose": 115.5199966430664,
       "volume": 2010400
+    },
+    {
+      "date": "2026-12-11",
+      "open": 115.5199966430664,
+      "high": 116.9000015258789,
+      "low": 114.9280014038086,
+      "close": 115.61000061035156,
+      "adjClose": 115.61000061035156,
+      "volume": 2167200
     }
   ],
   "corporateActions": {
@@ -7262,9 +7271,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 800,
+    "barsAvailable": 801,
     "firstDate": "2023-10-04",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 32
   }
 }

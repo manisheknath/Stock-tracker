@@ -3,7 +3,7 @@
   "name": "Franklin Resources",
   "market": "US",
   "yahooSymbol": "BEN",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 32.34000015258789,
       "adjClose": 32.34000015258789,
       "volume": 4309000
+    },
+    {
+      "date": "2026-12-11",
+      "open": 32.25,
+      "high": 32.5099983215332,
+      "low": 31.579999923706055,
+      "close": 31.719999313354492,
+      "adjClose": 31.719999313354492,
+      "volume": 4798100
     }
   ],
   "corporateActions": {
@@ -15827,9 +15836,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Waste Management",
   "market": "US",
   "yahooSymbol": "WM",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 242.4499969482422,
       "adjClose": 242.4499969482422,
       "volume": 1532000
+    },
+    {
+      "date": "2026-12-11",
+      "open": 241.77000427246094,
+      "high": 243,
+      "low": 240.3000030517578,
+      "close": 240.52999877929688,
+      "adjClose": 240.52999877929688,
+      "volume": 1800500
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

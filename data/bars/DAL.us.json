@@ -3,7 +3,7 @@
   "name": "Delta Air Lines",
   "market": "US",
   "yahooSymbol": "DAL",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 80.16000366210938,
       "adjClose": 80.16000366210938,
       "volume": 4800400
+    },
+    {
+      "date": "2026-12-11",
+      "open": 83.5,
+      "high": 87.08999633789062,
+      "low": 83.05999755859375,
+      "close": 85.58000183105469,
+      "adjClose": 85.58000183105469,
+      "volume": 9721900
     }
   ],
   "corporateActions": {
@@ -15779,9 +15788,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

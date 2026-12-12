@@ -3,7 +3,7 @@
   "name": "Dover Corporation",
   "market": "US",
   "yahooSymbol": "DOV",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 195.6300048828125,
       "adjClose": 195.6300048828125,
       "volume": 1170700
+    },
+    {
+      "date": "2026-12-11",
+      "open": 195.00999450683594,
+      "high": 200.3300018310547,
+      "low": 193.67999267578125,
+      "close": 195.60000610351562,
+      "adjClose": 195.60000610351562,
+      "volume": 1473200
     }
   ],
   "corporateActions": {
@@ -15831,9 +15840,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

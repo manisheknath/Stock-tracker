@@ -3,7 +3,7 @@
   "name": "Nasdaq, Inc.",
   "market": "US",
   "yahooSymbol": "NDAQ",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 112.16999816894531,
       "adjClose": 112.16999816894531,
       "volume": 3523100
+    },
+    {
+      "date": "2026-12-11",
+      "open": 111.75,
+      "high": 112.94000244140625,
+      "low": 111.20999908447266,
+      "close": 111.33000183105469,
+      "adjClose": 111.33000183105469,
+      "volume": 3653900
     }
   ],
   "corporateActions": {
@@ -15838,9 +15847,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }

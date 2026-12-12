@@ -3,7 +3,7 @@
   "name": "PayPal",
   "market": "US",
   "yahooSymbol": "PYPL",
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15711,6 +15711,15 @@
       "close": 54.560001373291016,
       "adjClose": 54.560001373291016,
       "volume": 11008100
+    },
+    {
+      "date": "2026-12-11",
+      "open": 54.619998931884766,
+      "high": 55.90999984741211,
+      "low": 54.5099983215332,
+      "close": 55.4900016784668,
+      "adjClose": 55.4900016784668,
+      "volume": 8226400
     }
   ],
   "corporateActions": {
@@ -15739,9 +15748,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1745,
+    "barsAvailable": 1746,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-10",
+    "lastDate": "2026-12-11",
     "gaps": 66
   }
 }
