@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-12T11:53:13.366Z",
+  "ranAt": "2026-12-13T09:38:05.925Z",
   "results": [
     {
       "ticker": "A.us",
@@ -238,13 +238,6 @@
       "status": "ok",
       "barsAvailable": 1746,
       "gaps": 66
-    },
-    {
-      "ticker": "AES.us",
-      "market": "US",
-      "status": "ok",
-      "barsAvailable": 1,
-      "gaps": 0
     },
     {
       "ticker": "AFL.us",
@@ -4751,6 +4744,21 @@
       "gaps": 56
     },
     {
+      "ticker": "RKT.us",
+      "market": "US",
+      "status": "excluded",
+      "reason": "Unexplained single-bar move(s) exceeding 40% threshold",
+      "flags": [
+        {
+          "date": "2021-03-02",
+          "prevClose": 24.299999237060547,
+          "currClose": 41.599998474121094,
+          "pctChange": 71.19,
+          "message": "Unexplained 71.2% single-bar move not matched to a recorded split within 1 day(s)"
+        }
+      ]
+    },
+    {
       "ticker": "RL.us",
       "market": "US",
       "status": "ok",
@@ -5088,6 +5096,13 @@
       "gaps": 57
     },
     {
+      "ticker": "SN.us",
+      "market": "US",
+      "status": "ok",
+      "barsAvailable": 847,
+      "gaps": 33
+    },
+    {
       "ticker": "SNA.us",
       "market": "US",
       "status": "ok",
@@ -5360,13 +5375,6 @@
       "status": "ok",
       "barsAvailable": 1746,
       "gaps": 66
-    },
-    {
-      "ticker": "TECH.us",
-      "market": "US",
-      "status": "ok",
-      "barsAvailable": 1,
-      "gaps": 0
     },
     {
       "ticker": "TECHM.in",

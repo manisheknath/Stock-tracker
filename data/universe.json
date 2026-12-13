@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-13",
   "source": "wikipedia-weekly-scrape (Nasdaq-100 via stockanalysis.com fallback -- see refresh-universe.mjs)",
   "tickers": [
     {
@@ -239,13 +239,6 @@
       "market": "US",
       "index": "SP500",
       "yahooSymbol": "AEP"
-    },
-    {
-      "ticker": "AES.us",
-      "name": "AES Corporation",
-      "market": "US",
-      "index": "SP500",
-      "yahooSymbol": "AES"
     },
     {
       "ticker": "AFL.us",
@@ -4560,6 +4553,13 @@
       "yahooSymbol": "RKT.L"
     },
     {
+      "ticker": "RKT.us",
+      "name": "Rocket Companies",
+      "market": "US",
+      "index": "SP500",
+      "yahooSymbol": "RKT"
+    },
+    {
       "ticker": "RL.us",
       "name": "Ralph Lauren Corporation",
       "market": "US",
@@ -4889,6 +4889,13 @@
       "yahooSymbol": "SN.L"
     },
     {
+      "ticker": "SN.us",
+      "name": "SharkNinja",
+      "market": "US",
+      "index": "SP500",
+      "yahooSymbol": "SN"
+    },
+    {
       "ticker": "SNA.us",
       "name": "Snap-on",
       "market": "US",
@@ -5153,13 +5160,6 @@
       "market": "US",
       "index": "SP500",
       "yahooSymbol": "TDY"
-    },
-    {
-      "ticker": "TECH.us",
-      "name": "Bio-Techne",
-      "market": "US",
-      "index": "SP500",
-      "yahooSymbol": "TECH"
     },
     {
       "ticker": "TECHM.in",
