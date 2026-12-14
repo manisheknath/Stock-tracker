@@ -3,7 +3,7 @@
   "name": "Continental",
   "market": "DE",
   "yahooSymbol": "CON.DE",
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15945,6 +15945,15 @@
       "close": 75.12000274658203,
       "adjClose": 75.12000274658203,
       "volume": 389950
+    },
+    {
+      "date": "2026-12-14",
+      "open": 75.5,
+      "high": 77.22000122070312,
+      "low": 75.5,
+      "close": 77.0999984741211,
+      "adjClose": 77.0999984741211,
+      "volume": 68244
     }
   ],
   "corporateActions": {
@@ -15977,9 +15986,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1771,
+    "barsAvailable": 1772,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-14",
     "gaps": 41
   }
 }
