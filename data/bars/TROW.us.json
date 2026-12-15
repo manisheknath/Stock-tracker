@@ -3,7 +3,7 @@
   "name": "T. Rowe Price",
   "market": "US",
   "yahooSymbol": "TROW",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 96.19999694824219,
       "adjClose": 96.19999694824219,
       "volume": 2474100
+    },
+    {
+      "date": "2026-12-14",
+      "open": 96.47000122070312,
+      "high": 97.12000274658203,
+      "low": 94.73999786376953,
+      "close": 94.91000366210938,
+      "adjClose": 94.91000366210938,
+      "volume": 2389300
+    },
+    {
+      "date": "2026-12-15",
+      "open": 95,
+      "high": 95.36699676513672,
+      "low": 93.31999969482422,
+      "close": 93.42759704589844,
+      "adjClose": 93.42759704589844,
+      "volume": 372622
     }
   ],
   "corporateActions": {
@@ -15840,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

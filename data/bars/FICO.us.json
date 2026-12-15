@@ -3,7 +3,7 @@
   "name": "Fair Isaac",
   "market": "US",
   "yahooSymbol": "FICO",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 611.5900268554688,
       "adjClose": 611.5900268554688,
       "volume": 532200
+    },
+    {
+      "date": "2026-12-14",
+      "open": 625.4600219726562,
+      "high": 634.6500244140625,
+      "low": 611.3499755859375,
+      "close": 623.2999877929688,
+      "adjClose": 623.2999877929688,
+      "volume": 749000
+    },
+    {
+      "date": "2026-12-15",
+      "open": 626.0399780273438,
+      "high": 625,
+      "low": 610.52001953125,
+      "close": 615,
+      "adjClose": 615,
+      "volume": 88129
     }
   ],
   "corporateActions": {
@@ -15727,9 +15745,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

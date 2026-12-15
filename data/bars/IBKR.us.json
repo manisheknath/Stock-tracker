@@ -3,7 +3,7 @@
   "name": "Interactive Brokers",
   "market": "US",
   "yahooSymbol": "IBKR",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 77.12000274658203,
       "adjClose": 77.12000274658203,
       "volume": 6071100
+    },
+    {
+      "date": "2026-12-14",
+      "open": 77.47000122070312,
+      "high": 79.81999969482422,
+      "low": 77.08999633789062,
+      "close": 77.97000122070312,
+      "adjClose": 77.97000122070312,
+      "volume": 5736400
+    },
+    {
+      "date": "2026-12-15",
+      "open": 77.91000366210938,
+      "high": 77.97000122070312,
+      "low": 76.58999633789062,
+      "close": 76.70999908447266,
+      "adjClose": 76.70999908447266,
+      "volume": 909278
     }
   ],
   "corporateActions": {
@@ -15847,9 +15865,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

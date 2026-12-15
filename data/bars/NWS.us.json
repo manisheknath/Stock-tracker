@@ -3,7 +3,7 @@
   "name": "News Corp (Class B)",
   "market": "US",
   "yahooSymbol": "NWS",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 29.31999969482422,
       "adjClose": 29.31999969482422,
       "volume": 1556800
+    },
+    {
+      "date": "2026-12-14",
+      "open": 29.670000076293945,
+      "high": 29.670000076293945,
+      "low": 28.920000076293945,
+      "close": 29.200000762939453,
+      "adjClose": 29.200000762939453,
+      "volume": 1115600
+    },
+    {
+      "date": "2026-12-15",
+      "open": 29.200000762939453,
+      "high": 29.530000686645508,
+      "low": 29.110000610351562,
+      "close": 29.149999618530273,
+      "adjClose": 29.149999618530273,
+      "volume": 291206
     }
   ],
   "corporateActions": {
@@ -15784,9 +15802,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

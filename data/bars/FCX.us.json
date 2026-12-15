@@ -3,7 +3,7 @@
   "name": "Freeport-McMoRan",
   "market": "US",
   "yahooSymbol": "FCX",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 51.040000915527344,
       "adjClose": 51.040000915527344,
       "volume": 12976900
+    },
+    {
+      "date": "2026-12-14",
+      "open": 49.68000030517578,
+      "high": 51.060001373291016,
+      "low": 48.75,
+      "close": 48.779998779296875,
+      "adjClose": 48.779998779296875,
+      "volume": 15373400
+    },
+    {
+      "date": "2026-12-15",
+      "open": 48.59000015258789,
+      "high": 49.400001525878906,
+      "low": 48.119998931884766,
+      "close": 48.27000045776367,
+      "adjClose": 48.27000045776367,
+      "volume": 3399125
     }
   ],
   "corporateActions": {
@@ -15824,9 +15842,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

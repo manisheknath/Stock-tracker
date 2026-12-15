@@ -3,7 +3,7 @@
   "name": "Copart",
   "market": "US",
   "yahooSymbol": "CPRT",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 32.02000045776367,
       "adjClose": 32.02000045776367,
       "volume": 11757400
+    },
+    {
+      "date": "2026-12-14",
+      "open": 32.459999084472656,
+      "high": 32.810001373291016,
+      "low": 31.719999313354492,
+      "close": 32.720001220703125,
+      "adjClose": 32.720001220703125,
+      "volume": 14046500
+    },
+    {
+      "date": "2026-12-15",
+      "open": 32.79999923706055,
+      "high": 33.09000015258789,
+      "low": 32.60499954223633,
+      "close": 32.6349983215332,
+      "adjClose": 32.6349983215332,
+      "volume": 3215854
     }
   ],
   "corporateActions": {
@@ -15740,9 +15758,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

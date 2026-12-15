@@ -3,7 +3,7 @@
   "name": "Lloyds Banking Group",
   "market": "UK",
   "yahooSymbol": "LLOY.L",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15815,10 +15815,19 @@
       "date": "2026-12-14",
       "open": 92.19999694824219,
       "high": 92.69999694824219,
-      "low": 92.16000366210938,
-      "close": 92.62000274658203,
-      "adjClose": 92.62000274658203,
-      "volume": 16586364
+      "low": 91.9000015258789,
+      "close": 92.04000091552734,
+      "adjClose": 92.04000091552734,
+      "volume": 150538555
+    },
+    {
+      "date": "2026-12-15",
+      "open": 91.23999786376953,
+      "high": 91.45999908447266,
+      "low": 88.54000091552734,
+      "close": 88.58000183105469,
+      "adjClose": 88.58000183105469,
+      "volume": 193213910
     }
   ],
   "corporateActions": {
@@ -15875,9 +15884,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1758,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 56
   }
 }

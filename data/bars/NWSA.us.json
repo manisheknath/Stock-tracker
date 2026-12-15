@@ -3,7 +3,7 @@
   "name": "News Corp (Class A)",
   "market": "US",
   "yahooSymbol": "NWSA",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 26.1200008392334,
       "adjClose": 26.1200008392334,
       "volume": 3883100
+    },
+    {
+      "date": "2026-12-14",
+      "open": 26.299999237060547,
+      "high": 26.489999771118164,
+      "low": 25.760000228881836,
+      "close": 25.959999084472656,
+      "adjClose": 25.959999084472656,
+      "volume": 3061300
+    },
+    {
+      "date": "2026-12-15",
+      "open": 26.079999923706055,
+      "high": 26.200000762939453,
+      "low": 25.844999313354492,
+      "close": 25.8700008392334,
+      "adjClose": 25.8700008392334,
+      "volume": 587796
     }
   ],
   "corporateActions": {
@@ -15784,9 +15802,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

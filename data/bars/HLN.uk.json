@@ -3,7 +3,7 @@
   "name": "Haleon",
   "market": "UK",
   "yahooSymbol": "HLN.L",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -10045,11 +10045,20 @@
     {
       "date": "2026-12-14",
       "open": 362.79998779296875,
-      "high": 365,
+      "high": 369.79998779296875,
       "low": 361.79998779296875,
-      "close": 363.79998779296875,
-      "adjClose": 363.79998779296875,
-      "volume": 1381170
+      "close": 368,
+      "adjClose": 368,
+      "volume": 24887062
+    },
+    {
+      "date": "2026-12-15",
+      "open": 368,
+      "high": 372,
+      "low": 366.3999938964844,
+      "close": 368.1000061035156,
+      "adjClose": 368.1000061035156,
+      "volume": 9780694
     }
   ],
   "corporateActions": {
@@ -10090,9 +10099,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1116,
+    "barsAvailable": 1117,
     "firstDate": "2022-07-18",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 35
   }
 }

@@ -3,7 +3,7 @@
   "name": "Cencora",
   "market": "US",
   "yahooSymbol": "COR",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 361.7200012207031,
       "adjClose": 361.7200012207031,
       "volume": 1997300
+    },
+    {
+      "date": "2026-12-14",
+      "open": 364.79998779296875,
+      "high": 365.04998779296875,
+      "low": 357.6600036621094,
+      "close": 357.739990234375,
+      "adjClose": 357.739990234375,
+      "volume": 1342300
+    },
+    {
+      "date": "2026-12-15",
+      "open": 357.1600036621094,
+      "high": 358.6050109863281,
+      "low": 353.75,
+      "close": 353.8999938964844,
+      "adjClose": 353.8999938964844,
+      "volume": 97632
     }
   ],
   "corporateActions": {
@@ -15872,9 +15890,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

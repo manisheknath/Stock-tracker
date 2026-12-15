@@ -3,7 +3,7 @@
   "name": "NatWest Group",
   "market": "UK",
   "yahooSymbol": "NWG.L",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15815,10 +15815,19 @@
       "date": "2026-12-14",
       "open": 585,
       "high": 587.5999755859375,
-      "low": 582.5999755859375,
-      "close": 586.7999877929688,
-      "adjClose": 586.7999877929688,
-      "volume": 1015845
+      "low": 580,
+      "close": 580,
+      "adjClose": 580,
+      "volume": 19449156
+    },
+    {
+      "date": "2026-12-15",
+      "open": 576.2000122070312,
+      "high": 580.2000122070312,
+      "low": 565.4000244140625,
+      "close": 565.4000244140625,
+      "adjClose": 565.4000244140625,
+      "volume": 6199830
     }
   ],
   "corporateActions": {
@@ -15886,9 +15895,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1758,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 56
   }
 }

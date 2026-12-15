@@ -3,7 +3,7 @@
   "name": "AbbVie",
   "market": "US",
   "yahooSymbol": "ABBV",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 290.7799987792969,
       "adjClose": 290.7799987792969,
       "volume": 4994400
+    },
+    {
+      "date": "2026-12-14",
+      "open": 290.8800048828125,
+      "high": 291.79998779296875,
+      "low": 286.260009765625,
+      "close": 286.5799865722656,
+      "adjClose": 286.5799865722656,
+      "volume": 7545300
+    },
+    {
+      "date": "2026-12-15",
+      "open": 287.6300048828125,
+      "high": 289,
+      "low": 282.5400085449219,
+      "close": 282.79998779296875,
+      "adjClose": 282.79998779296875,
+      "volume": 988059
     }
   ],
   "corporateActions": {
@@ -15840,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

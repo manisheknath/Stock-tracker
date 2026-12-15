@@ -3,7 +3,7 @@
   "name": "CoStar Group",
   "market": "US",
   "yahooSymbol": "CSGP",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 32.58000183105469,
       "adjClose": 32.58000183105469,
       "volume": 3535500
+    },
+    {
+      "date": "2026-12-14",
+      "open": 32.900001525878906,
+      "high": 32.93000030517578,
+      "low": 31.1200008392334,
+      "close": 31.139999389648438,
+      "adjClose": 31.139999389648438,
+      "volume": 4495500
+    },
+    {
+      "date": "2026-12-15",
+      "open": 31.15999984741211,
+      "high": 31.15999984741211,
+      "low": 30.500099182128906,
+      "close": 30.780000686645508,
+      "adjClose": 30.780000686645508,
+      "volume": 453828
     }
   ],
   "corporateActions": {
@@ -15734,9 +15752,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

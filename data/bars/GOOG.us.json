@@ -3,7 +3,7 @@
   "name": "Alphabet Inc. (Class C)",
   "market": "US",
   "yahooSymbol": "GOOG",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15719,7 +15719,25 @@
       "low": 259.0799865722656,
       "close": 264.79998779296875,
       "adjClose": 264.79998779296875,
-      "volume": 29632700
+      "volume": 29688500
+    },
+    {
+      "date": "2026-12-14",
+      "open": 266.0899963378906,
+      "high": 271.55999755859375,
+      "low": 262.989990234375,
+      "close": 263.0400085449219,
+      "adjClose": 263.0400085449219,
+      "volume": 19639700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 265,
+      "high": 266.5899963378906,
+      "low": 261.6700134277344,
+      "close": 261.760009765625,
+      "adjClose": 261.760009765625,
+      "volume": 4078735
     }
   ],
   "corporateActions": {
@@ -15779,9 +15797,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

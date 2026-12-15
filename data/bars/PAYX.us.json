@@ -3,7 +3,7 @@
   "name": "Paychex",
   "market": "US",
   "yahooSymbol": "PAYX",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 110.62000274658203,
       "adjClose": 110.62000274658203,
       "volume": 2525400
+    },
+    {
+      "date": "2026-12-14",
+      "open": 110.87999725341797,
+      "high": 111.66000366210938,
+      "low": 108.56999969482422,
+      "close": 109.27999877929688,
+      "adjClose": 109.27999877929688,
+      "volume": 2523100
+    },
+    {
+      "date": "2026-12-15",
+      "open": 109.19999694824219,
+      "high": 109.21499633789062,
+      "low": 106.46499633789062,
+      "close": 106.6050033569336,
+      "adjClose": 106.6050033569336,
+      "volume": 390489
     }
   ],
   "corporateActions": {
@@ -15840,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

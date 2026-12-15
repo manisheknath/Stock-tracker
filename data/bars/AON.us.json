@@ -3,7 +3,7 @@
   "name": "Aon plc",
   "market": "US",
   "yahooSymbol": "AON",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 321.6099853515625,
       "adjClose": 321.6099853515625,
       "volume": 1296400
+    },
+    {
+      "date": "2026-12-14",
+      "open": 323,
+      "high": 324.20001220703125,
+      "low": 317.80999755859375,
+      "close": 317.9200134277344,
+      "adjClose": 317.9200134277344,
+      "volume": 1336700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 317.3800048828125,
+      "high": 318.1549987792969,
+      "low": 314.1000061035156,
+      "close": 314.3699951171875,
+      "adjClose": 314.3699951171875,
+      "volume": 99731
     }
   ],
   "corporateActions": {
@@ -15832,9 +15850,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

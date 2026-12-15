@@ -3,7 +3,7 @@
   "name": "Halma plc",
   "market": "UK",
   "yahooSymbol": "HLMA.L",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15814,11 +15814,20 @@
     {
       "date": "2026-12-14",
       "open": 3518,
-      "high": 3554,
+      "high": 3575.60009765625,
       "low": 3504,
-      "close": 3543.60009765625,
-      "adjClose": 3543.60009765625,
-      "volume": 31505
+      "close": 3528,
+      "adjClose": 3528,
+      "volume": 418180
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3498,
+      "high": 3514,
+      "low": 3455.15087890625,
+      "close": 3501.699951171875,
+      "adjClose": 3501.699951171875,
+      "volume": 1384923
     }
   ],
   "corporateActions": {
@@ -15879,9 +15888,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1758,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 56
   }
 }

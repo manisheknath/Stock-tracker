@@ -3,7 +3,7 @@
   "name": "Norfolk Southern",
   "market": "US",
   "yahooSymbol": "NSC",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 320.57000732421875,
       "adjClose": 320.57000732421875,
       "volume": 1478700
+    },
+    {
+      "date": "2026-12-14",
+      "open": 323,
+      "high": 323.1499938964844,
+      "low": 316.7200012207031,
+      "close": 316.8900146484375,
+      "adjClose": 316.8900146484375,
+      "volume": 811100
+    },
+    {
+      "date": "2026-12-15",
+      "open": 318.0199890136719,
+      "high": 319.04998779296875,
+      "low": 316.114990234375,
+      "close": 316.2850036621094,
+      "adjClose": 316.2850036621094,
+      "volume": 65451
     }
   ],
   "corporateActions": {
@@ -15840,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

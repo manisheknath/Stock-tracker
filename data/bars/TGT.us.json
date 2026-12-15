@@ -3,7 +3,7 @@
   "name": "Target Corporation",
   "market": "US",
   "yahooSymbol": "TGT",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 164.3000030517578,
       "adjClose": 164.3000030517578,
       "volume": 3156600
+    },
+    {
+      "date": "2026-12-14",
+      "open": 166.49000549316406,
+      "high": 167,
+      "low": 161.50999450683594,
+      "close": 162.8699951171875,
+      "adjClose": 162.8699951171875,
+      "volume": 3417400
+    },
+    {
+      "date": "2026-12-15",
+      "open": 163.5800018310547,
+      "high": 164.7324981689453,
+      "low": 161.58999633789062,
+      "close": 161.6699981689453,
+      "adjClose": 161.6699981689453,
+      "volume": 687864
     }
   ],
   "corporateActions": {
@@ -15840,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

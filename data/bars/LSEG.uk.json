@@ -3,7 +3,7 @@
   "name": "London Stock Exchange Group",
   "market": "UK",
   "yahooSymbol": "LSEG.L",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15814,11 +15814,20 @@
     {
       "date": "2026-12-14",
       "open": 10455,
-      "high": 10535,
+      "high": 10645,
       "low": 10440,
-      "close": 10505,
-      "adjClose": 10505,
-      "volume": 98402
+      "close": 10565,
+      "adjClose": 10565,
+      "volume": 2776251
+    },
+    {
+      "date": "2026-12-15",
+      "open": 10510,
+      "high": 10642.5,
+      "low": 10440,
+      "close": 10440,
+      "adjClose": 10440,
+      "volume": 548983
     }
   ],
   "corporateActions": {
@@ -15883,9 +15892,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1758,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 56
   }
 }

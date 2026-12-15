@@ -3,7 +3,7 @@
   "name": "Ball Corporation",
   "market": "US",
   "yahooSymbol": "BALL",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 64.75,
       "adjClose": 64.75,
       "volume": 2179100
+    },
+    {
+      "date": "2026-12-14",
+      "open": 65.45999908447266,
+      "high": 65.55000305175781,
+      "low": 64.27999877929688,
+      "close": 64.48999786376953,
+      "adjClose": 64.48999786376953,
+      "volume": 1556300
+    },
+    {
+      "date": "2026-12-15",
+      "open": 64.55999755859375,
+      "high": 64.75,
+      "low": 63.630001068115234,
+      "close": 63.630001068115234,
+      "adjClose": 63.630001068115234,
+      "volume": 236430
     }
   ],
   "corporateActions": {
@@ -15840,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Crown Castle",
   "market": "US",
   "yahooSymbol": "CCI",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 85.61000061035156,
       "adjClose": 85.61000061035156,
       "volume": 2381000
+    },
+    {
+      "date": "2026-12-14",
+      "open": 86.27999877929688,
+      "high": 86.63999938964844,
+      "low": 85.37000274658203,
+      "close": 85.63999938964844,
+      "adjClose": 85.63999938964844,
+      "volume": 2240800
+    },
+    {
+      "date": "2026-12-15",
+      "open": 85.4000015258789,
+      "high": 86.2300033569336,
+      "low": 84.55000305175781,
+      "close": 85.2698974609375,
+      "adjClose": 85.2698974609375,
+      "volume": 328412
     }
   ],
   "corporateActions": {
@@ -15836,9 +15854,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Aflac",
   "market": "US",
   "yahooSymbol": "AFL",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 117.02999877929688,
       "adjClose": 117.02999877929688,
       "volume": 1855100
+    },
+    {
+      "date": "2026-12-14",
+      "open": 113.81999969482422,
+      "high": 117.08000183105469,
+      "low": 110.63999938964844,
+      "close": 112.19000244140625,
+      "adjClose": 112.19000244140625,
+      "volume": 3929300
+    },
+    {
+      "date": "2026-12-15",
+      "open": 112.05000305175781,
+      "high": 113.2249984741211,
+      "low": 111.125,
+      "close": 112.30000305175781,
+      "adjClose": 112.30000305175781,
+      "volume": 547170
     }
   ],
   "corporateActions": {
@@ -15840,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

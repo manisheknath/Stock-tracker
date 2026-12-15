@@ -3,7 +3,7 @@
   "name": "Beiersdorf",
   "market": "DE",
   "yahooSymbol": "BEI.DE",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15949,11 +15949,20 @@
     {
       "date": "2026-12-14",
       "open": 79.31999969482422,
-      "high": 80.5,
+      "high": 80.9800033569336,
       "low": 79.22000122070312,
-      "close": 80.36000061035156,
-      "adjClose": 80.36000061035156,
-      "volume": 29848
+      "close": 80.9800033569336,
+      "adjClose": 80.9800033569336,
+      "volume": 544683
+    },
+    {
+      "date": "2026-12-15",
+      "open": 80.41999816894531,
+      "high": 80.9000015258789,
+      "low": 79.37999725341797,
+      "close": 80.27999877929688,
+      "adjClose": 80.27999877929688,
+      "volume": 190215
     }
   ],
   "corporateActions": {
@@ -15990,9 +15999,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1772,
+    "barsAvailable": 1773,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 41
   }
 }

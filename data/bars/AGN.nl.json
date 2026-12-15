@@ -3,7 +3,7 @@
   "name": "Aegon",
   "market": "NL",
   "yahooSymbol": "AGN.AS",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16039,11 +16039,20 @@
     {
       "date": "2026-12-14",
       "open": 7.5,
-      "high": 7.5279998779296875,
+      "high": 7.572000026702881,
       "low": 7.435999870300293,
-      "close": 7.5279998779296875,
-      "adjClose": 7.5279998779296875,
-      "volume": 1544878
+      "close": 7.52400016784668,
+      "adjClose": 7.52400016784668,
+      "volume": 6755460
+    },
+    {
+      "date": "2026-12-15",
+      "open": 7.519999980926514,
+      "high": 7.619999885559082,
+      "low": 7.4720001220703125,
+      "close": 7.473999977111816,
+      "adjClose": 7.473999977111816,
+      "volume": 2297009
     }
   ],
   "corporateActions": {
@@ -16104,9 +16113,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1782,
+    "barsAvailable": 1783,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 31
   }
 }

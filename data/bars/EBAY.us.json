@@ -3,7 +3,7 @@
   "name": "eBay Inc.",
   "market": "US",
   "yahooSymbol": "EBAY",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 105.62000274658203,
       "adjClose": 105.62000274658203,
       "volume": 7504300
+    },
+    {
+      "date": "2026-12-14",
+      "open": 105.01000213623047,
+      "high": 105.66000366210938,
+      "low": 101.83999633789062,
+      "close": 103.54000091552734,
+      "adjClose": 103.54000091552734,
+      "volume": 5952900
+    },
+    {
+      "date": "2026-12-15",
+      "open": 104.08999633789062,
+      "high": 104.71499633789062,
+      "low": 101.97000122070312,
+      "close": 102.0199966430664,
+      "adjClose": 102.0199966430664,
+      "volume": 584660
     }
   ],
   "corporateActions": {
@@ -15840,9 +15858,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

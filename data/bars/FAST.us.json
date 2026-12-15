@@ -3,7 +3,7 @@
   "name": "Fastenal",
   "market": "US",
   "yahooSymbol": "FAST",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 52.40999984741211,
       "adjClose": 52.40999984741211,
       "volume": 9492400
+    },
+    {
+      "date": "2026-12-14",
+      "open": 52.779998779296875,
+      "high": 52.83000183105469,
+      "low": 51.459999084472656,
+      "close": 51.83000183105469,
+      "adjClose": 51.83000183105469,
+      "volume": 5752700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 51.88999938964844,
+      "high": 52.025001525878906,
+      "low": 51.34000015258789,
+      "close": 51.369998931884766,
+      "adjClose": 51.369998931884766,
+      "volume": 712157
     }
   ],
   "corporateActions": {
@@ -15855,9 +15873,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

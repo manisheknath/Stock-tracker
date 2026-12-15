@@ -3,7 +3,7 @@
   "name": "Intel",
   "market": "US",
   "yahooSymbol": "INTC",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15719,7 +15719,25 @@
       "low": 52.900001525878906,
       "close": 54.650001525878906,
       "adjClose": 54.650001525878906,
-      "volume": 80176400
+      "volume": 80277700
+    },
+    {
+      "date": "2026-12-14",
+      "open": 54.2400016784668,
+      "high": 55.29999923706055,
+      "low": 51.779998779296875,
+      "close": 51.86000061035156,
+      "adjClose": 51.86000061035156,
+      "volume": 88169500
+    },
+    {
+      "date": "2026-12-15",
+      "open": 52.2400016784668,
+      "high": 53.5,
+      "low": 51.59049987792969,
+      "close": 52.11259841918945,
+      "adjClose": 52.11259841918945,
+      "volume": 24476754
     }
   ],
   "corporateActions": {
@@ -15804,9 +15822,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

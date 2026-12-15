@@ -3,7 +3,7 @@
   "name": "ICG",
   "market": "UK",
   "yahooSymbol": "ICG.L",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15814,11 +15814,20 @@
     {
       "date": "2026-12-14",
       "open": 1736,
-      "high": 1740,
-      "low": 1726,
-      "close": 1727,
-      "adjClose": 1727,
-      "volume": 27494
+      "high": 1743,
+      "low": 1715.5,
+      "close": 1732,
+      "adjClose": 1732,
+      "volume": 566109
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1730,
+      "high": 1730,
+      "low": 1677,
+      "close": 1677,
+      "adjClose": 1677,
+      "volume": 696811
     }
   ],
   "corporateActions": {
@@ -15883,9 +15892,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1758,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 56
   }
 }

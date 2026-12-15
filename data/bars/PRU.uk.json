@@ -3,7 +3,7 @@
   "name": "Prudential plc",
   "market": "UK",
   "yahooSymbol": "PRU.L",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15815,10 +15815,19 @@
       "date": "2026-12-14",
       "open": 923.7999877929688,
       "high": 935.0499877929688,
-      "low": 923.7999877929688,
-      "close": 933.5999755859375,
-      "adjClose": 933.5999755859375,
-      "volume": 612347
+      "low": 918.5999755859375,
+      "close": 918.5999755859375,
+      "adjClose": 918.5999755859375,
+      "volume": 12770138
+    },
+    {
+      "date": "2026-12-15",
+      "open": 906.4000244140625,
+      "high": 916.5999755859375,
+      "low": 892.7999877929688,
+      "close": 896.4000244140625,
+      "adjClose": 896.4000244140625,
+      "volume": 1988077
     }
   ],
   "corporateActions": {
@@ -15883,9 +15892,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1758,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 56
   }
 }

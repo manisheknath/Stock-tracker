@@ -3,7 +3,7 @@
   "name": "Coca-Cola Europacific Partners",
   "market": "UK",
   "yahooSymbol": "CCEP.L",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15814,11 +15814,20 @@
     {
       "date": "2026-12-14",
       "open": 9165,
+      "high": 9210,
+      "low": 9055,
+      "close": 9090,
+      "adjClose": 9090,
+      "volume": 252113
+    },
+    {
+      "date": "2026-12-15",
+      "open": 9175,
       "high": 9195,
-      "low": 9135,
-      "close": 9190,
-      "adjClose": 9190,
-      "volume": 6663
+      "low": 9060,
+      "close": 9150,
+      "adjClose": 9150,
+      "volume": 70165
     }
   ],
   "corporateActions": {
@@ -15875,9 +15884,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1758,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 56
   }
 }

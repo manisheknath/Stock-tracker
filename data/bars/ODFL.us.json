@@ -3,7 +3,7 @@
   "name": "Old Dominion",
   "market": "US",
   "yahooSymbol": "ODFL",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 169.1300048828125,
       "adjClose": 169.1300048828125,
       "volume": 1734200
+    },
+    {
+      "date": "2026-12-14",
+      "open": 169.13999938964844,
+      "high": 170.3800048828125,
+      "low": 165.74000549316406,
+      "close": 166.10000610351562,
+      "adjClose": 166.10000610351562,
+      "volume": 2515500
+    },
+    {
+      "date": "2026-12-15",
+      "open": 168.05999755859375,
+      "high": 168.375,
+      "low": 165.89999389648438,
+      "close": 166.46499633789062,
+      "adjClose": 166.46499633789062,
+      "volume": 425695
     }
   ],
   "corporateActions": {
@@ -15853,9 +15871,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

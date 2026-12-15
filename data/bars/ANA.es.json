@@ -3,7 +3,7 @@
   "name": "Acciona",
   "market": "ES",
   "yahooSymbol": "ANA.MC",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16021,11 +16021,20 @@
     {
       "date": "2026-12-14",
       "open": 189.8000030517578,
-      "high": 191.8000030517578,
+      "high": 192,
       "low": 189.5,
-      "close": 190.8000030517578,
-      "adjClose": 190.8000030517578,
-      "volume": 10244
+      "close": 191.3000030517578,
+      "adjClose": 191.3000030517578,
+      "volume": 64956
+    },
+    {
+      "date": "2026-12-15",
+      "open": 190,
+      "high": 192.39999389648438,
+      "low": 188.3000030517578,
+      "close": 189.1999969482422,
+      "adjClose": 189.1999969482422,
+      "volume": 29438
     }
   ],
   "corporateActions": {
@@ -16062,9 +16071,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1780,
+    "barsAvailable": 1781,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-14",
+    "lastDate": "2026-12-15",
     "gaps": 33
   }
 }

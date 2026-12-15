@@ -3,7 +3,7 @@
   "name": "Domino's",
   "market": "US",
   "yahooSymbol": "DPZ",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 368.70001220703125,
       "adjClose": 368.70001220703125,
       "volume": 511600
+    },
+    {
+      "date": "2026-12-14",
+      "open": 370.80999755859375,
+      "high": 371.79998779296875,
+      "low": 365.92999267578125,
+      "close": 366.1000061035156,
+      "adjClose": 366.1000061035156,
+      "volume": 585100
+    },
+    {
+      "date": "2026-12-15",
+      "open": 365.8500061035156,
+      "high": 367.79998779296875,
+      "low": 361.57000732421875,
+      "close": 362.739990234375,
+      "adjClose": 362.739990234375,
+      "volume": 121985
     }
   ],
   "corporateActions": {
@@ -15836,9 +15854,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

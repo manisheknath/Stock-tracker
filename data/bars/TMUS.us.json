@@ -3,7 +3,7 @@
   "name": "T-Mobile US",
   "market": "US",
   "yahooSymbol": "TMUS",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15719,7 +15719,25 @@
       "low": 157.8699951171875,
       "close": 158.27000427246094,
       "adjClose": 158.27000427246094,
-      "volume": 9246900
+      "volume": 9257800
+    },
+    {
+      "date": "2026-12-14",
+      "open": 160.39999389648438,
+      "high": 161,
+      "low": 157.6300048828125,
+      "close": 157.69000244140625,
+      "adjClose": 157.69000244140625,
+      "volume": 5195600
+    },
+    {
+      "date": "2026-12-15",
+      "open": 158.25,
+      "high": 159.52000427246094,
+      "low": 157.00999450683594,
+      "close": 157.25999450683594,
+      "adjClose": 157.25999450683594,
+      "volume": 665648
     }
   ],
   "corporateActions": {
@@ -15780,9 +15798,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }

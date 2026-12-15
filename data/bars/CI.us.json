@@ -3,7 +3,7 @@
   "name": "Cigna",
   "market": "US",
   "yahooSymbol": "CI",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15720,6 +15720,24 @@
       "close": 258.95001220703125,
       "adjClose": 258.95001220703125,
       "volume": 2156100
+    },
+    {
+      "date": "2026-12-14",
+      "open": 261,
+      "high": 261,
+      "low": 255.00999450683594,
+      "close": 255.4199981689453,
+      "adjClose": 255.4199981689453,
+      "volume": 2214900
+    },
+    {
+      "date": "2026-12-15",
+      "open": 255.58999633789062,
+      "high": 255.73989868164062,
+      "low": 251.72000122070312,
+      "close": 251.83999633789062,
+      "adjClose": 251.83999633789062,
+      "volume": 461004
     }
   ],
   "corporateActions": {
@@ -15828,9 +15846,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1746,
+    "barsAvailable": 1748,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-11",
+    "lastDate": "2026-12-15",
     "gaps": 66
   }
 }
