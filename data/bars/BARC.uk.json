@@ -3,7 +3,7 @@
   "name": "Barclays",
   "market": "UK",
   "yahooSymbol": "BARC.L",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15815,10 +15815,19 @@
       "date": "2026-12-15",
       "open": 396.75,
       "high": 405,
-      "low": 385.1549987792969,
-      "close": 385.25,
-      "adjClose": 385.25,
-      "volume": 23311773
+      "low": 384.6000061035156,
+      "close": 385.8999938964844,
+      "adjClose": 385.8999938964844,
+      "volume": 48226457
+    },
+    {
+      "date": "2026-12-16",
+      "open": 386.20001220703125,
+      "high": 389.1499938964844,
+      "low": 383.1000061035156,
+      "close": 384.25,
+      "adjClose": 384.25,
+      "volume": 5485287
     }
   ],
   "corporateActions": {
@@ -15875,9 +15884,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1758,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 57
   }
 }

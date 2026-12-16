@@ -3,7 +3,7 @@
   "name": "Standard Chartered",
   "market": "UK",
   "yahooSymbol": "STAN.L",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15824,10 +15824,19 @@
       "date": "2026-12-15",
       "open": 1876,
       "high": 1893.5,
-      "low": 1834,
-      "close": 1836,
-      "adjClose": 1836,
-      "volume": 4425300
+      "low": 1830,
+      "close": 1839,
+      "adjClose": 1839,
+      "volume": 11775196
+    },
+    {
+      "date": "2026-12-16",
+      "open": 1838,
+      "high": 1843.095947265625,
+      "low": 1809.5,
+      "close": 1813.5,
+      "adjClose": 1813.5,
+      "volume": 557796
     }
   ],
   "corporateActions": {
@@ -15884,9 +15893,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1758,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 56
   }
 }

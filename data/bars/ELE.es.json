@@ -3,7 +3,7 @@
   "name": "Endesa",
   "market": "ES",
   "yahooSymbol": "ELE.MC",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16032,9 +16032,18 @@
       "open": 43.4900016784668,
       "high": 43.619998931884766,
       "low": 43.029998779296875,
-      "close": 43.34000015258789,
-      "adjClose": 43.34000015258789,
-      "volume": 286695
+      "close": 43.5,
+      "adjClose": 43.5,
+      "volume": 982724
+    },
+    {
+      "date": "2026-12-16",
+      "open": 43.209999084472656,
+      "high": 43.209999084472656,
+      "low": 42.689998626708984,
+      "close": 42.97999954223633,
+      "adjClose": 42.97999954223633,
+      "volume": 97532
     }
   ],
   "corporateActions": {
@@ -16091,9 +16100,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1781,
+    "barsAvailable": 1782,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 33
   }
 }

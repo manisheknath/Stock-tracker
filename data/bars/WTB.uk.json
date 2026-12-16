@@ -3,7 +3,7 @@
   "name": "Whitbread",
   "market": "UK",
   "yahooSymbol": "WTB.L",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15824,10 +15824,19 @@
       "date": "2026-12-15",
       "open": 2757,
       "high": 2771,
-      "low": 2720.5166015625,
+      "low": 2717,
       "close": 2722,
       "adjClose": 2722,
-      "volume": 94952
+      "volume": 302562
+    },
+    {
+      "date": "2026-12-16",
+      "open": 2703,
+      "high": 2710,
+      "low": 2694,
+      "close": 2700,
+      "adjClose": 2700,
+      "volume": 32908
     }
   ],
   "corporateActions": {
@@ -15876,9 +15885,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1758,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 56
   }
 }

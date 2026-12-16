@@ -3,7 +3,7 @@
   "name": "Puig",
   "market": "ES",
   "yahooSymbol": "PUIG.MC",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -6041,10 +6041,19 @@
       "date": "2026-12-15",
       "open": 22.200000762939453,
       "high": 22.260000228881836,
-      "low": 22.059999465942383,
+      "low": 22,
       "close": 22.1200008392334,
       "adjClose": 22.1200008392334,
-      "volume": 275104
+      "volume": 537826
+    },
+    {
+      "date": "2026-12-16",
+      "open": 22.040000915527344,
+      "high": 22.079999923706055,
+      "low": 21.920000076293945,
+      "close": 21.979999542236328,
+      "adjClose": 21.979999542236328,
+      "volume": 27230
     }
   ],
   "corporateActions": {
@@ -6061,9 +6070,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 671,
+    "barsAvailable": 672,
     "firstDate": "2024-05-03",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 12
   }
 }

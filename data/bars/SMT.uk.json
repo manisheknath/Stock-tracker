@@ -3,7 +3,7 @@
   "name": "Scottish Mortgage Investment Trust",
   "market": "UK",
   "yahooSymbol": "SMT.L",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15823,11 +15823,20 @@
     {
       "date": "2026-12-15",
       "open": 1525,
-      "high": 1527.5,
+      "high": 1528,
       "low": 1514.5,
-      "close": 1519,
-      "adjClose": 1519,
-      "volume": 747492
+      "close": 1526,
+      "adjClose": 1526,
+      "volume": 1210584
+    },
+    {
+      "date": "2026-12-16",
+      "open": 1531.5,
+      "high": 1540,
+      "low": 1530,
+      "close": 1538.77001953125,
+      "adjClose": 1538.77001953125,
+      "volume": 127763
     }
   ],
   "corporateActions": {
@@ -15892,9 +15901,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1758,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 56
   }
 }

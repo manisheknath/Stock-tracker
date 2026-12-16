@@ -3,7 +3,7 @@
   "name": "ASR Nederland",
   "market": "NL",
   "yahooSymbol": "ASRNL.AS",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16049,10 +16049,19 @@
       "date": "2026-12-15",
       "open": 78.16000366210938,
       "high": 78.91999816894531,
-      "low": 77.58000183105469,
+      "low": 77.4000015258789,
+      "close": 77.55999755859375,
+      "adjClose": 77.55999755859375,
+      "volume": 579182
+    },
+    {
+      "date": "2026-12-16",
+      "open": 77.5199966430664,
+      "high": 77.9000015258789,
+      "low": 77.19999694824219,
       "close": 77.58000183105469,
       "adjClose": 77.58000183105469,
-      "volume": 115797
+      "volume": 38166
     }
   ],
   "corporateActions": {
@@ -16113,9 +16122,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1783,
+    "barsAvailable": 1784,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 31
   }
 }

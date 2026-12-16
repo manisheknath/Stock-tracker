@@ -3,7 +3,7 @@
   "name": "Hiscox",
   "market": "UK",
   "yahooSymbol": "HSX.L",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15825,9 +15825,18 @@
       "open": 1995,
       "high": 2008,
       "low": 1972,
-      "close": 1972,
-      "adjClose": 1972,
-      "volume": 236334
+      "close": 1976,
+      "adjClose": 1976,
+      "volume": 2056739
+    },
+    {
+      "date": "2026-12-16",
+      "open": 1986,
+      "high": 2002,
+      "low": 1982,
+      "close": 2000,
+      "adjClose": 2000,
+      "volume": 86531
     }
   ],
   "corporateActions": {
@@ -15880,9 +15889,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1758,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 56
   }
 }

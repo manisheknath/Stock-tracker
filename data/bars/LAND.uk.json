@@ -3,7 +3,7 @@
   "name": "Land Securities",
   "market": "UK",
   "yahooSymbol": "LAND.L",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15825,9 +15825,18 @@
       "open": 714.5,
       "high": 716.5,
       "low": 706.781982421875,
-      "close": 707.5,
-      "adjClose": 707.5,
-      "volume": 1232669
+      "close": 712,
+      "adjClose": 712,
+      "volume": 3201739
+    },
+    {
+      "date": "2026-12-16",
+      "open": 712,
+      "high": 715,
+      "low": 705.5,
+      "close": 714,
+      "adjClose": 714,
+      "volume": 147742
     }
   ],
   "corporateActions": {
@@ -15924,9 +15933,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1758,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 56
   }
 }

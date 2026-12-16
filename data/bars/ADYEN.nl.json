@@ -3,7 +3,7 @@
   "name": "Adyen",
   "market": "NL",
   "yahooSymbol": "ADYEN.AS",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16049,10 +16049,19 @@
       "date": "2026-12-15",
       "open": 806.4000244140625,
       "high": 809.9000244140625,
-      "low": 793.4000244140625,
-      "close": 794.5,
-      "adjClose": 794.5,
-      "volume": 47108
+      "low": 792,
+      "close": 801.4000244140625,
+      "adjClose": 801.4000244140625,
+      "volume": 110964
+    },
+    {
+      "date": "2026-12-16",
+      "open": 796.9000244140625,
+      "high": 797.7999877929688,
+      "low": 792,
+      "close": 796.2999877929688,
+      "adjClose": 796.2999877929688,
+      "volume": 9797
     }
   ],
   "corporateActions": {
@@ -16060,9 +16069,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1783,
+    "barsAvailable": 1784,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 31
   }
 }

@@ -3,7 +3,7 @@
   "name": "Thales",
   "market": "FR",
   "yahooSymbol": "HO.PA",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16048,11 +16048,20 @@
     {
       "date": "2026-12-15",
       "open": 268.3999938964844,
-      "high": 272.6000061035156,
+      "high": 272.70001220703125,
       "low": 267.79998779296875,
-      "close": 272.20001220703125,
-      "adjClose": 272.20001220703125,
-      "volume": 98633
+      "close": 271.5,
+      "adjClose": 271.5,
+      "volume": 367579
+    },
+    {
+      "date": "2026-12-16",
+      "open": 268.8999938964844,
+      "high": 270,
+      "low": 266.70001220703125,
+      "close": 267.70001220703125,
+      "adjClose": 267.70001220703125,
+      "volume": 27190
     }
   ],
   "corporateActions": {
@@ -16113,9 +16122,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1783,
+    "barsAvailable": 1784,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 31
   }
 }

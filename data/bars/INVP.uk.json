@@ -3,7 +3,7 @@
   "name": "Investec",
   "market": "UK",
   "yahooSymbol": "INVP.L",
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15824,10 +15824,19 @@
       "date": "2026-12-15",
       "open": 544,
       "high": 548.5,
-      "low": 542.5,
-      "close": 543,
-      "adjClose": 543,
-      "volume": 938847
+      "low": 540.5,
+      "close": 540.5,
+      "adjClose": 540.5,
+      "volume": 1709291
+    },
+    {
+      "date": "2026-12-16",
+      "open": 540,
+      "high": 542,
+      "low": 538,
+      "close": 539,
+      "adjClose": 539,
+      "volume": 74111
     }
   ],
   "corporateActions": {
@@ -15888,9 +15897,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1758,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 56
   }
 }
