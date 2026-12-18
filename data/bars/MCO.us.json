@@ -3,7 +3,7 @@
   "name": "Moody's Corporation",
   "market": "US",
   "yahooSymbol": "MCO",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15738,6 +15738,15 @@
       "close": 455.260009765625,
       "adjClose": 455.260009765625,
       "volume": 1018100
+    },
+    {
+      "date": "2026-12-16",
+      "open": 451.44000244140625,
+      "high": 468.04998779296875,
+      "low": 449.4200134277344,
+      "close": 464.010009765625,
+      "adjClose": 464.010009765625,
+      "volume": 1171300
     }
   ],
   "corporateActions": {
@@ -15858,9 +15867,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 66
   }
 }

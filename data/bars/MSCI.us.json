@@ -3,7 +3,7 @@
   "name": "MSCI",
   "market": "US",
   "yahooSymbol": "MSCI",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15738,6 +15738,15 @@
       "close": 627.7999877929688,
       "adjClose": 627.7999877929688,
       "volume": 459900
+    },
+    {
+      "date": "2026-12-16",
+      "open": 621.52001953125,
+      "high": 635.2999877929688,
+      "low": 619.5399780273438,
+      "close": 632.3499755859375,
+      "adjClose": 632.3499755859375,
+      "volume": 556500
     }
   ],
   "corporateActions": {
@@ -15858,9 +15867,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 66
   }
 }

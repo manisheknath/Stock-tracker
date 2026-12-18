@@ -3,7 +3,7 @@
   "name": "Kroger",
   "market": "US",
   "yahooSymbol": "KR",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15738,6 +15738,15 @@
       "close": 66.18000030517578,
       "adjClose": 66.18000030517578,
       "volume": 6272400
+    },
+    {
+      "date": "2026-12-16",
+      "open": 65.33000183105469,
+      "high": 67.4000015258789,
+      "low": 65.30000305175781,
+      "close": 67.3499984741211,
+      "adjClose": 67.3499984741211,
+      "volume": 7955500
     }
   ],
   "corporateActions": {
@@ -15858,9 +15867,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Johnson & Johnson",
   "market": "US",
   "yahooSymbol": "JNJ",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15738,6 +15738,15 @@
       "close": 255.6699981689453,
       "adjClose": 255.6699981689453,
       "volume": 8256900
+    },
+    {
+      "date": "2026-12-16",
+      "open": 253.02999877929688,
+      "high": 256.4800109863281,
+      "low": 251.33999633789062,
+      "close": 253.5,
+      "adjClose": 253.5,
+      "volume": 11012800
     }
   ],
   "corporateActions": {
@@ -15858,9 +15867,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1748,
+    "barsAvailable": 1749,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-15",
+    "lastDate": "2026-12-16",
     "gaps": 66
   }
 }
