@@ -3,7 +3,7 @@
   "name": "HDFC Asset Management",
   "market": "IN",
   "yahooSymbol": "HDFCAMC.NS",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15513,6 +15513,15 @@
       "close": 2691.89990234375,
       "adjClose": 2691.89990234375,
       "volume": 1001451
+    },
+    {
+      "date": "2026-12-17",
+      "open": 2689.89990234375,
+      "high": 2722.699951171875,
+      "low": 2659.300048828125,
+      "close": 2701,
+      "adjClose": 2701,
+      "volume": 497328
     }
   ],
   "corporateActions": {
@@ -15556,9 +15565,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1723,
+    "barsAvailable": 1724,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-16",
+    "lastDate": "2026-12-17",
     "gaps": 93
   }
 }

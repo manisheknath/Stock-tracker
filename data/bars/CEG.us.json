@@ -3,7 +3,7 @@
   "name": "Constellation Energy",
   "market": "US",
   "yahooSymbol": "CEG",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -11103,6 +11103,15 @@
       "close": 252,
       "adjClose": 252,
       "volume": 4766800
+    },
+    {
+      "date": "2026-12-17",
+      "open": 258.0299987792969,
+      "high": 268.1300048828125,
+      "low": 255.08999633789062,
+      "close": 268.0299987792969,
+      "adjClose": 268.0299987792969,
+      "volume": 5064400
     }
   ],
   "corporateActions": {
@@ -11191,9 +11200,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1233,
+    "barsAvailable": 1234,
     "firstDate": "2022-01-19",
-    "lastDate": "2026-12-16",
+    "lastDate": "2026-12-17",
     "gaps": 48
   }
 }

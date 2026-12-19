@@ -3,7 +3,7 @@
   "name": "A. O. Smith",
   "market": "US",
   "yahooSymbol": "AOS",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15747,6 +15747,15 @@
       "close": 59.709999084472656,
       "adjClose": 59.709999084472656,
       "volume": 2631000
+    },
+    {
+      "date": "2026-12-17",
+      "open": 59,
+      "high": 60.529998779296875,
+      "low": 58.810001373291016,
+      "close": 60.52000045776367,
+      "adjClose": 60.52000045776367,
+      "volume": 1887500
     }
   ],
   "corporateActions": {
@@ -15867,9 +15876,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1749,
+    "barsAvailable": 1750,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-16",
+    "lastDate": "2026-12-17",
     "gaps": 66
   }
 }

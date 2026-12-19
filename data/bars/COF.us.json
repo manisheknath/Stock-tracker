@@ -3,7 +3,7 @@
   "name": "Capital One",
   "market": "US",
   "yahooSymbol": "COF",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-19",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15747,6 +15747,15 @@
       "close": 163.50999450683594,
       "adjClose": 163.50999450683594,
       "volume": 5440900
+    },
+    {
+      "date": "2026-12-17",
+      "open": 164.77000427246094,
+      "high": 169.52000427246094,
+      "low": 164.77000427246094,
+      "close": 169.27000427246094,
+      "adjClose": 169.27000427246094,
+      "volume": 6135600
     }
   ],
   "corporateActions": {
@@ -15867,9 +15876,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1749,
+    "barsAvailable": 1750,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-16",
+    "lastDate": "2026-12-17",
     "gaps": 66
   }
 }
