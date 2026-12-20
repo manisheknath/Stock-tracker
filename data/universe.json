@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-20",
   "source": "wikipedia-weekly-scrape (Nasdaq-100 via stockanalysis.com fallback -- see refresh-universe.mjs)",
   "tickers": [
     {
@@ -358,6 +358,13 @@
       "market": "IN",
       "index": "NIFTYNEXT50",
       "yahooSymbol": "AMBUJACEM.NS"
+    },
+    {
+      "ticker": "AMC.uk",
+      "name": "Airtel Mobile Commerce",
+      "market": "UK",
+      "index": "FTSE100",
+      "yahooSymbol": "AMC.L"
     },
     {
       "ticker": "AMCR.us",
@@ -2878,13 +2885,6 @@
       "market": "DE",
       "index": "DAX40",
       "yahooSymbol": "IFX.DE"
-    },
-    {
-      "ticker": "IGG.uk",
-      "name": "IG Group",
-      "market": "UK",
-      "index": "FTSE100",
-      "yahooSymbol": "IGG.L"
     },
     {
       "ticker": "IHG.uk",
