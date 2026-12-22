@@ -3,7 +3,7 @@
   "name": "Principal Financial Group",
   "market": "US",
   "yahooSymbol": "PFG",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15765,6 +15765,15 @@
       "close": 95.7699966430664,
       "adjClose": 95.7699966430664,
       "volume": 2577900
+    },
+    {
+      "date": "2026-12-21",
+      "open": 95.6500015258789,
+      "high": 97.23999786376953,
+      "low": 95.5,
+      "close": 96.58000183105469,
+      "adjClose": 96.58000183105469,
+      "volume": 1350800
     }
   ],
   "corporateActions": {
@@ -15885,9 +15894,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1751,
+    "barsAvailable": 1752,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-18",
+    "lastDate": "2026-12-21",
     "gaps": 66
   }
 }

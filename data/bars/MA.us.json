@@ -3,7 +3,7 @@
   "name": "Mastercard",
   "market": "US",
   "yahooSymbol": "MA",
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15765,6 +15765,15 @@
       "close": 654.7999877929688,
       "adjClose": 654.7999877929688,
       "volume": 7879100
+    },
+    {
+      "date": "2026-12-21",
+      "open": 657.239990234375,
+      "high": 661.75,
+      "low": 653.6099853515625,
+      "close": 658.989990234375,
+      "adjClose": 658.989990234375,
+      "volume": 3032400
     }
   ],
   "corporateActions": {
@@ -15885,9 +15894,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1751,
+    "barsAvailable": 1752,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-18",
+    "lastDate": "2026-12-21",
     "gaps": 66
   }
 }
