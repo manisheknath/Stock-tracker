@@ -3,7 +3,7 @@
   "name": "Merck",
   "market": "DE",
   "yahooSymbol": "MRK.DE",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -15990,6 +15990,15 @@
       "close": 153.4499969482422,
       "adjClose": 153.4499969482422,
       "volume": 618876
+    },
+    {
+      "date": "2026-12-21",
+      "open": 152.3000030517578,
+      "high": 153.5500030517578,
+      "low": 151.8000030517578,
+      "close": 152.25,
+      "adjClose": 152.25,
+      "volume": 238889
     }
   ],
   "corporateActions": {
@@ -16026,9 +16035,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1776,
+    "barsAvailable": 1777,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-18",
+    "lastDate": "2026-12-21",
     "gaps": 41
   }
 }

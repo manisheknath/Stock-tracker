@@ -3,7 +3,7 @@
   "name": "AENA",
   "market": "ES",
   "yahooSymbol": "AENA.MC",
-  "asOf": "2026-12-22",
+  "asOf": "2026-12-23",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16062,6 +16062,15 @@
       "close": 27.920000076293945,
       "adjClose": 27.920000076293945,
       "volume": 4926478
+    },
+    {
+      "date": "2026-12-21",
+      "open": 28.020000457763672,
+      "high": 28.299999237060547,
+      "low": 27.899999618530273,
+      "close": 28,
+      "adjClose": 28,
+      "volume": 1013999
     }
   ],
   "corporateActions": {
@@ -16093,9 +16102,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1784,
+    "barsAvailable": 1785,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-18",
+    "lastDate": "2026-12-21",
     "gaps": 33
   }
 }
