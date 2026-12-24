@@ -3,7 +3,7 @@
   "name": "Ithaca Energy",
   "market": "UK",
   "yahooSymbol": "ITH.L",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -9375,6 +9375,15 @@
       "close": 241.8000030517578,
       "adjClose": 241.8000030517578,
       "volume": 1049645
+    },
+    {
+      "date": "2026-12-22",
+      "open": 240.8000030517578,
+      "high": 248.60000610351562,
+      "low": 240.8000030517578,
+      "close": 246,
+      "adjClose": 246,
+      "volume": 1287280
     }
   ],
   "corporateActions": {
@@ -9423,9 +9432,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1041,
+    "barsAvailable": 1042,
     "firstDate": "2022-11-09",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-22",
     "gaps": 33
   }
 }

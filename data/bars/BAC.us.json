@@ -3,7 +3,7 @@
   "name": "Bank of America",
   "market": "US",
   "yahooSymbol": "BAC",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15774,6 +15774,15 @@
       "close": 46.900001525878906,
       "adjClose": 46.900001525878906,
       "volume": 40031000
+    },
+    {
+      "date": "2026-12-22",
+      "open": 46.959999084472656,
+      "high": 47.16999816894531,
+      "low": 46.25,
+      "close": 46.529998779296875,
+      "adjClose": 46.529998779296875,
+      "volume": 30345500
     }
   ],
   "corporateActions": {
@@ -15894,9 +15903,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1752,
+    "barsAvailable": 1753,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-22",
     "gaps": 66
   }
 }

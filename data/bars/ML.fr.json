@@ -3,7 +3,7 @@
   "name": "Michelin",
   "market": "FR",
   "yahooSymbol": "ML.PA",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16089,6 +16089,15 @@
       "close": 32.33000183105469,
       "adjClose": 32.33000183105469,
       "volume": 920303
+    },
+    {
+      "date": "2026-12-22",
+      "open": 32.5,
+      "high": 32.83000183105469,
+      "low": 32.5,
+      "close": 32.7400016784668,
+      "adjClose": 32.7400016784668,
+      "volume": 1000495
     }
   ],
   "corporateActions": {
@@ -16132,9 +16141,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1787,
+    "barsAvailable": 1788,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-22",
     "gaps": 31
   }
 }

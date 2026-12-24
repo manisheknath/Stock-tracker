@@ -3,7 +3,7 @@
   "name": "Segro",
   "market": "UK",
   "yahooSymbol": "SGRO.L",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15864,6 +15864,15 @@
       "close": 950,
       "adjClose": 950,
       "volume": 3806120
+    },
+    {
+      "date": "2026-12-22",
+      "open": 963.5999755859375,
+      "high": 963.5999755859375,
+      "low": 947.2999877929688,
+      "close": 950.4000244140625,
+      "adjClose": 950.4000244140625,
+      "volume": 2105998
     }
   ],
   "corporateActions": {
@@ -15928,9 +15937,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1762,
+    "barsAvailable": 1763,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-22",
     "gaps": 56
   }
 }

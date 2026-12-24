@@ -3,7 +3,7 @@
   "name": "Eversource Energy",
   "market": "US",
   "yahooSymbol": "ES",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15774,6 +15774,15 @@
       "close": 68.8499984741211,
       "adjClose": 68.8499984741211,
       "volume": 2182800
+    },
+    {
+      "date": "2026-12-22",
+      "open": 69.47000122070312,
+      "high": 69.48999786376953,
+      "low": 68.23999786376953,
+      "close": 68.70999908447266,
+      "adjClose": 68.70999908447266,
+      "volume": 3128800
     }
   ],
   "corporateActions": {
@@ -15894,9 +15903,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1752,
+    "barsAvailable": 1753,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-22",
     "gaps": 66
   }
 }

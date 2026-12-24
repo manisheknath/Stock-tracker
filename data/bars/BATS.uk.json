@@ -3,7 +3,7 @@
   "name": "British American Tobacco",
   "market": "UK",
   "yahooSymbol": "BATS.L",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15864,6 +15864,15 @@
       "close": 4439,
       "adjClose": 4439,
       "volume": 3562140
+    },
+    {
+      "date": "2026-12-22",
+      "open": 4453,
+      "high": 4501,
+      "low": 4450,
+      "close": 4485,
+      "adjClose": 4485,
+      "volume": 1739165
     }
   ],
   "corporateActions": {
@@ -15976,13 +15985,17 @@
       {
         "date": "2026-10-01",
         "amount": 61.260002
+      },
+      {
+        "date": "2026-12-24",
+        "amount": 61.260002
       }
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1762,
+    "barsAvailable": 1763,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-22",
     "gaps": 56
   }
 }

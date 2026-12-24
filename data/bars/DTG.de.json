@@ -3,7 +3,7 @@
   "name": "Daimler Truck",
   "market": "DE",
   "yahooSymbol": "DTG.DE",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -11544,6 +11544,15 @@
       "close": 46.369998931884766,
       "adjClose": 46.369998931884766,
       "volume": 1503697
+    },
+    {
+      "date": "2026-12-22",
+      "open": 46.7599983215332,
+      "high": 47.599998474121094,
+      "low": 46.65999984741211,
+      "close": 47.45000076293945,
+      "adjClose": 47.45000076293945,
+      "volume": 1384895
     }
   ],
   "corporateActions": {
@@ -11568,9 +11577,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1282,
+    "barsAvailable": 1283,
     "firstDate": "2021-12-10",
-    "lastDate": "2026-12-21",
+    "lastDate": "2026-12-22",
     "gaps": 30
   }
 }
