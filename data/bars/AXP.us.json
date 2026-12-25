@@ -3,7 +3,7 @@
   "name": "American Express",
   "market": "US",
   "yahooSymbol": "AXP",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15783,6 +15783,15 @@
       "close": 300.2900085449219,
       "adjClose": 300.2900085449219,
       "volume": 3454200
+    },
+    {
+      "date": "2026-12-23",
+      "open": 302.6199951171875,
+      "high": 302.7699890136719,
+      "low": 300.3900146484375,
+      "close": 302.5400085449219,
+      "adjClose": 302.5400085449219,
+      "volume": 3058800
     }
   ],
   "corporateActions": {
@@ -15903,9 +15912,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1753,
+    "barsAvailable": 1754,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-23",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Fox Corporation (Class B)",
   "market": "US",
   "yahooSymbol": "FOX",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15783,6 +15783,15 @@
       "close": 65.37000274658203,
       "adjClose": 65.37000274658203,
       "volume": 751000
+    },
+    {
+      "date": "2026-12-23",
+      "open": 65.6500015258789,
+      "high": 65.87999725341797,
+      "low": 64.7300033569336,
+      "close": 65.04000091552734,
+      "adjClose": 65.04000091552734,
+      "volume": 668600
     }
   ],
   "corporateActions": {
@@ -15847,9 +15856,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1753,
+    "barsAvailable": 1754,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-23",
     "gaps": 66
   }
 }

@@ -3,7 +3,7 @@
   "name": "Coinbase",
   "market": "US",
   "yahooSymbol": "COIN",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -12885,6 +12885,15 @@
       "close": 97.08000183105469,
       "adjClose": 97.08000183105469,
       "volume": 7611700
+    },
+    {
+      "date": "2026-12-23",
+      "open": 97,
+      "high": 98.44000244140625,
+      "low": 95.19000244140625,
+      "close": 98.2300033569336,
+      "adjClose": 98.2300033569336,
+      "volume": 5712000
     }
   ],
   "corporateActions": {
@@ -12892,9 +12901,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1431,
+    "barsAvailable": 1432,
     "firstDate": "2021-04-14",
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-23",
     "gaps": 54
   }
 }

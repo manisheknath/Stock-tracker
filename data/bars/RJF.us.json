@@ -3,7 +3,7 @@
   "name": "Raymond James Financial",
   "market": "US",
   "yahooSymbol": "RJF",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15783,6 +15783,15 @@
       "close": 153.22000122070312,
       "adjClose": 153.22000122070312,
       "volume": 758600
+    },
+    {
+      "date": "2026-12-23",
+      "open": 154.22999572753906,
+      "high": 154.72999572753906,
+      "low": 152.58999633789062,
+      "close": 153.72999572753906,
+      "adjClose": 153.72999572753906,
+      "volume": 986000
     }
   ],
   "corporateActions": {
@@ -15910,9 +15919,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1753,
+    "barsAvailable": 1754,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-23",
     "gaps": 66
   }
 }

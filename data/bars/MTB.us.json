@@ -3,7 +3,7 @@
   "name": "M&T Bank",
   "market": "US",
   "yahooSymbol": "MTB",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15783,6 +15783,15 @@
       "close": 189.1999969482422,
       "adjClose": 189.1999969482422,
       "volume": 1245500
+    },
+    {
+      "date": "2026-12-23",
+      "open": 189.8800048828125,
+      "high": 190.5800018310547,
+      "low": 188.7100067138672,
+      "close": 190.52999877929688,
+      "adjClose": 190.52999877929688,
+      "volume": 652700
     }
   ],
   "corporateActions": {
@@ -15903,9 +15912,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1753,
+    "barsAvailable": 1754,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-23",
     "gaps": 66
   }
 }

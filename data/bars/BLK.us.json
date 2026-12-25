@@ -3,7 +3,7 @@
   "name": "BlackRock",
   "market": "US",
   "yahooSymbol": "BLK",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15783,6 +15783,15 @@
       "close": 1118.5699462890625,
       "adjClose": 1118.5699462890625,
       "volume": 706200
+    },
+    {
+      "date": "2026-12-23",
+      "open": 1123.010009765625,
+      "high": 1129.969970703125,
+      "low": 1114.760009765625,
+      "close": 1129.719970703125,
+      "adjClose": 1129.719970703125,
+      "volume": 335900
     }
   ],
   "corporateActions": {
@@ -15903,9 +15912,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1753,
+    "barsAvailable": 1754,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-23",
     "gaps": 66
   }
 }

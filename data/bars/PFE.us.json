@@ -3,7 +3,7 @@
   "name": "Pfizer",
   "market": "US",
   "yahooSymbol": "PFE",
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15783,6 +15783,15 @@
       "close": 26.270000457763672,
       "adjClose": 26.270000457763672,
       "volume": 32203400
+    },
+    {
+      "date": "2026-12-23",
+      "open": 26.389999389648438,
+      "high": 26.489999771118164,
+      "low": 26.270000457763672,
+      "close": 26.450000762939453,
+      "adjClose": 26.450000762939453,
+      "volume": 35471100
     }
   ],
   "corporateActions": {
@@ -15910,9 +15919,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1753,
+    "barsAvailable": 1754,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-22",
+    "lastDate": "2026-12-23",
     "gaps": 66
   }
 }
