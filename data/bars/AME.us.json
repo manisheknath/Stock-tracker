@@ -3,7 +3,7 @@
   "name": "Ametek",
   "market": "US",
   "yahooSymbol": "AME",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 241.05999755859375,
       "adjClose": 241.05999755859375,
       "volume": 680600
+    },
+    {
+      "date": "2026-12-24",
+      "open": 242,
+      "high": 242.5800018310547,
+      "low": 240.1999969482422,
+      "close": 241.4499969482422,
+      "adjClose": 241.4499969482422,
+      "volume": 429100
     }
   ],
   "corporateActions": {
@@ -15912,9 +15921,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

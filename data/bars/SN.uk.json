@@ -3,7 +3,7 @@
   "name": "Smith & Nephew",
   "market": "UK",
   "yahooSymbol": "SN.L",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15873,6 +15873,15 @@
       "close": 1258.5,
       "adjClose": 1258.5,
       "volume": 1360203
+    },
+    {
+      "date": "2026-12-24",
+      "open": 1263,
+      "high": 1265,
+      "low": 1253.5,
+      "close": 1265,
+      "adjClose": 1265,
+      "volume": 436473
     }
   ],
   "corporateActions": {
@@ -15937,9 +15946,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 57
   }
 }

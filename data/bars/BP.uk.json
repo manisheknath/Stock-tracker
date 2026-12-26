@@ -3,7 +3,7 @@
   "name": "BP",
   "market": "UK",
   "yahooSymbol": "BP.L",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15873,6 +15873,15 @@
       "close": 564.0999755859375,
       "adjClose": 564.0999755859375,
       "volume": 16445143
+    },
+    {
+      "date": "2026-12-24",
+      "open": 558.5,
+      "high": 563.4000244140625,
+      "low": 558.5,
+      "close": 561.7000122070312,
+      "adjClose": 561.7000122070312,
+      "volume": 4543529
     }
   ],
   "corporateActions": {
@@ -15993,9 +16002,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1763,
+    "barsAvailable": 1764,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 57
   }
 }

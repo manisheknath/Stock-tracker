@@ -3,7 +3,7 @@
   "name": "Ameriprise Financial",
   "market": "US",
   "yahooSymbol": "AMP",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 478.6000061035156,
       "adjClose": 478.6000061035156,
       "volume": 452800
+    },
+    {
+      "date": "2026-12-24",
+      "open": 482,
+      "high": 485.30999755859375,
+      "low": 478.010009765625,
+      "close": 484.9800109863281,
+      "adjClose": 484.9800109863281,
+      "volume": 179800
     }
   ],
   "corporateActions": {
@@ -15912,9 +15921,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

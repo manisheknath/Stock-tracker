@@ -3,7 +3,7 @@
   "name": "Tesla, Inc.",
   "market": "US",
   "yahooSymbol": "TSLA",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 394.0199890136719,
       "adjClose": 394.0199890136719,
       "volume": 20909500
+    },
+    {
+      "date": "2026-12-24",
+      "open": 399.25,
+      "high": 399.5,
+      "low": 393,
+      "close": 393.5199890136719,
+      "adjClose": 393.5199890136719,
+      "volume": 13762900
     }
   ],
   "corporateActions": {
@@ -15812,9 +15821,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

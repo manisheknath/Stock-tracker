@@ -3,7 +3,7 @@
   "name": "Fox Corporation (Class A)",
   "market": "US",
   "yahooSymbol": "FOXA",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 72.77999877929688,
       "adjClose": 72.77999877929688,
       "volume": 4829600
+    },
+    {
+      "date": "2026-12-24",
+      "open": 72.97000122070312,
+      "high": 74.20999908447266,
+      "low": 72.79000091552734,
+      "close": 74.12999725341797,
+      "adjClose": 74.12999725341797,
+      "volume": 1337000
     }
   ],
   "corporateActions": {
@@ -15856,9 +15865,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

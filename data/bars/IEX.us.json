@@ -3,7 +3,7 @@
   "name": "IDEX Corporation",
   "market": "US",
   "yahooSymbol": "IEX",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 230.11000061035156,
       "adjClose": 230.11000061035156,
       "volume": 923700
+    },
+    {
+      "date": "2026-12-24",
+      "open": 231.3300018310547,
+      "high": 232.27000427246094,
+      "low": 229.72999572753906,
+      "close": 231.4199981689453,
+      "adjClose": 231.4199981689453,
+      "volume": 253800
     }
   ],
   "corporateActions": {
@@ -15912,9 +15921,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

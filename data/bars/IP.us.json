@@ -3,7 +3,7 @@
   "name": "International Paper",
   "market": "US",
   "yahooSymbol": "IP",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 29.549999237060547,
       "adjClose": 29.549999237060547,
       "volume": 3405000
+    },
+    {
+      "date": "2026-12-24",
+      "open": 29.5,
+      "high": 30.510000228881836,
+      "low": 29.450000762939453,
+      "close": 30.100000381469727,
+      "adjClose": 30.100000381469727,
+      "volume": 2947500
     }
   ],
   "corporateActions": {
@@ -15925,9 +15934,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

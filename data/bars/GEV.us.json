@@ -3,7 +3,7 @@
   "name": "GE Vernova",
   "market": "US",
   "yahooSymbol": "GEV",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -6207,6 +6207,15 @@
       "close": 814.77001953125,
       "adjClose": 814.77001953125,
       "volume": 1577400
+    },
+    {
+      "date": "2026-12-24",
+      "open": 812.030029296875,
+      "high": 822.77001953125,
+      "low": 810.010009765625,
+      "close": 813.739990234375,
+      "adjClose": 813.739990234375,
+      "volume": 819600
     }
   ],
   "corporateActions": {
@@ -6247,9 +6256,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 689,
+    "barsAvailable": 690,
     "firstDate": "2024-03-27",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 27
   }
 }

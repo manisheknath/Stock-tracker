@@ -3,7 +3,7 @@
   "name": "Cincinnati Financial",
   "market": "US",
   "yahooSymbol": "CINF",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 178.64999389648438,
       "adjClose": 178.64999389648438,
       "volume": 307900
+    },
+    {
+      "date": "2026-12-24",
+      "open": 179.25999450683594,
+      "high": 180.67999267578125,
+      "low": 178.9199981689453,
+      "close": 180.5500030517578,
+      "adjClose": 180.5500030517578,
+      "volume": 187300
     }
   ],
   "corporateActions": {
@@ -15912,9 +15921,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

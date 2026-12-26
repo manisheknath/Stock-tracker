@@ -3,7 +3,7 @@
   "name": "Lowe's",
   "market": "US",
   "yahooSymbol": "LOW",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 218.13999938964844,
       "adjClose": 218.13999938964844,
       "volume": 1518600
+    },
+    {
+      "date": "2026-12-24",
+      "open": 218.64999389648438,
+      "high": 219.8000030517578,
+      "low": 217.83999633789062,
+      "close": 219.39999389648438,
+      "adjClose": 219.39999389648438,
+      "volume": 745000
     }
   ],
   "corporateActions": {
@@ -15912,9 +15921,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

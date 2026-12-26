@@ -3,7 +3,7 @@
   "name": "NiSource",
   "market": "US",
   "yahooSymbol": "NI",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 43.18000030517578,
       "adjClose": 43.18000030517578,
       "volume": 3600600
+    },
+    {
+      "date": "2026-12-24",
+      "open": 43.150001525878906,
+      "high": 43.65999984741211,
+      "low": 43.029998779296875,
+      "close": 43.650001525878906,
+      "adjClose": 43.650001525878906,
+      "volume": 1475900
     }
   ],
   "corporateActions": {
@@ -15912,9 +15921,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

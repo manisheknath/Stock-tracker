@@ -3,7 +3,7 @@
   "name": "Invesco",
   "market": "US",
   "yahooSymbol": "IVZ",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 28,
       "adjClose": 28,
       "volume": 3396100
+    },
+    {
+      "date": "2026-12-24",
+      "open": 28.229999542236328,
+      "high": 28.420000076293945,
+      "low": 28.020000457763672,
+      "close": 28.299999237060547,
+      "adjClose": 28.299999237060547,
+      "volume": 2835400
     }
   ],
   "corporateActions": {
@@ -15912,9 +15921,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

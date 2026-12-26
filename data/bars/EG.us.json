@@ -3,7 +3,7 @@
   "name": "Everest Group",
   "market": "US",
   "yahooSymbol": "EG",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 397.739990234375,
       "adjClose": 397.739990234375,
       "volume": 270000
+    },
+    {
+      "date": "2026-12-24",
+      "open": 400,
+      "high": 403.45001220703125,
+      "low": 398.4100036621094,
+      "close": 403.25,
+      "adjClose": 403.25,
+      "volume": 124700
     }
   ],
   "corporateActions": {
@@ -15904,9 +15913,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

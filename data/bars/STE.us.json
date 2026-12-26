@@ -3,7 +3,7 @@
   "name": "Steris",
   "market": "US",
   "yahooSymbol": "STE",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 250.5,
       "adjClose": 250.5,
       "volume": 665700
+    },
+    {
+      "date": "2026-12-24",
+      "open": 250.94000244140625,
+      "high": 254.47999572753906,
+      "low": 248.99000549316406,
+      "close": 252.39999389648438,
+      "adjClose": 252.39999389648438,
+      "volume": 350600
     }
   ],
   "corporateActions": {
@@ -15908,9 +15917,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

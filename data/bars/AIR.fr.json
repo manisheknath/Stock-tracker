@@ -3,7 +3,7 @@
   "name": "Airbus",
   "market": "FR",
   "yahooSymbol": "AIR.PA",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16107,6 +16107,15 @@
       "close": 210.35000610351562,
       "adjClose": 210.35000610351562,
       "volume": 692502
+    },
+    {
+      "date": "2026-12-24",
+      "open": 211,
+      "high": 211.10000610351562,
+      "low": 209.9499969482422,
+      "close": 210.1999969482422,
+      "adjClose": 210.1999969482422,
+      "volume": 159343
     }
   ],
   "corporateActions": {
@@ -16135,9 +16144,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1789,
+    "barsAvailable": 1790,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 31
   }
 }

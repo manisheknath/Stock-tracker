@@ -3,7 +3,7 @@
   "name": "MetLife",
   "market": "US",
   "yahooSymbol": "MET",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15792,6 +15792,15 @@
       "close": 91.29000091552734,
       "adjClose": 91.29000091552734,
       "volume": 2388800
+    },
+    {
+      "date": "2026-12-24",
+      "open": 91.83000183105469,
+      "high": 92.41000366210938,
+      "low": 91.12999725341797,
+      "close": 92.18000030517578,
+      "adjClose": 92.18000030517578,
+      "volume": 1136600
     }
   ],
   "corporateActions": {
@@ -15912,9 +15921,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1754,
+    "barsAvailable": 1755,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 66
   }
 }

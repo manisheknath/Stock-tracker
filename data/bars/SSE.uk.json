@@ -3,7 +3,7 @@
   "name": "SSE plc",
   "market": "UK",
   "yahooSymbol": "SSE.L",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15882,6 +15882,15 @@
       "close": 2683,
       "adjClose": 2683,
       "volume": 1130120
+    },
+    {
+      "date": "2026-12-24",
+      "open": 2706,
+      "high": 2711,
+      "low": 2696,
+      "close": 2702,
+      "adjClose": 2702,
+      "volume": 458621
     }
   ],
   "corporateActions": {
@@ -15950,9 +15959,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1764,
+    "barsAvailable": 1765,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
+    "lastDate": "2026-12-24",
     "gaps": 56
   }
 }
