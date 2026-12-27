@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-26T02:15:46.261Z",
+  "ranAt": "2026-12-27T01:26:15.560Z",
   "results": [
     {
       "ticker": "A.us",
@@ -529,13 +529,6 @@
       "gaps": 66
     },
     {
-      "ticker": "ARE.us",
-      "market": "US",
-      "status": "ok",
-      "barsAvailable": 1755,
-      "gaps": 66
-    },
-    {
       "ticker": "ARES.us",
       "market": "US",
       "status": "ok",
@@ -974,17 +967,9 @@
     {
       "ticker": "BOSCHLTD.in",
       "market": "IN",
-      "status": "excluded",
-      "reason": "Unexplained single-bar move(s) exceeding 40% threshold",
-      "flags": [
-        {
-          "date": "2026-12-16",
-          "prevClose": 58000,
-          "currClose": 2905,
-          "pctChange": -94.99,
-          "message": "Unexplained -95.0% single-bar move not matched to a recorded split within 1 day(s)"
-        }
-      ]
+      "status": "ok",
+      "barsAvailable": 1729,
+      "gaps": 93
     },
     {
       "ticker": "BP.uk",
@@ -3544,6 +3529,13 @@
       "gaps": 66
     },
     {
+      "ticker": "LNG.us",
+      "market": "US",
+      "status": "ok",
+      "barsAvailable": 1755,
+      "gaps": 66
+    },
+    {
       "ticker": "LNT.us",
       "market": "US",
       "status": "ok",
@@ -3832,13 +3824,6 @@
     },
     {
       "ticker": "MO.us",
-      "market": "US",
-      "status": "ok",
-      "barsAvailable": 1755,
-      "gaps": 66
-    },
-    {
-      "ticker": "MOS.us",
       "market": "US",
       "status": "ok",
       "barsAvailable": 1755,
@@ -4803,6 +4788,13 @@
       "gaps": 31
     },
     {
+      "ticker": "ROIV.us",
+      "market": "US",
+      "status": "ok",
+      "barsAvailable": 1519,
+      "gaps": 59
+    },
+    {
       "ticker": "ROK.us",
       "market": "US",
       "status": "ok",
@@ -4996,8 +4988,8 @@
       "ticker": "SGRO.uk",
       "market": "UK",
       "status": "ok",
-      "barsAvailable": 1765,
-      "gaps": 56
+      "barsAvailable": 1764,
+      "gaps": 57
     },
     {
       "ticker": "SHEL.uk",

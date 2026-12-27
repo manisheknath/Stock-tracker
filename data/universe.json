@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-27",
   "source": "wikipedia-weekly-scrape (Nasdaq-100 via stockanalysis.com fallback -- see refresh-universe.mjs)",
   "tickers": [
     {
@@ -512,13 +512,6 @@
       "market": "US",
       "index": "SP500",
       "yahooSymbol": "APTV"
-    },
-    {
-      "ticker": "ARE.us",
-      "name": "Alexandria Real Estate Equities",
-      "market": "US",
-      "index": "SP500",
-      "yahooSymbol": "ARE"
     },
     {
       "ticker": "ARES.us",
@@ -3377,6 +3370,13 @@
       "yahooSymbol": "LMT"
     },
     {
+      "ticker": "LNG.us",
+      "name": "Cheniere Energy",
+      "market": "US",
+      "index": "SP500",
+      "yahooSymbol": "LNG"
+    },
+    {
       "ticker": "LNT.us",
       "name": "Alliant Energy",
       "market": "US",
@@ -3669,13 +3669,6 @@
       "market": "US",
       "index": "SP500",
       "yahooSymbol": "MO"
-    },
-    {
-      "ticker": "MOS.us",
-      "name": "Mosaic Company (The)",
-      "market": "US",
-      "index": "SP500",
-      "yahooSymbol": "MOS"
     },
     {
       "ticker": "MOTHERSON.in",
@@ -4586,6 +4579,13 @@
       "market": "FR",
       "index": "CAC40",
       "yahooSymbol": "RNO.PA"
+    },
+    {
+      "ticker": "ROIV.us",
+      "name": "Roivant Sciences",
+      "market": "US",
+      "index": "SP500",
+      "yahooSymbol": "ROIV"
     },
     {
       "ticker": "ROK.us",
