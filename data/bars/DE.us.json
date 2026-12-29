@@ -3,7 +3,7 @@
   "name": "Deere & Company",
   "market": "US",
   "yahooSymbol": "DE",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 641.239990234375,
       "adjClose": 641.239990234375,
       "volume": 257900
+    },
+    {
+      "date": "2026-12-28",
+      "open": 640,
+      "high": 641.8699951171875,
+      "low": 635.4199829101562,
+      "close": 639.280029296875,
+      "adjClose": 639.280029296875,
+      "volume": 553100
     }
   ],
   "corporateActions": {
@@ -15917,9 +15926,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

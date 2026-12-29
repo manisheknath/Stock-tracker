@@ -3,7 +3,7 @@
   "name": "Southwest Airlines",
   "market": "US",
   "yahooSymbol": "LUV",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 43.650001525878906,
       "adjClose": 43.650001525878906,
       "volume": 1950500
+    },
+    {
+      "date": "2026-12-28",
+      "open": 43.09000015258789,
+      "high": 43.75,
+      "low": 43,
+      "close": 43.27000045776367,
+      "adjClose": 43.27000045776367,
+      "volume": 2730300
     }
   ],
   "corporateActions": {
@@ -15881,9 +15890,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

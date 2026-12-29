@@ -3,7 +3,7 @@
   "name": "Nucor",
   "market": "US",
   "yahooSymbol": "NUE",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 275.760009765625,
       "adjClose": 275.760009765625,
       "volume": 523600
+    },
+    {
+      "date": "2026-12-28",
+      "open": 274.6000061035156,
+      "high": 279.4100036621094,
+      "low": 274.1499938964844,
+      "close": 278.6600036621094,
+      "adjClose": 278.6600036621094,
+      "volume": 632000
     }
   ],
   "corporateActions": {
@@ -15917,9 +15926,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

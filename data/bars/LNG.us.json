@@ -3,7 +3,7 @@
   "name": "Cheniere Energy",
   "market": "US",
   "yahooSymbol": "LNG",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 314.6000061035156,
       "adjClose": 314.6000061035156,
       "volume": 692500
+    },
+    {
+      "date": "2026-12-28",
+      "open": 315.5400085449219,
+      "high": 316.3299865722656,
+      "low": 313.2799987792969,
+      "close": 314.1600036621094,
+      "adjClose": 314.1600036621094,
+      "volume": 1234600
     }
   ],
   "corporateActions": {
@@ -15893,9 +15902,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

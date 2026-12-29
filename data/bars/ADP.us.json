@@ -3,7 +3,7 @@
   "name": "Automatic Data Processing",
   "market": "US",
   "yahooSymbol": "ADP",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 317.5899963378906,
       "adjClose": 317.5899963378906,
       "volume": 798100
+    },
+    {
+      "date": "2026-12-28",
+      "open": 320.20001220703125,
+      "high": 321.1600036621094,
+      "low": 318.1400146484375,
+      "close": 319.25,
+      "adjClose": 319.25,
+      "volume": 947400
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

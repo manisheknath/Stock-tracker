@@ -3,7 +3,7 @@
   "name": "BASF",
   "market": "DE",
   "yahooSymbol": "BAS.DE",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16017,6 +16017,15 @@
       "close": 50.150001525878906,
       "adjClose": 50.150001525878906,
       "volume": 1383235
+    },
+    {
+      "date": "2026-12-28",
+      "open": 50.5,
+      "high": 50.75,
+      "low": 50.41999816894531,
+      "close": 50.54999923706055,
+      "adjClose": 50.54999923706055,
+      "volume": 963075
     }
   ],
   "corporateActions": {
@@ -16053,9 +16062,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1779,
+    "barsAvailable": 1780,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-23",
-    "gaps": 41
+    "lastDate": "2026-12-28",
+    "gaps": 43
   }
 }

@@ -3,7 +3,7 @@
   "name": "PepsiCo",
   "market": "US",
   "yahooSymbol": "PEP",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 141.92999267578125,
       "adjClose": 141.92999267578125,
       "volume": 3147800
+    },
+    {
+      "date": "2026-12-28",
+      "open": 141.8000030517578,
+      "high": 142.49000549316406,
+      "low": 141.25,
+      "close": 141.33999633789062,
+      "adjClose": 141.33999633789062,
+      "volume": 4192000
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

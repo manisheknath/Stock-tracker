@@ -3,7 +3,7 @@
   "name": "RTX Corporation",
   "market": "US",
   "yahooSymbol": "RTX",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 211.3800048828125,
       "adjClose": 211.3800048828125,
       "volume": 1663000
+    },
+    {
+      "date": "2026-12-28",
+      "open": 212.5500030517578,
+      "high": 213.3000030517578,
+      "low": 210.0399932861328,
+      "close": 210.25,
+      "adjClose": 210.25,
+      "volume": 2576500
     }
   ],
   "corporateActions": {
@@ -15928,9 +15937,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

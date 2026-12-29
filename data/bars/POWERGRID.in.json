@@ -3,7 +3,7 @@
   "name": "Power Grid",
   "market": "IN",
   "yahooSymbol": "POWERGRID.NS",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15567,6 +15567,24 @@
       "close": 267.79998779296875,
       "adjClose": 267.79998779296875,
       "volume": 5152781
+    },
+    {
+      "date": "2026-12-28",
+      "open": 267.20001220703125,
+      "high": 269.70001220703125,
+      "low": 263.54998779296875,
+      "close": 269.70001220703125,
+      "adjClose": 269.70001220703125,
+      "volume": 4236187
+    },
+    {
+      "date": "2026-12-29",
+      "open": 268.1000061035156,
+      "high": 268.3999938964844,
+      "low": 266.29998779296875,
+      "close": 266.95001220703125,
+      "adjClose": 266.95001220703125,
+      "volume": 858385
     }
   ],
   "corporateActions": {
@@ -15672,9 +15690,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1729,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-24",
-    "gaps": 93
+    "lastDate": "2026-12-29",
+    "gaps": 94
   }
 }

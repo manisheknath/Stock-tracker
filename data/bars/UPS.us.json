@@ -3,7 +3,7 @@
   "name": "United Parcel Service",
   "market": "US",
   "yahooSymbol": "UPS",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 115.12999725341797,
       "adjClose": 115.12999725341797,
       "volume": 1414900
+    },
+    {
+      "date": "2026-12-28",
+      "open": 115.16000366210938,
+      "high": 115.70999908447266,
+      "low": 114.7699966430664,
+      "close": 115.38999938964844,
+      "adjClose": 115.38999938964844,
+      "volume": 2681200
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

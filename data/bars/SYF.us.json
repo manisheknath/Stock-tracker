@@ -3,7 +3,7 @@
   "name": "Synchrony Financial",
   "market": "US",
   "yahooSymbol": "SYF",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 64.11000061035156,
       "adjClose": 64.11000061035156,
       "volume": 1034200
+    },
+    {
+      "date": "2026-12-28",
+      "open": 64.04000091552734,
+      "high": 64.20500183105469,
+      "low": 63.63999938964844,
+      "close": 63.779998779296875,
+      "adjClose": 63.779998779296875,
+      "volume": 1992100
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

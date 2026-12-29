@@ -3,7 +3,7 @@
   "name": "FedEx",
   "market": "US",
   "yahooSymbol": "FDX",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 311.5,
       "adjClose": 311.5,
       "volume": 306100
+    },
+    {
+      "date": "2026-12-28",
+      "open": 311.260009765625,
+      "high": 315.9800109863281,
+      "low": 311,
+      "close": 315.9599914550781,
+      "adjClose": 315.9599914550781,
+      "volume": 860300
     }
   ],
   "corporateActions": {
@@ -15924,9 +15933,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

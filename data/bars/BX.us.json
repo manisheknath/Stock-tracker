@@ -3,7 +3,7 @@
   "name": "Blackstone Inc.",
   "market": "US",
   "yahooSymbol": "BX",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 115.66999816894531,
       "adjClose": 115.66999816894531,
       "volume": 1745300
+    },
+    {
+      "date": "2026-12-28",
+      "open": 114.44000244140625,
+      "high": 115.69999694824219,
+      "low": 114.44000244140625,
+      "close": 115.25,
+      "adjClose": 115.25,
+      "volume": 3136300
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

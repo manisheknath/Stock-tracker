@@ -3,7 +3,7 @@
   "name": "Phillips 66",
   "market": "US",
   "yahooSymbol": "PSX",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 252.80999755859375,
       "adjClose": 252.80999755859375,
       "volume": 826300
+    },
+    {
+      "date": "2026-12-28",
+      "open": 254.3300018310547,
+      "high": 255.3699951171875,
+      "low": 253,
+      "close": 253.9600067138672,
+      "adjClose": 253.9600067138672,
+      "volume": 1187800
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

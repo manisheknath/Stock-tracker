@@ -3,7 +3,7 @@
   "name": "Intercontinental Exchange",
   "market": "US",
   "yahooSymbol": "ICE",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 181.8800048828125,
       "adjClose": 181.8800048828125,
       "volume": 1368100
+    },
+    {
+      "date": "2026-12-28",
+      "open": 181.69000244140625,
+      "high": 182.82000732421875,
+      "low": 180.19000244140625,
+      "close": 182.0399932861328,
+      "adjClose": 182.0399932861328,
+      "volume": 1257700
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

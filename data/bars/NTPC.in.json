@@ -3,7 +3,7 @@
   "name": "NTPC",
   "market": "IN",
   "yahooSymbol": "NTPC.NS",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15567,6 +15567,24 @@
       "close": 316.20001220703125,
       "adjClose": 316.20001220703125,
       "volume": 8166969
+    },
+    {
+      "date": "2026-12-28",
+      "open": 316,
+      "high": 319,
+      "low": 312.6000061035156,
+      "close": 319,
+      "adjClose": 319,
+      "volume": 5447857
+    },
+    {
+      "date": "2026-12-29",
+      "open": 317,
+      "high": 317.1000061035156,
+      "low": 315,
+      "close": 316.8999938964844,
+      "adjClose": 316.8999938964844,
+      "volume": 706708
     }
   ],
   "corporateActions": {
@@ -15647,9 +15665,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1729,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-24",
-    "gaps": 93
+    "lastDate": "2026-12-29",
+    "gaps": 94
   }
 }

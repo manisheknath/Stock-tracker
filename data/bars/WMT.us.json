@@ -3,7 +3,7 @@
   "name": "Walmart",
   "market": "US",
   "yahooSymbol": "WMT",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 124.70999908447266,
       "adjClose": 124.70999908447266,
       "volume": 14563300
+    },
+    {
+      "date": "2026-12-28",
+      "open": 125.02999877929688,
+      "high": 125.61000061035156,
+      "low": 124.12000274658203,
+      "close": 124.33000183105469,
+      "adjClose": 124.33000183105469,
+      "volume": 18383800
     }
   ],
   "corporateActions": {
@@ -15928,9 +15937,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

@@ -3,7 +3,7 @@
   "name": "Verisk Analytics",
   "market": "US",
   "yahooSymbol": "VRSK",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 215.4499969482422,
       "adjClose": 215.4499969482422,
       "volume": 258300
+    },
+    {
+      "date": "2026-12-28",
+      "open": 215.3300018310547,
+      "high": 216.36000061035156,
+      "low": 214.77000427246094,
+      "close": 215,
+      "adjClose": 215,
+      "volume": 541300
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

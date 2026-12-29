@@ -3,7 +3,7 @@
   "name": "Leidos",
   "market": "US",
   "yahooSymbol": "LDOS",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 139.6300048828125,
       "adjClose": 139.6300048828125,
       "volume": 600400
+    },
+    {
+      "date": "2026-12-28",
+      "open": 141.58999633789062,
+      "high": 141.97999572753906,
+      "low": 138.4600067138672,
+      "close": 138.5,
+      "adjClose": 138.5,
+      "volume": 468200
     }
   ],
   "corporateActions": {
@@ -15921,9 +15930,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

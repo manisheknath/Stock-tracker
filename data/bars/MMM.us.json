@@ -3,7 +3,7 @@
   "name": "3M",
   "market": "US",
   "yahooSymbol": "MMM",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15801,6 +15801,15 @@
       "close": 186.99000549316406,
       "adjClose": 186.99000549316406,
       "volume": 846600
+    },
+    {
+      "date": "2026-12-28",
+      "open": 186.27999877929688,
+      "high": 189.3699951171875,
+      "low": 186.25,
+      "close": 189.3300018310547,
+      "adjClose": 189.3300018310547,
+      "volume": 1906800
     }
   ],
   "corporateActions": {
@@ -15928,9 +15937,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1755,
+    "barsAvailable": 1756,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 66
+    "lastDate": "2026-12-28",
+    "gaps": 67
   }
 }

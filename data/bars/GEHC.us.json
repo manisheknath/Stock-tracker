@@ -3,7 +3,7 @@
   "name": "GE HealthCare",
   "market": "US",
   "yahooSymbol": "GEHC",
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -9096,6 +9096,15 @@
       "close": 79.62999725341797,
       "adjClose": 79.62999725341797,
       "volume": 1015600
+    },
+    {
+      "date": "2026-12-28",
+      "open": 80,
+      "high": 80.45999908447266,
+      "low": 79.43000030517578,
+      "close": 80.4000015258789,
+      "adjClose": 80.4000015258789,
+      "volume": 1996500
     }
   ],
   "corporateActions": {
@@ -9164,9 +9173,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1010,
+    "barsAvailable": 1011,
     "firstDate": "2022-12-15",
-    "lastDate": "2026-12-24",
-    "gaps": 41
+    "lastDate": "2026-12-28",
+    "gaps": 42
   }
 }
