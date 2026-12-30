@@ -3,7 +3,7 @@
   "name": "Asian Paints",
   "market": "IN",
   "yahooSymbol": "ASIANPAINT.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 271326
     },
     {
+      "date": "2026-12-28",
+      "open": 2465,
+      "high": 2491.199951171875,
+      "low": 2455.39990234375,
+      "close": 2477.89990234375,
+      "adjClose": 2477.89990234375,
+      "volume": 269527
+    },
+    {
       "date": "2026-12-29",
       "open": 2475,
-      "high": 2475,
-      "low": 2453.60009765625,
-      "close": 2463.300048828125,
-      "adjClose": 2463.300048828125,
-      "volume": 41858
+      "high": 2477.800048828125,
+      "low": 2436.800048828125,
+      "close": 2450,
+      "adjClose": 2450,
+      "volume": 690598
     }
   ],
   "corporateActions": {
@@ -15644,9 +15653,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }

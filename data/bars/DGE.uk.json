@@ -3,7 +3,7 @@
   "name": "Diageo",
   "market": "UK",
   "yahooSymbol": "DGE.L",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15882,6 +15882,15 @@
       "close": 1918.5,
       "adjClose": 1918.5,
       "volume": 616097
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1908.5,
+      "high": 1917.5,
+      "low": 1897,
+      "close": 1908,
+      "adjClose": 1908,
+      "volume": 2871842
     }
   ],
   "corporateActions": {
@@ -15946,9 +15955,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1764,
+    "barsAvailable": 1765,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 57
+    "lastDate": "2026-12-29",
+    "gaps": 59
   }
 }

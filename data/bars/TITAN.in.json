@@ -3,7 +3,7 @@
   "name": "Titan Company",
   "market": "IN",
   "yahooSymbol": "TITAN.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 348935
     },
     {
+      "date": "2026-12-28",
+      "open": 4795,
+      "high": 4797.7998046875,
+      "low": 4726,
+      "close": 4791.89990234375,
+      "adjClose": 4791.89990234375,
+      "volume": 381807
+    },
+    {
       "date": "2026-12-29",
       "open": 4771,
       "high": 4785,
-      "low": 4756,
-      "close": 4773.7998046875,
-      "adjClose": 4773.7998046875,
-      "volume": 37501
+      "low": 4743,
+      "close": 4772,
+      "adjClose": 4772,
+      "volume": 418832
     }
   ],
   "corporateActions": {
@@ -15612,9 +15621,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }

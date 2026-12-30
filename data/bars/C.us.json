@@ -3,7 +3,7 @@
   "name": "Citigroup",
   "market": "US",
   "yahooSymbol": "C",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15810,6 +15810,15 @@
       "close": 112.05000305175781,
       "adjClose": 112.05000305175781,
       "volume": 6795100
+    },
+    {
+      "date": "2026-12-29",
+      "open": 112.16999816894531,
+      "high": 112.31999969482422,
+      "low": 111.44000244140625,
+      "close": 111.68000030517578,
+      "adjClose": 111.68000030517578,
+      "volume": 4815100
     }
   ],
   "corporateActions": {
@@ -15930,9 +15939,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1756,
+    "barsAvailable": 1757,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 67
   }
 }

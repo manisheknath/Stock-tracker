@@ -3,7 +3,7 @@
   "name": "FedEx Freight",
   "market": "US",
   "yahooSymbol": "FDXF",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -1347,6 +1347,15 @@
       "close": 125.4000015258789,
       "adjClose": 125.4000015258789,
       "volume": 585200
+    },
+    {
+      "date": "2026-12-29",
+      "open": 124.94999694824219,
+      "high": 125,
+      "low": 122.5199966430664,
+      "close": 122.95999908447266,
+      "adjClose": 122.95999908447266,
+      "volume": 434600
     }
   ],
   "corporateActions": {
@@ -1354,9 +1363,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 149,
+    "barsAvailable": 150,
     "firstDate": "2026-05-27",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 5
   }
 }

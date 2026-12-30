@@ -3,7 +3,7 @@
   "name": "Indian Hotels Company",
   "market": "IN",
   "yahooSymbol": "INDHOTEL.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 2153991
     },
     {
+      "date": "2026-12-28",
+      "open": 875.8499755859375,
+      "high": 902.8499755859375,
+      "low": 875.5999755859375,
+      "close": 900.25,
+      "adjClose": 900.25,
+      "volume": 2932187
+    },
+    {
       "date": "2026-12-29",
       "open": 898.5,
-      "high": 908.6500244140625,
+      "high": 914.25,
       "low": 894.5,
-      "close": 907.0999755859375,
-      "adjClose": 907.0999755859375,
-      "volume": 275236
+      "close": 911,
+      "adjClose": 911,
+      "volume": 3085258
     }
   ],
   "corporateActions": {
@@ -15612,9 +15621,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }

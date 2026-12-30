@@ -3,7 +3,7 @@
   "name": "Orange",
   "market": "FR",
   "yahooSymbol": "ORA.PA",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16116,6 +16116,15 @@
       "close": 17.2549991607666,
       "adjClose": 17.2549991607666,
       "volume": 886000
+    },
+    {
+      "date": "2026-12-28",
+      "open": 17.260000228881836,
+      "high": 17.315000534057617,
+      "low": 17.209999084472656,
+      "close": 17.209999084472656,
+      "adjClose": 17.209999084472656,
+      "volume": 2049526
     }
   ],
   "corporateActions": {
@@ -16180,9 +16189,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1790,
+    "barsAvailable": 1791,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 31
+    "lastDate": "2026-12-28",
+    "gaps": 32
   }
 }

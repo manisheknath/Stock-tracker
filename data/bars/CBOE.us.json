@@ -3,7 +3,7 @@
   "name": "Cboe Global Markets",
   "market": "US",
   "yahooSymbol": "CBOE",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "USD",
   "exchange": "Cboe US",
   "bars": [
@@ -15810,6 +15810,15 @@
       "close": 375.5,
       "adjClose": 375.5,
       "volume": 465800
+    },
+    {
+      "date": "2026-12-29",
+      "open": 377.42999267578125,
+      "high": 383.45001220703125,
+      "low": 376.05999755859375,
+      "close": 379.8699951171875,
+      "adjClose": 379.8699951171875,
+      "volume": 777200
     }
   ],
   "corporateActions": {
@@ -15922,9 +15931,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1756,
+    "barsAvailable": 1757,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 67
   }
 }

@@ -3,7 +3,7 @@
   "name": "Airtel Mobile Commerce",
   "market": "UK",
   "yahooSymbol": "AMC.L",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -483,6 +483,15 @@
       "close": 229,
       "adjClose": 229,
       "volume": 243433
+    },
+    {
+      "date": "2026-12-29",
+      "open": 229.5,
+      "high": 231.5,
+      "low": 227,
+      "close": 231,
+      "adjClose": 231,
+      "volume": 852321
     }
   ],
   "corporateActions": {
@@ -495,9 +504,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 53,
+    "barsAvailable": 54,
     "firstDate": "2026-10-13",
-    "lastDate": "2026-12-24",
-    "gaps": 0
+    "lastDate": "2026-12-29",
+    "gaps": 2
   }
 }

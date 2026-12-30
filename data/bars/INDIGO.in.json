@@ -3,7 +3,7 @@
   "name": "IndiGo",
   "market": "IN",
   "yahooSymbol": "INDIGO.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 1467410
     },
     {
+      "date": "2026-12-28",
+      "open": 5300,
+      "high": 5336.5,
+      "low": 5257,
+      "close": 5293,
+      "adjClose": 5293,
+      "volume": 378158
+    },
+    {
       "date": "2026-12-29",
       "open": 5352.5,
       "high": 5380,
-      "low": 5312.5,
-      "close": 5359.5,
-      "adjClose": 5359.5,
-      "volume": 170874
+      "low": 5285,
+      "close": 5300,
+      "adjClose": 5300,
+      "volume": 1135573
     }
   ],
   "corporateActions": {
@@ -15588,9 +15597,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }

@@ -3,7 +3,7 @@
   "name": "Sun Pharma",
   "market": "IN",
   "yahooSymbol": "SUNPHARMA.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 1163659
     },
     {
+      "date": "2026-12-28",
+      "open": 2138,
+      "high": 2160,
+      "low": 2128.699951171875,
+      "close": 2149,
+      "adjClose": 2149,
+      "volume": 1601578
+    },
+    {
       "date": "2026-12-29",
       "open": 2154.39990234375,
-      "high": 2166.39990234375,
+      "high": 2177,
       "low": 2149.10009765625,
-      "close": 2159.10009765625,
-      "adjClose": 2159.10009765625,
-      "volume": 296611
+      "close": 2167.5,
+      "adjClose": 2167.5,
+      "volume": 2864364
     }
   ],
   "corporateActions": {
@@ -15640,9 +15649,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }

@@ -3,7 +3,7 @@
   "name": "Bajaj Auto",
   "market": "IN",
   "yahooSymbol": "BAJAJ-AUTO.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 238879
     },
     {
+      "date": "2026-12-28",
+      "open": 10401,
+      "high": 10419,
+      "low": 10309,
+      "close": 10340,
+      "adjClose": 10340,
+      "volume": 209970
+    },
+    {
       "date": "2026-12-29",
       "open": 10371,
       "high": 10561,
       "low": 10371,
-      "close": 10474,
-      "adjClose": 10474,
-      "volume": 92109
+      "close": 10437,
+      "adjClose": 10437,
+      "volume": 319064
     }
   ],
   "corporateActions": {
@@ -15612,9 +15621,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }

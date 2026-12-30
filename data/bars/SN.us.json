@@ -3,7 +3,7 @@
   "name": "SharkNinja",
   "market": "US",
   "yahooSymbol": "SN",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -7719,6 +7719,15 @@
       "close": 248.52999877929688,
       "adjClose": 248.52999877929688,
       "volume": 923200
+    },
+    {
+      "date": "2026-12-29",
+      "open": 247.8800048828125,
+      "high": 251,
+      "low": 246.88999938964844,
+      "close": 247.05999755859375,
+      "adjClose": 247.05999755859375,
+      "volume": 1793000
     }
   ],
   "corporateActions": {
@@ -7731,9 +7740,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 857,
+    "barsAvailable": 858,
     "firstDate": "2023-07-31",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 34
   }
 }

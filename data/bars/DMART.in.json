@@ -3,7 +3,7 @@
   "name": "DMart",
   "market": "IN",
   "yahooSymbol": "DMART.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 241680
     },
     {
+      "date": "2026-12-28",
+      "open": 3430,
+      "high": 3456.300048828125,
+      "low": 3393,
+      "close": 3432,
+      "adjClose": 3432,
+      "volume": 472176
+    },
+    {
       "date": "2026-12-29",
       "open": 3430,
       "high": 3444,
-      "low": 3417,
-      "close": 3435.89990234375,
-      "adjClose": 3435.89990234375,
-      "volume": 38787
+      "low": 3400,
+      "close": 3409.5,
+      "adjClose": 3409.5,
+      "volume": 287429
     }
   ],
   "corporateActions": {
@@ -15583,9 +15592,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }

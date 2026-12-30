@@ -3,7 +3,7 @@
   "name": "Hindustan Zinc",
   "market": "IN",
   "yahooSymbol": "HINDZINC.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 1032857
     },
     {
+      "date": "2026-12-28",
+      "open": 528.0499877929688,
+      "high": 531.0999755859375,
+      "low": 524.5999755859375,
+      "close": 528.9500122070312,
+      "adjClose": 528.9500122070312,
+      "volume": 1449645
+    },
+    {
       "date": "2026-12-29",
       "open": 531,
       "high": 531.3499755859375,
-      "low": 527.8499755859375,
-      "close": 530,
-      "adjClose": 530,
-      "volume": 186905
+      "low": 522.4500122070312,
+      "close": 522.4500122070312,
+      "adjClose": 522.4500122070312,
+      "volume": 1949720
     }
   ],
   "corporateActions": {
@@ -15636,9 +15645,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }

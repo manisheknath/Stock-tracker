@@ -3,7 +3,7 @@
   "name": "Carrefour",
   "market": "FR",
   "yahooSymbol": "CA.PA",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16116,6 +16116,15 @@
       "close": 13.375,
       "adjClose": 13.375,
       "volume": 380873
+    },
+    {
+      "date": "2026-12-28",
+      "open": 13.375,
+      "high": 13.399999618530273,
+      "low": 13.289999961853027,
+      "close": 13.289999961853027,
+      "adjClose": 13.289999961853027,
+      "volume": 1195674
     }
   ],
   "corporateActions": {
@@ -16156,9 +16165,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1790,
+    "barsAvailable": 1791,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 31
+    "lastDate": "2026-12-28",
+    "gaps": 32
   }
 }

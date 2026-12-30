@@ -3,7 +3,7 @@
   "name": "Air Liquide",
   "market": "FR",
   "yahooSymbol": "AI.PA",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16116,6 +16116,15 @@
       "close": 186,
       "adjClose": 186,
       "volume": 123795
+    },
+    {
+      "date": "2026-12-28",
+      "open": 185.60000610351562,
+      "high": 186.74000549316406,
+      "low": 185.5,
+      "close": 186.5399932861328,
+      "adjClose": 186.5399932861328,
+      "volume": 368075
     }
   ],
   "corporateActions": {
@@ -16171,9 +16180,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1790,
+    "barsAvailable": 1791,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-24",
-    "gaps": 31
+    "lastDate": "2026-12-28",
+    "gaps": 32
   }
 }

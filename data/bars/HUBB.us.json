@@ -3,7 +3,7 @@
   "name": "Hubbell Incorporated",
   "market": "US",
   "yahooSymbol": "HUBB",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15805,11 +15805,20 @@
     {
       "date": "2026-12-28",
       "open": 445.44000244140625,
-      "high": 448.42999267578125,
+      "high": 448.5,
       "low": 444.0920104980469,
       "close": 447.4800109863281,
       "adjClose": 447.4800109863281,
-      "volume": 221929
+      "volume": 221948
+    },
+    {
+      "date": "2026-12-29",
+      "open": 446.010009765625,
+      "high": 446.6000061035156,
+      "low": 442.4849853515625,
+      "close": 445.42999267578125,
+      "adjClose": 445.42999267578125,
+      "volume": 193824
     }
   ],
   "corporateActions": {
@@ -15930,9 +15939,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1756,
+    "barsAvailable": 1757,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 67
   }
 }

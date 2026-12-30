@@ -3,7 +3,7 @@
   "name": "Dr. Reddy's Laboratories",
   "market": "IN",
   "yahooSymbol": "DRREDDY.NS",
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15569,13 +15569,22 @@
       "volume": 2516965
     },
     {
+      "date": "2026-12-28",
+      "open": 1302,
+      "high": 1366,
+      "low": 1302,
+      "close": 1358.5,
+      "adjClose": 1358.5,
+      "volume": 6264059
+    },
+    {
       "date": "2026-12-29",
       "open": 1356.800048828125,
-      "high": 1363,
-      "low": 1352.0999755859375,
-      "close": 1362,
-      "adjClose": 1362,
-      "volume": 519413
+      "high": 1364.699951171875,
+      "low": 1349,
+      "close": 1358,
+      "adjClose": 1358,
+      "volume": 4006763
     }
   ],
   "corporateActions": {
@@ -15619,9 +15628,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1730,
+    "barsAvailable": 1731,
     "firstDate": "2020-01-01",
     "lastDate": "2026-12-29",
-    "gaps": 95
+    "gaps": 94
   }
 }
