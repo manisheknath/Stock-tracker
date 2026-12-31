@@ -3,7 +3,7 @@
   "name": "Kering",
   "market": "FR",
   "yahooSymbol": "KER.PA",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 151.8800048828125,
       "adjClose": 151.8800048828125,
       "volume": 295089
+    },
+    {
+      "date": "2026-12-29",
+      "open": 151.77999877929688,
+      "high": 152.24000549316406,
+      "low": 149.33999633789062,
+      "close": 150.17999267578125,
+      "adjClose": 150.17999267578125,
+      "volume": 342235
     }
   ],
   "corporateActions": {
@@ -16189,9 +16198,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 32
   }
 }

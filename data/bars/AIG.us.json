@@ -3,7 +3,7 @@
   "name": "American International Group",
   "market": "US",
   "yahooSymbol": "AIG",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15810,6 +15810,15 @@
       "close": 77.83000183105469,
       "adjClose": 77.83000183105469,
       "volume": 2091400
+    },
+    {
+      "date": "2026-12-29",
+      "open": 77.87000274658203,
+      "high": 78.02999877929688,
+      "low": 77.61000061035156,
+      "close": 77.62000274658203,
+      "adjClose": 77.62000274658203,
+      "volume": 1987100
     }
   ],
   "corporateActions": {
@@ -15930,9 +15939,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1756,
+    "barsAvailable": 1757,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 67
   }
 }

@@ -3,7 +3,7 @@
   "name": "Allianz",
   "market": "DE",
   "yahooSymbol": "ALV.DE",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16026,6 +16026,15 @@
       "close": 486,
       "adjClose": 486,
       "volume": 296045
+    },
+    {
+      "date": "2026-12-29",
+      "open": 485,
+      "high": 486.8999938964844,
+      "low": 484,
+      "close": 485.5,
+      "adjClose": 485.5,
+      "volume": 310469
     }
   ],
   "corporateActions": {
@@ -16062,9 +16071,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1780,
+    "barsAvailable": 1781,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 43
   }
 }

@@ -3,7 +3,7 @@
   "name": "Siemens Energy",
   "market": "DE",
   "yahooSymbol": "ENR.DE",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -14325,6 +14325,15 @@
       "close": 137.8000030517578,
       "adjClose": 137.8000030517578,
       "volume": 835705
+    },
+    {
+      "date": "2026-12-29",
+      "open": 139.5,
+      "high": 140.86000061035156,
+      "low": 139.0399932861328,
+      "close": 140.33999633789062,
+      "adjClose": 140.33999633789062,
+      "volume": 1263582
     }
   ],
   "corporateActions": {
@@ -14341,9 +14350,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1591,
+    "barsAvailable": 1592,
     "firstDate": "2020-09-29",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 39
   }
 }

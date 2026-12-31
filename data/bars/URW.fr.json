@@ -3,7 +3,7 @@
   "name": "Unibail-Rodamco-Westfield",
   "market": "FR",
   "yahooSymbol": "URW.PA",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -8529,6 +8529,15 @@
       "close": 96.5,
       "adjClose": 96.5,
       "volume": 309774
+    },
+    {
+      "date": "2026-12-29",
+      "open": 96.4000015258789,
+      "high": 96.63999938964844,
+      "low": 95.95999908447266,
+      "close": 96.58000183105469,
+      "adjClose": 96.58000183105469,
+      "volume": 132195
     }
   ],
   "corporateActions": {
@@ -8549,9 +8558,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 947,
+    "barsAvailable": 948,
     "firstDate": "2023-04-14",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 20
   }
 }

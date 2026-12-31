@@ -3,7 +3,7 @@
   "name": "BNP Paribas",
   "market": "FR",
   "yahooSymbol": "BNP.PA",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 96.45999908447266,
       "adjClose": 96.45999908447266,
       "volume": 774294
+    },
+    {
+      "date": "2026-12-29",
+      "open": 96.69999694824219,
+      "high": 97.26000213623047,
+      "low": 96.66999816894531,
+      "close": 96.91999816894531,
+      "adjClose": 96.91999816894531,
+      "volume": 1155705
     }
   ],
   "corporateActions": {
@@ -16169,9 +16178,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 32
   }
 }

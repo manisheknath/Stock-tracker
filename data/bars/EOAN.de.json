@@ -3,7 +3,7 @@
   "name": "E.ON",
   "market": "DE",
   "yahooSymbol": "EOAN.DE",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16026,6 +16026,15 @@
       "close": 19.3799991607666,
       "adjClose": 19.3799991607666,
       "volume": 1757867
+    },
+    {
+      "date": "2026-12-29",
+      "open": 19.31999969482422,
+      "high": 19.420000076293945,
+      "low": 19.280000686645508,
+      "close": 19.344999313354492,
+      "adjClose": 19.344999313354492,
+      "volume": 2105036
     }
   ],
   "corporateActions": {
@@ -16062,9 +16071,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1780,
+    "barsAvailable": 1781,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 43
   }
 }

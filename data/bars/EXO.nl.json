@@ -3,7 +3,7 @@
   "name": "Exor",
   "market": "NL",
   "yahooSymbol": "EXO.AS",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -10077,6 +10077,15 @@
       "close": 75.05000305175781,
       "adjClose": 75.05000305175781,
       "volume": 110509
+    },
+    {
+      "date": "2026-12-29",
+      "open": 75.25,
+      "high": 75.25,
+      "low": 74.5999984741211,
+      "close": 75.25,
+      "adjClose": 75.25,
+      "volume": 137319
     }
   ],
   "corporateActions": {
@@ -10101,9 +10110,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1119,
+    "barsAvailable": 1120,
     "firstDate": "2022-08-12",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 23
   }
 }

@@ -3,7 +3,7 @@
   "name": "Iberdrola",
   "market": "ES",
   "yahooSymbol": "IBE.MC",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16107,6 +16107,15 @@
       "close": 23.940000534057617,
       "adjClose": 23.940000534057617,
       "volume": 2939060
+    },
+    {
+      "date": "2026-12-29",
+      "open": 24,
+      "high": 24,
+      "low": 23.799999237060547,
+      "close": 23.81999969482422,
+      "adjClose": 23.81999969482422,
+      "volume": 4332605
     }
   ],
   "corporateActions": {
@@ -16191,9 +16200,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1789,
+    "barsAvailable": 1790,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 34
   }
 }

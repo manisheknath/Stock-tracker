@@ -3,7 +3,7 @@
   "name": "American Tower",
   "market": "US",
   "yahooSymbol": "AMT",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15810,6 +15810,15 @@
       "close": 204.33999633789062,
       "adjClose": 202.54998779296875,
       "volume": 1544100
+    },
+    {
+      "date": "2026-12-29",
+      "open": 202.25,
+      "high": 202.94000244140625,
+      "low": 200.82000732421875,
+      "close": 200.88999938964844,
+      "adjClose": 200.88999938964844,
+      "volume": 1636400
     }
   ],
   "corporateActions": {
@@ -15930,9 +15939,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1756,
+    "barsAvailable": 1757,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 67
   }
 }

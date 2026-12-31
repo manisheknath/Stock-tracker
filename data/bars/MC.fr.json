@@ -3,7 +3,7 @@
   "name": "LVMH",
   "market": "FR",
   "yahooSymbol": "MC.PA",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 375.5,
       "adjClose": 375.5,
       "volume": 264692
+    },
+    {
+      "date": "2026-12-29",
+      "open": 375,
+      "high": 376.8500061035156,
+      "low": 372.29998779296875,
+      "close": 372.29998779296875,
+      "adjClose": 372.29998779296875,
+      "volume": 310904
     }
   ],
   "corporateActions": {
@@ -16189,9 +16198,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-28",
+    "lastDate": "2026-12-29",
     "gaps": 32
   }
 }
