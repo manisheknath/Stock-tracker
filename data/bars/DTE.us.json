@@ -3,7 +3,7 @@
   "name": "DTE Energy",
   "market": "US",
   "yahooSymbol": "DTE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 137.17999267578125,
       "adjClose": 137.17999267578125,
       "volume": 887200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 136.88999938964844,
+      "high": 137.22999572753906,
+      "low": 134.83999633789062,
+      "close": 135,
+      "adjClose": 135,
+      "volume": 764100
+    },
+    {
+      "date": "2026-12-31",
+      "open": 134.55999755859375,
+      "high": 135.3000030517578,
+      "low": 133.5800018310547,
+      "close": 134.1999969482422,
+      "adjClose": 134.1999969482422,
+      "volume": 793200
     }
   ],
   "corporateActions": {
@@ -15946,9 +15964,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

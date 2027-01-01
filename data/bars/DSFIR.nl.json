@@ -3,7 +3,7 @@
   "name": "DSM Firmenich AG",
   "market": "NL",
   "yahooSymbol": "DSFIR.AS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -8520,6 +8520,15 @@
       "close": 119.19999694824219,
       "adjClose": 119.19999694824219,
       "volume": 215766
+    },
+    {
+      "date": "2026-12-30",
+      "open": 119.6500015258789,
+      "high": 120.19999694824219,
+      "low": 119.4000015258789,
+      "close": 119.5,
+      "adjClose": 119.5,
+      "volume": 301165
     }
   ],
   "corporateActions": {
@@ -8544,9 +8553,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 946,
+    "barsAvailable": 947,
     "firstDate": "2023-04-18",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 20
   }
 }

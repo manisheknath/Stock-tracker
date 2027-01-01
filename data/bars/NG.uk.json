@@ -3,7 +3,7 @@
   "name": "National Grid plc",
   "market": "UK",
   "yahooSymbol": "NG.L",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15900,6 +15900,15 @@
       "close": 1265.5,
       "adjClose": 1265.5,
       "volume": 7258397
+    },
+    {
+      "date": "2026-12-30",
+      "open": 1267.5,
+      "high": 1270,
+      "low": 1263.5,
+      "close": 1264.5,
+      "adjClose": 1264.5,
+      "volume": 8885376
     }
   ],
   "corporateActions": {
@@ -15964,9 +15973,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 58
   }
 }

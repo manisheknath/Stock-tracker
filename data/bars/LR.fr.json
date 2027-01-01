@@ -3,7 +3,7 @@
   "name": "Legrand",
   "market": "FR",
   "yahooSymbol": "LR.PA",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16134,6 +16134,15 @@
       "close": 138.5,
       "adjClose": 138.5,
       "volume": 222245
+    },
+    {
+      "date": "2026-12-30",
+      "open": 138.25,
+      "high": 138.75,
+      "low": 137.89999389648438,
+      "close": 138,
+      "adjClose": 138,
+      "volume": 201486
     }
   ],
   "corporateActions": {
@@ -16170,9 +16179,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1792,
+    "barsAvailable": 1793,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 32
   }
 }

@@ -3,7 +3,7 @@
   "name": "Assurant",
   "market": "US",
   "yahooSymbol": "AIZ",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 306.0899963378906,
       "adjClose": 306.0899963378906,
       "volume": 237500
+    },
+    {
+      "date": "2026-12-30",
+      "open": 306.05999755859375,
+      "high": 307.3299865722656,
+      "low": 304.69000244140625,
+      "close": 305.79998779296875,
+      "adjClose": 305.79998779296875,
+      "volume": 248600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 304.6499938964844,
+      "high": 305.3399963378906,
+      "low": 302.0199890136719,
+      "close": 303.510009765625,
+      "adjClose": 303.510009765625,
+      "volume": 196600
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

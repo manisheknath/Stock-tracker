@@ -3,7 +3,7 @@
   "name": "LTM",
   "market": "IN",
   "yahooSymbol": "LTM.NS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15585,6 +15585,24 @@
       "close": 4066.199951171875,
       "adjClose": 4066.199951171875,
       "volume": 121536
+    },
+    {
+      "date": "2026-12-30",
+      "open": 4080,
+      "high": 4148,
+      "low": 4080,
+      "close": 4100,
+      "adjClose": 4100,
+      "volume": 170407
+    },
+    {
+      "date": "2026-12-31",
+      "open": 4101,
+      "high": 4110,
+      "low": 4031.300048828125,
+      "close": 4104,
+      "adjClose": 4104,
+      "volume": 143720
     }
   ],
   "corporateActions": {
@@ -15653,9 +15671,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1731,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

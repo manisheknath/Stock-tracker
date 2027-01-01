@@ -3,7 +3,7 @@
   "name": "WPP",
   "market": "UK",
   "yahooSymbol": "WPP.L",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15891,6 +15891,15 @@
       "close": 414,
       "adjClose": 414,
       "volume": 2242921
+    },
+    {
+      "date": "2026-12-30",
+      "open": 414.1000061035156,
+      "high": 417.8999938964844,
+      "low": 412.5,
+      "close": 414,
+      "adjClose": 414,
+      "volume": 1648032
     }
   ],
   "corporateActions": {
@@ -15951,9 +15960,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1765,
+    "barsAvailable": 1766,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 59
   }
 }

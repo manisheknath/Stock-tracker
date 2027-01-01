@@ -3,7 +3,7 @@
   "name": "McKesson",
   "market": "US",
   "yahooSymbol": "MCK",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 1106.8199462890625,
       "adjClose": 1106.8199462890625,
       "volume": 381900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 1105.260009765625,
+      "high": 1113.1400146484375,
+      "low": 1100.75,
+      "close": 1105.25,
+      "adjClose": 1105.25,
+      "volume": 478600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 1101.4100341796875,
+      "high": 1102.8199462890625,
+      "low": 1088.5999755859375,
+      "close": 1093,
+      "adjClose": 1093,
+      "volume": 621300
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

@@ -3,7 +3,7 @@
   "name": "State Bank of India",
   "market": "IN",
   "yahooSymbol": "SBIN.NS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15585,6 +15585,24 @@
       "close": 1085.0999755859375,
       "adjClose": 1085.0999755859375,
       "volume": 6778784
+    },
+    {
+      "date": "2026-12-30",
+      "open": 1088.4000244140625,
+      "high": 1092.699951171875,
+      "low": 1071.699951171875,
+      "close": 1071.699951171875,
+      "adjClose": 1071.699951171875,
+      "volume": 6920159
+    },
+    {
+      "date": "2026-12-31",
+      "open": 1074,
+      "high": 1083,
+      "low": 1068.5,
+      "close": 1083,
+      "adjClose": 1083,
+      "volume": 5711368
     }
   ],
   "corporateActions": {
@@ -15617,9 +15635,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1731,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

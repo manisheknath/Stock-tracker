@@ -3,7 +3,7 @@
   "name": "Boston Scientific",
   "market": "US",
   "yahooSymbol": "BSX",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 46.0099983215332,
       "adjClose": 46.0099983215332,
       "volume": 10117200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 46,
+      "high": 46.22999954223633,
+      "low": 45.310001373291016,
+      "close": 45.33000183105469,
+      "adjClose": 45.33000183105469,
+      "volume": 8387100
+    },
+    {
+      "date": "2026-12-31",
+      "open": 45.209999084472656,
+      "high": 45.90999984741211,
+      "low": 45,
+      "close": 45.900001525878906,
+      "adjClose": 45.900001525878906,
+      "volume": 8299400
     }
   ],
   "corporateActions": {
@@ -15826,9 +15844,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

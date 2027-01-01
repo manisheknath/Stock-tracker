@@ -3,7 +3,7 @@
   "name": "KPN",
   "market": "NL",
   "yahooSymbol": "KPN.AS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16134,6 +16134,15 @@
       "close": 4.830999851226807,
       "adjClose": 4.830999851226807,
       "volume": 6742995
+    },
+    {
+      "date": "2026-12-30",
+      "open": 4.84499979019165,
+      "high": 4.86299991607666,
+      "low": 4.836999893188477,
+      "close": 4.841000080108643,
+      "adjClose": 4.841000080108643,
+      "volume": 5683507
     }
   ],
   "corporateActions": {
@@ -16198,9 +16207,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1792,
+    "barsAvailable": 1793,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 32
   }
 }

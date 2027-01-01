@@ -3,7 +3,7 @@
   "name": "Berkshire Hathaway",
   "market": "US",
   "yahooSymbol": "BRK-B",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 590.8800048828125,
       "adjClose": 590.8800048828125,
       "volume": 2313800
+    },
+    {
+      "date": "2026-12-30",
+      "open": 590.2999877929688,
+      "high": 592.9500122070312,
+      "low": 589.27001953125,
+      "close": 591.3599853515625,
+      "adjClose": 591.3599853515625,
+      "volume": 3009300
+    },
+    {
+      "date": "2026-12-31",
+      "open": 590.9299926757812,
+      "high": 591.4099731445312,
+      "low": 584.510009765625,
+      "close": 587.010009765625,
+      "adjClose": 587.010009765625,
+      "volume": 3572000
     }
   ],
   "corporateActions": {
@@ -15826,9 +15844,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

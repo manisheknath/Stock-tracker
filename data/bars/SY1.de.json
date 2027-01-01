@@ -3,7 +3,7 @@
   "name": "Symrise",
   "market": "DE",
   "yahooSymbol": "SY1.DE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16035,6 +16035,15 @@
       "close": 99.33999633789062,
       "adjClose": 99.33999633789062,
       "volume": 205884
+    },
+    {
+      "date": "2026-12-30",
+      "open": 99.9000015258789,
+      "high": 100.19999694824219,
+      "low": 99.54000091552734,
+      "close": 100.0999984741211,
+      "adjClose": 100.0999984741211,
+      "volume": 251892
     }
   ],
   "corporateActions": {
@@ -16071,9 +16080,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1781,
+    "barsAvailable": 1782,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 43
   }
 }

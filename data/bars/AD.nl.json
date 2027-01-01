@@ -3,7 +3,7 @@
   "name": "Ahold Delhaize",
   "market": "NL",
   "yahooSymbol": "AD.AS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16134,6 +16134,15 @@
       "close": 36.2400016784668,
       "adjClose": 36.2400016784668,
       "volume": 1215290
+    },
+    {
+      "date": "2026-12-30",
+      "open": 36.5,
+      "high": 36.54999923706055,
+      "low": 36.33000183105469,
+      "close": 36.5099983215332,
+      "adjClose": 36.5099983215332,
+      "volume": 977064
     }
   ],
   "corporateActions": {
@@ -16198,9 +16207,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1792,
+    "barsAvailable": 1793,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 32
   }
 }

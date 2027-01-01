@@ -3,7 +3,7 @@
   "name": "Aviva",
   "market": "UK",
   "yahooSymbol": "AV.L",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15900,6 +15900,15 @@
       "close": 771.5999755859375,
       "adjClose": 771.5999755859375,
       "volume": 2919088
+    },
+    {
+      "date": "2026-12-30",
+      "open": 774.2000122070312,
+      "high": 774.7999877929688,
+      "low": 769.7999877929688,
+      "close": 771,
+      "adjClose": 771,
+      "volume": 5801013
     }
   ],
   "corporateActions": {
@@ -15975,9 +15984,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 58
   }
 }

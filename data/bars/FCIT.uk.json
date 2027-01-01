@@ -3,7 +3,7 @@
   "name": "F & C Investment Trust",
   "market": "UK",
   "yahooSymbol": "FCIT.L",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15889,7 +15889,7 @@
       "high": 344.20001220703125,
       "low": 340,
       "close": 342.79998779296875,
-      "adjClose": 342.79998779296875,
+      "adjClose": 342.7900695800781,
       "volume": 569440
     },
     {
@@ -15898,8 +15898,17 @@
       "high": 345.3999938964844,
       "low": 342,
       "close": 342.3999938964844,
-      "adjClose": 342.3999938964844,
+      "adjClose": 342.3901062011719,
       "volume": 1036326
+    },
+    {
+      "date": "2026-12-30",
+      "open": 344,
+      "high": 345.20001220703125,
+      "low": 342.05499267578125,
+      "close": 342.6000061035156,
+      "adjClose": 342.590087890625,
+      "volume": 1001429
     }
   ],
   "corporateActions": {
@@ -16031,9 +16040,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 58
   }
 }

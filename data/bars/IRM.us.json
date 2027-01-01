@@ -3,7 +3,7 @@
   "name": "Iron Mountain",
   "market": "US",
   "yahooSymbol": "IRM",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 114.44000244140625,
       "adjClose": 114.44000244140625,
       "volume": 656900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 114.51000213623047,
+      "high": 116.02999877929688,
+      "low": 113.7300033569336,
+      "close": 114.95999908447266,
+      "adjClose": 114.95999908447266,
+      "volume": 1303600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 113.98999786376953,
+      "high": 114.80000305175781,
+      "low": 111.55999755859375,
+      "close": 112.72000122070312,
+      "adjClose": 112.72000122070312,
+      "volume": 1382000
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

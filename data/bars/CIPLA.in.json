@@ -3,7 +3,7 @@
   "name": "Cipla",
   "market": "IN",
   "yahooSymbol": "CIPLA.NS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15585,6 +15585,15 @@
       "close": 1513,
       "adjClose": 1513,
       "volume": 2127813
+    },
+    {
+      "date": "2026-12-30",
+      "open": 1515,
+      "high": 1529.4000244140625,
+      "low": 1498.800048828125,
+      "close": 1513.5,
+      "adjClose": 1513.5,
+      "volume": 1832293
     }
   ],
   "corporateActions": {
@@ -15621,9 +15630,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1731,
+    "barsAvailable": 1732,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 94
   }
 }

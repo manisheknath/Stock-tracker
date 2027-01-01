@@ -3,7 +3,7 @@
   "name": "ING Group",
   "market": "NL",
   "yahooSymbol": "INGA.AS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16134,6 +16134,15 @@
       "close": 27.719999313354492,
       "adjClose": 27.719999313354492,
       "volume": 4483758
+    },
+    {
+      "date": "2026-12-30",
+      "open": 27.760000228881836,
+      "high": 27.889999389648438,
+      "low": 27.709999084472656,
+      "close": 27.799999237060547,
+      "adjClose": 27.799999237060547,
+      "volume": 4448453
     }
   ],
   "corporateActions": {
@@ -16206,9 +16215,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1792,
+    "barsAvailable": 1793,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 32
   }
 }

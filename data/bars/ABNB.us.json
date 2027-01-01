@@ -3,7 +3,7 @@
   "name": "Airbnb",
   "market": "US",
   "yahooSymbol": "ABNB",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -13677,6 +13677,24 @@
       "close": 182.1199951171875,
       "adjClose": 182.1199951171875,
       "volume": 1744100
+    },
+    {
+      "date": "2026-12-30",
+      "open": 182.39999389648438,
+      "high": 183.50999450683594,
+      "low": 180.10000610351562,
+      "close": 181.7100067138672,
+      "adjClose": 181.7100067138672,
+      "volume": 1838600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 180.25999450683594,
+      "high": 180.8300018310547,
+      "low": 176.61000061035156,
+      "close": 178.10000610351562,
+      "adjClose": 178.10000610351562,
+      "volume": 2025000
     }
   ],
   "corporateActions": {
@@ -13684,9 +13702,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1519,
+    "barsAvailable": 1521,
     "firstDate": "2020-12-10",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 60
   }
 }

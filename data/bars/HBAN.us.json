@@ -3,7 +3,7 @@
   "name": "Huntington Bancshares",
   "market": "US",
   "yahooSymbol": "HBAN",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 13.4399995803833,
       "adjClose": 13.4399995803833,
       "volume": 14083900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 13.4399995803833,
+      "high": 13.4399995803833,
+      "low": 13.229999542236328,
+      "close": 13.260000228881836,
+      "adjClose": 13.260000228881836,
+      "volume": 14705400
+    },
+    {
+      "date": "2026-12-31",
+      "open": 13.220000267028809,
+      "high": 13.25,
+      "low": 13.09000015258789,
+      "close": 13.220000267028809,
+      "adjClose": 13.220000267028809,
+      "volume": 14353100
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

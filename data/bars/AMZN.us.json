@@ -3,7 +3,7 @@
   "name": "Amazon",
   "market": "US",
   "yahooSymbol": "AMZN",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 273.989990234375,
       "adjClose": 273.989990234375,
       "volume": 18779100
+    },
+    {
+      "date": "2026-12-30",
+      "open": 274.4800109863281,
+      "high": 275.42999267578125,
+      "low": 269.94000244140625,
+      "close": 271.8399963378906,
+      "adjClose": 271.8399963378906,
+      "volume": 25279100
+    },
+    {
+      "date": "2026-12-31",
+      "open": 271.6600036621094,
+      "high": 271.9700012207031,
+      "low": 267.4700012207031,
+      "close": 270.0199890136719,
+      "adjClose": 270.0199890136719,
+      "volume": 24761700
     }
   ],
   "corporateActions": {
@@ -15833,9 +15851,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

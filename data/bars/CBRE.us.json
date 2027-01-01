@@ -3,7 +3,7 @@
   "name": "CBRE Group",
   "market": "US",
   "yahooSymbol": "CBRE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 139.55999755859375,
       "adjClose": 139.55999755859375,
       "volume": 721200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 139.3800048828125,
+      "high": 140.14999389648438,
+      "low": 136.74000549316406,
+      "close": 137.3000030517578,
+      "adjClose": 137.3000030517578,
+      "volume": 1312400
+    },
+    {
+      "date": "2026-12-31",
+      "open": 135.75,
+      "high": 136.35000610351562,
+      "low": 134.86000061035156,
+      "close": 135.6999969482422,
+      "adjClose": 135.6999969482422,
+      "volume": 1079400
     }
   ],
   "corporateActions": {
@@ -15826,9 +15844,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

@@ -3,7 +3,7 @@
   "name": "BBVA",
   "market": "ES",
   "yahooSymbol": "BBVA.MC",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16116,6 +16116,15 @@
       "close": 21.860000610351562,
       "adjClose": 21.860000610351562,
       "volume": 4134607
+    },
+    {
+      "date": "2026-12-30",
+      "open": 21.850000381469727,
+      "high": 21.90999984741211,
+      "low": 21.81999969482422,
+      "close": 21.889999389648438,
+      "adjClose": 21.889999389648438,
+      "volume": 4218353
     }
   ],
   "corporateActions": {
@@ -16176,9 +16185,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1790,
+    "barsAvailable": 1791,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 34
   }
 }

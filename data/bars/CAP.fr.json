@@ -3,7 +3,7 @@
   "name": "Capgemini",
   "market": "FR",
   "yahooSymbol": "CAP.PA",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16134,6 +16134,15 @@
       "close": 130.8000030517578,
       "adjClose": 130.8000030517578,
       "volume": 263852
+    },
+    {
+      "date": "2026-12-30",
+      "open": 131.8000030517578,
+      "high": 132.75,
+      "low": 131.4499969482422,
+      "close": 131.8000030517578,
+      "adjClose": 131.8000030517578,
+      "volume": 222986
     }
   ],
   "corporateActions": {
@@ -16170,9 +16179,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1792,
+    "barsAvailable": 1793,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 32
   }
 }

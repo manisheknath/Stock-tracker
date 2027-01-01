@@ -3,7 +3,7 @@
   "name": "Goldman Sachs",
   "market": "US",
   "yahooSymbol": "GS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 813.6199951171875,
       "adjClose": 813.6199951171875,
       "volume": 1276400
+    },
+    {
+      "date": "2026-12-30",
+      "open": 815.7999877929688,
+      "high": 815.97998046875,
+      "low": 798.75,
+      "close": 803.219970703125,
+      "adjClose": 803.219970703125,
+      "volume": 1046500
+    },
+    {
+      "date": "2026-12-31",
+      "open": 797.7899780273438,
+      "high": 802.4099731445312,
+      "low": 792.9500122070312,
+      "close": 797.02001953125,
+      "adjClose": 797.02001953125,
+      "volume": 1397100
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

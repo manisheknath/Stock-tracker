@@ -3,7 +3,7 @@
   "name": "Deutsche Telekom",
   "market": "DE",
   "yahooSymbol": "DTE.DE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16035,6 +16035,15 @@
       "close": 29.360000610351562,
       "adjClose": 29.360000610351562,
       "volume": 3096029
+    },
+    {
+      "date": "2026-12-30",
+      "open": 29.190000534057617,
+      "high": 29.540000915527344,
+      "low": 29.190000534057617,
+      "close": 29.3700008392334,
+      "adjClose": 29.3700008392334,
+      "volume": 3160350
     }
   ],
   "corporateActions": {
@@ -16071,9 +16080,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1781,
+    "barsAvailable": 1782,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 43
   }
 }

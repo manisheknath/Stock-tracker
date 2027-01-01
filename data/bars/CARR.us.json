@@ -3,7 +3,7 @@
   "name": "Carrier Global",
   "market": "US",
   "yahooSymbol": "CARR",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15342,6 +15342,24 @@
       "close": 50.529998779296875,
       "adjClose": 50.529998779296875,
       "volume": 4114600
+    },
+    {
+      "date": "2026-12-30",
+      "open": 50.279998779296875,
+      "high": 50.439998626708984,
+      "low": 49.20000076293945,
+      "close": 49.400001525878906,
+      "adjClose": 49.400001525878906,
+      "volume": 5630600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 48.79999923706055,
+      "high": 48.91999816894531,
+      "low": 46.900001525878906,
+      "close": 47.40999984741211,
+      "adjClose": 47.40999984741211,
+      "volume": 9821600
     }
   ],
   "corporateActions": {
@@ -15454,9 +15472,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1704,
+    "barsAvailable": 1706,
     "firstDate": "2020-03-19",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 65
   }
 }

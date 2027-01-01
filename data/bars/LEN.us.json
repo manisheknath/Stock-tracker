@@ -3,7 +3,7 @@
   "name": "Lennar",
   "market": "US",
   "yahooSymbol": "LEN",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 63.290000915527344,
       "adjClose": 63.290000915527344,
       "volume": 3468000
+    },
+    {
+      "date": "2026-12-30",
+      "open": 63.15999984741211,
+      "high": 63.349998474121094,
+      "low": 60.52000045776367,
+      "close": 60.630001068115234,
+      "adjClose": 60.630001068115234,
+      "volume": 4560900
+    },
+    {
+      "date": "2026-12-31",
+      "open": 60,
+      "high": 60.720001220703125,
+      "low": 59.72999954223633,
+      "close": 60.540000915527344,
+      "adjClose": 60.540000915527344,
+      "volume": 4027900
     }
   ],
   "corporateActions": {
@@ -15946,9 +15964,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

@@ -3,7 +3,7 @@
   "name": "NextEra Energy",
   "market": "US",
   "yahooSymbol": "NEE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 84.1500015258789,
       "adjClose": 84.1500015258789,
       "volume": 6063800
+    },
+    {
+      "date": "2026-12-30",
+      "open": 83.98999786376953,
+      "high": 84.1500015258789,
+      "low": 83.02999877929688,
+      "close": 83.12000274658203,
+      "adjClose": 83.12000274658203,
+      "volume": 5061100
+    },
+    {
+      "date": "2026-12-31",
+      "open": 83.01000213623047,
+      "high": 83.02999877929688,
+      "low": 82.01000213623047,
+      "close": 82.25,
+      "adjClose": 82.25,
+      "volume": 7163500
     }
   ],
   "corporateActions": {
@@ -15946,9 +15964,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

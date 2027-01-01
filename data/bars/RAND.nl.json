@@ -3,7 +3,7 @@
   "name": "Randstad",
   "market": "NL",
   "yahooSymbol": "RAND.AS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16134,6 +16134,15 @@
       "close": 43.650001525878906,
       "adjClose": 43.650001525878906,
       "volume": 307335
+    },
+    {
+      "date": "2026-12-30",
+      "open": 43.900001525878906,
+      "high": 44.099998474121094,
+      "low": 43.720001220703125,
+      "close": 43.720001220703125,
+      "adjClose": 43.720001220703125,
+      "volume": 214908
     }
   ],
   "corporateActions": {
@@ -16178,9 +16187,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1792,
+    "barsAvailable": 1793,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 32
   }
 }

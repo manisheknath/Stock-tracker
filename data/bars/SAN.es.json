@@ -3,7 +3,7 @@
   "name": "Santander",
   "market": "ES",
   "yahooSymbol": "SAN.MC",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16116,6 +16116,15 @@
       "close": 10.77400016784668,
       "adjClose": 10.77400016784668,
       "volume": 12120475
+    },
+    {
+      "date": "2026-12-30",
+      "open": 10.789999961853027,
+      "high": 10.824000358581543,
+      "low": 10.753999710083008,
+      "close": 10.79800033569336,
+      "adjClose": 10.79800033569336,
+      "volume": 11469444
     }
   ],
   "corporateActions": {
@@ -16179,9 +16188,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1790,
+    "barsAvailable": 1791,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 34
   }
 }

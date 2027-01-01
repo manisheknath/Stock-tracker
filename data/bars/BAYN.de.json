@@ -3,7 +3,7 @@
   "name": "Bayer",
   "market": "DE",
   "yahooSymbol": "BAYN.DE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16035,6 +16035,15 @@
       "close": 55.380001068115234,
       "adjClose": 55.380001068115234,
       "volume": 873609
+    },
+    {
+      "date": "2026-12-30",
+      "open": 55.779998779296875,
+      "high": 56.119998931884766,
+      "low": 55.619998931884766,
+      "close": 55.7400016784668,
+      "adjClose": 55.7400016784668,
+      "volume": 1370561
     }
   ],
   "corporateActions": {
@@ -16071,9 +16080,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1781,
+    "barsAvailable": 1782,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 43
   }
 }

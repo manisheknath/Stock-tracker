@@ -3,7 +3,7 @@
   "name": "Sherwin-Williams",
   "market": "US",
   "yahooSymbol": "SHW",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 343.5,
       "adjClose": 343.5,
       "volume": 1029200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 343.4100036621094,
+      "high": 344.4800109863281,
+      "low": 336.8399963378906,
+      "close": 337.2099914550781,
+      "adjClose": 337.2099914550781,
+      "volume": 847800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 333.8699951171875,
+      "high": 335.6199951171875,
+      "low": 329.6000061035156,
+      "close": 333.0299987792969,
+      "adjClose": 333.0299987792969,
+      "volume": 989100
     }
   ],
   "corporateActions": {
@@ -15946,9 +15964,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

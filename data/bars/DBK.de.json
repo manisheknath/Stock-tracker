@@ -3,7 +3,7 @@
   "name": "Deutsche Bank",
   "market": "DE",
   "yahooSymbol": "DBK.DE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16035,6 +16035,15 @@
       "close": 31.045000076293945,
       "adjClose": 31.045000076293945,
       "volume": 2260489
+    },
+    {
+      "date": "2026-12-30",
+      "open": 31.045000076293945,
+      "high": 31.329999923706055,
+      "low": 31.045000076293945,
+      "close": 31.25,
+      "adjClose": 31.25,
+      "volume": 2136242
     }
   ],
   "corporateActions": {
@@ -16063,9 +16072,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1781,
+    "barsAvailable": 1782,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 43
   }
 }

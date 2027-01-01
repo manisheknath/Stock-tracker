@@ -3,7 +3,7 @@
   "name": "Boeing",
   "market": "US",
   "yahooSymbol": "BA",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 160.8699951171875,
       "adjClose": 160.8699951171875,
       "volume": 5144200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 160.7100067138672,
+      "high": 161.64999389648438,
+      "low": 159.61000061035156,
+      "close": 160.58999633789062,
+      "adjClose": 160.58999633789062,
+      "volume": 6279400
+    },
+    {
+      "date": "2026-12-31",
+      "open": 159.42999267578125,
+      "high": 160,
+      "low": 157.77000427246094,
+      "close": 158.97999572753906,
+      "adjClose": 158.97999572753906,
+      "volume": 6346600
     }
   ],
   "corporateActions": {
@@ -15831,9 +15849,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

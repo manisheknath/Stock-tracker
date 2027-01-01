@@ -3,7 +3,7 @@
   "name": "Euronext",
   "market": "FR",
   "yahooSymbol": "ENX.PA",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16134,6 +16134,15 @@
       "close": 181.60000610351562,
       "adjClose": 181.60000610351562,
       "volume": 118428
+    },
+    {
+      "date": "2026-12-30",
+      "open": 181.60000610351562,
+      "high": 182.10000610351562,
+      "low": 181,
+      "close": 181.10000610351562,
+      "adjClose": 181.10000610351562,
+      "volume": 76346
     }
   ],
   "corporateActions": {
@@ -16170,9 +16179,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1792,
+    "barsAvailable": 1793,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 32
   }
 }

@@ -3,7 +3,7 @@
   "name": "Salesforce",
   "market": "US",
   "yahooSymbol": "CRM",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 156.2899932861328,
       "adjClose": 156.2899932861328,
       "volume": 5974400
+    },
+    {
+      "date": "2026-12-30",
+      "open": 156.3800048828125,
+      "high": 158.6999969482422,
+      "low": 152.83999633789062,
+      "close": 152.9499969482422,
+      "adjClose": 152.9499969482422,
+      "volume": 6980400
+    },
+    {
+      "date": "2026-12-31",
+      "open": 152.6999969482422,
+      "high": 153.07000732421875,
+      "low": 150.11000061035156,
+      "close": 152.52999877929688,
+      "adjClose": 152.52999877929688,
+      "volume": 5583000
     }
   ],
   "corporateActions": {
@@ -15875,9 +15893,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

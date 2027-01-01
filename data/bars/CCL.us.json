@@ -3,7 +3,7 @@
   "name": "Carnival Corporation",
   "market": "US",
   "yahooSymbol": "CCL",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 29.850000381469727,
       "adjClose": 29.850000381469727,
       "volume": 13190000
+    },
+    {
+      "date": "2026-12-30",
+      "open": 29.899999618530273,
+      "high": 30.299999237060547,
+      "low": 29.530000686645508,
+      "close": 30.229999542236328,
+      "adjClose": 30.229999542236328,
+      "volume": 11767400
+    },
+    {
+      "date": "2026-12-31",
+      "open": 29.649999618530273,
+      "high": 29.729999542236328,
+      "low": 28.579999923706055,
+      "close": 29.020000457763672,
+      "adjClose": 29.020000457763672,
+      "volume": 16040700
     }
   ],
   "corporateActions": {
@@ -15847,9 +15865,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

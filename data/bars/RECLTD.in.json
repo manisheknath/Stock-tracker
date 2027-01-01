@@ -3,7 +3,7 @@
   "name": "REC",
   "market": "IN",
   "yahooSymbol": "RECLTD.NS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15585,6 +15585,24 @@
       "close": 279.5,
       "adjClose": 279.5,
       "volume": 1705348
+    },
+    {
+      "date": "2026-12-30",
+      "open": 279.5,
+      "high": 284.29998779296875,
+      "low": 271.3500061035156,
+      "close": 275,
+      "adjClose": 275,
+      "volume": 3218350
+    },
+    {
+      "date": "2026-12-31",
+      "open": 274,
+      "high": 277.5,
+      "low": 272.54998779296875,
+      "close": 277.5,
+      "adjClose": 277.5,
+      "volume": 1423137
     }
   ],
   "corporateActions": {
@@ -15708,9 +15726,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1731,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

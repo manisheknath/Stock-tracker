@@ -3,7 +3,7 @@
   "name": "Southern Company",
   "market": "US",
   "yahooSymbol": "SO",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 94.08999633789062,
       "adjClose": 94.08999633789062,
       "volume": 3723400
+    },
+    {
+      "date": "2026-12-30",
+      "open": 93.87999725341797,
+      "high": 94.12000274658203,
+      "low": 93.12000274658203,
+      "close": 93.2699966430664,
+      "adjClose": 93.2699966430664,
+      "volume": 3656600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 93.04000091552734,
+      "high": 93.26000213623047,
+      "low": 92.41000366210938,
+      "close": 92.62999725341797,
+      "adjClose": 92.62999725341797,
+      "volume": 3952900
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

@@ -3,7 +3,7 @@
   "name": "CDW Corporation",
   "market": "US",
   "yahooSymbol": "CDW",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 188.5,
       "adjClose": 188.5,
       "volume": 704500
+    },
+    {
+      "date": "2026-12-30",
+      "open": 188.91000366210938,
+      "high": 190.9199981689453,
+      "low": 187.4499969482422,
+      "close": 189.61000061035156,
+      "adjClose": 189.61000061035156,
+      "volume": 865500
+    },
+    {
+      "date": "2026-12-31",
+      "open": 189.24000549316406,
+      "high": 189.24000549316406,
+      "low": 184.5800018310547,
+      "close": 186.9600067138672,
+      "adjClose": 186.9600067138672,
+      "volume": 634900
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

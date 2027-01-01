@@ -3,7 +3,7 @@
   "name": "SAP",
   "market": "DE",
   "yahooSymbol": "SAP.DE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16035,6 +16035,15 @@
       "close": 193.16000366210938,
       "adjClose": 193.16000366210938,
       "volume": 1129510
+    },
+    {
+      "date": "2026-12-30",
+      "open": 194.9600067138672,
+      "high": 196.4600067138672,
+      "low": 194.3800048828125,
+      "close": 195.5,
+      "adjClose": 195.5,
+      "volume": 1533133
     }
   ],
   "corporateActions": {
@@ -16071,9 +16080,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1781,
+    "barsAvailable": 1782,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 43
   }
 }

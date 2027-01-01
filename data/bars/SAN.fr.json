@@ -3,7 +3,7 @@
   "name": "Sanofi",
   "market": "FR",
   "yahooSymbol": "SAN.PA",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16134,6 +16134,15 @@
       "close": 100.5,
       "adjClose": 100.5,
       "volume": 1309678
+    },
+    {
+      "date": "2026-12-30",
+      "open": 101.5999984741211,
+      "high": 101.5999984741211,
+      "low": 100.44000244140625,
+      "close": 100.55999755859375,
+      "adjClose": 100.55999755859375,
+      "volume": 895821
     }
   ],
   "corporateActions": {
@@ -16170,9 +16179,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1792,
+    "barsAvailable": 1793,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 32
   }
 }

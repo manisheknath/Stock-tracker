@@ -3,7 +3,7 @@
   "name": "L3Harris",
   "market": "US",
   "yahooSymbol": "LHX",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 273.8399963378906,
       "adjClose": 273.8399963378906,
       "volume": 912900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 272.5299987792969,
+      "high": 275.9800109863281,
+      "low": 272.010009765625,
+      "close": 275.9100036621094,
+      "adjClose": 275.9100036621094,
+      "volume": 710700
+    },
+    {
+      "date": "2026-12-31",
+      "open": 275.75,
+      "high": 276.4599914550781,
+      "low": 270.6300048828125,
+      "close": 273.5,
+      "adjClose": 273.5,
+      "volume": 752700
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

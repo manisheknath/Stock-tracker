@@ -3,7 +3,7 @@
   "name": "Centrica",
   "market": "UK",
   "yahooSymbol": "CNA.L",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15900,6 +15900,15 @@
       "close": 162.14999389648438,
       "adjClose": 162.14999389648438,
       "volume": 6605060
+    },
+    {
+      "date": "2026-12-30",
+      "open": 162.25,
+      "high": 163.60000610351562,
+      "low": 162.14999389648438,
+      "close": 162.35000610351562,
+      "adjClose": 162.35000610351562,
+      "volume": 5295999
     }
   ],
   "corporateActions": {
@@ -15944,9 +15953,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 58
   }
 }

@@ -3,7 +3,7 @@
   "name": "Prudential Financial",
   "market": "US",
   "yahooSymbol": "PRU",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 112.08999633789062,
       "adjClose": 112.08999633789062,
       "volume": 918900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 112.02999877929688,
+      "high": 112.33999633789062,
+      "low": 110.63999938964844,
+      "close": 111.0199966430664,
+      "adjClose": 111.0199966430664,
+      "volume": 1393000
+    },
+    {
+      "date": "2026-12-31",
+      "open": 110.94000244140625,
+      "high": 110.98999786376953,
+      "low": 110.06999969482422,
+      "close": 110.31999969482422,
+      "adjClose": 110.31999969482422,
+      "volume": 999700
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

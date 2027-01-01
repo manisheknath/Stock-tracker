@@ -3,7 +3,7 @@
   "name": "Expeditors International",
   "market": "US",
   "yahooSymbol": "EXPD",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 204.52000427246094,
       "adjClose": 204.52000427246094,
       "volume": 556000
+    },
+    {
+      "date": "2026-12-30",
+      "open": 205,
+      "high": 205.3300018310547,
+      "low": 202.63999938964844,
+      "close": 203.85000610351562,
+      "adjClose": 203.85000610351562,
+      "volume": 627800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 203.66000366210938,
+      "high": 204.7899932861328,
+      "low": 202.74000549316406,
+      "close": 203.52999877929688,
+      "adjClose": 203.52999877929688,
+      "volume": 381000
     }
   ],
   "corporateActions": {
@@ -15883,9 +15901,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

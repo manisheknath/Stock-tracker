@@ -3,7 +3,7 @@
   "name": "DLF",
   "market": "IN",
   "yahooSymbol": "DLF.NS",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15585,6 +15585,24 @@
       "close": 780,
       "adjClose": 780,
       "volume": 929484
+    },
+    {
+      "date": "2026-12-30",
+      "open": 780.5,
+      "high": 791.75,
+      "low": 770.4000244140625,
+      "close": 773.2999877929688,
+      "adjClose": 773.2999877929688,
+      "volume": 4555921
+    },
+    {
+      "date": "2026-12-31",
+      "open": 775,
+      "high": 788.1500244140625,
+      "low": 768.0499877929688,
+      "close": 788.1500244140625,
+      "adjClose": 788.1500244140625,
+      "volume": 860315
     }
   ],
   "corporateActions": {
@@ -15625,9 +15643,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1731,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

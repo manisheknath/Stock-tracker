@@ -3,7 +3,7 @@
   "name": "Vylor",
   "market": "US",
   "yahooSymbol": "VYLR",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -564,6 +564,24 @@
       "close": 67.08999633789062,
       "adjClose": 67.08999633789062,
       "volume": 2147900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 66.9000015258789,
+      "high": 67.5,
+      "low": 64.9800033569336,
+      "close": 65.01000213623047,
+      "adjClose": 65.01000213623047,
+      "volume": 2744400
+    },
+    {
+      "date": "2026-12-31",
+      "open": 65,
+      "high": 66.06999969482422,
+      "low": 64.7300033569336,
+      "close": 65.19999694824219,
+      "adjClose": 65.19999694824219,
+      "volume": 2595900
     }
   ],
   "corporateActions": {
@@ -576,9 +594,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 62,
+    "barsAvailable": 64,
     "firstDate": "2026-10-01",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 2
   }
 }

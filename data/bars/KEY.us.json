@@ -3,7 +3,7 @@
   "name": "KeyCorp",
   "market": "US",
   "yahooSymbol": "KEY",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 18.1200008392334,
       "adjClose": 18.1200008392334,
       "volume": 7341700
+    },
+    {
+      "date": "2026-12-30",
+      "open": 18.049999237060547,
+      "high": 18.170000076293945,
+      "low": 17.81999969482422,
+      "close": 17.8700008392334,
+      "adjClose": 17.8700008392334,
+      "volume": 9125100
+    },
+    {
+      "date": "2026-12-31",
+      "open": 17.81999969482422,
+      "high": 17.829999923706055,
+      "low": 17.610000610351562,
+      "close": 17.75,
+      "adjClose": 17.75,
+      "volume": 9671300
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

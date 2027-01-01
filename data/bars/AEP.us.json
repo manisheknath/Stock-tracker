@@ -3,7 +3,7 @@
   "name": "American Electric Power",
   "market": "US",
   "yahooSymbol": "AEP",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 126.41000366210938,
       "adjClose": 126.41000366210938,
       "volume": 2882200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 126.05999755859375,
+      "high": 126.37999725341797,
+      "low": 124.56999969482422,
+      "close": 124.86000061035156,
+      "adjClose": 124.86000061035156,
+      "volume": 9349200
+    },
+    {
+      "date": "2026-12-31",
+      "open": 124.62999725341797,
+      "high": 124.66000366210938,
+      "low": 123.23999786376953,
+      "close": 123.7699966430664,
+      "adjClose": 123.7699966430664,
+      "volume": 2350900
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

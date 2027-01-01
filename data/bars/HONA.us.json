@@ -3,7 +3,7 @@
   "name": "Honeywell Aerospace",
   "market": "US",
   "yahooSymbol": "HONA",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -1239,6 +1239,24 @@
       "close": 172.92999267578125,
       "adjClose": 172.92999267578125,
       "volume": 1532400
+    },
+    {
+      "date": "2026-12-30",
+      "open": 171.91000366210938,
+      "high": 174.38999938964844,
+      "low": 169.02000427246094,
+      "close": 170.19000244140625,
+      "adjClose": 170.19000244140625,
+      "volume": 1618700
+    },
+    {
+      "date": "2026-12-31",
+      "open": 169.50999450683594,
+      "high": 169.52000427246094,
+      "low": 165.69000244140625,
+      "close": 166.8000030517578,
+      "adjClose": 166.8000030517578,
+      "volume": 1384800
     }
   ],
   "corporateActions": {
@@ -1251,9 +1269,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 137,
+    "barsAvailable": 139,
     "firstDate": "2026-06-15",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 5
   }
 }

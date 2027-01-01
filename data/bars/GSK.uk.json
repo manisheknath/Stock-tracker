@@ -3,7 +3,7 @@
   "name": "GSK plc",
   "market": "UK",
   "yahooSymbol": "GSK.L",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15900,6 +15900,15 @@
       "close": 1926,
       "adjClose": 1926,
       "volume": 2792492
+    },
+    {
+      "date": "2026-12-30",
+      "open": 1939,
+      "high": 1941.5,
+      "low": 1921,
+      "close": 1922.5,
+      "adjClose": 1922.5,
+      "volume": 2296799
     }
   ],
   "corporateActions": {
@@ -16027,9 +16036,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 58
   }
 }

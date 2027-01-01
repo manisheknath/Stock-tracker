@@ -3,7 +3,7 @@
   "name": "Accenture",
   "market": "US",
   "yahooSymbol": "ACN",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 230.7100067138672,
       "adjClose": 230.7100067138672,
       "volume": 2064900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 229.99000549316406,
+      "high": 232.92999267578125,
+      "low": 228.69000244140625,
+      "close": 231.25,
+      "adjClose": 231.25,
+      "volume": 2312400
+    },
+    {
+      "date": "2026-12-31",
+      "open": 230.42999267578125,
+      "high": 234.39999389648438,
+      "low": 230.1199951171875,
+      "close": 234.0399932861328,
+      "adjClose": 234.0399932861328,
+      "volume": 2809200
     }
   ],
   "corporateActions": {
@@ -15931,9 +15949,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

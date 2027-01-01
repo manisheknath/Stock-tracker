@@ -3,7 +3,7 @@
   "name": "Reckitt",
   "market": "UK",
   "yahooSymbol": "RKT.L",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15900,6 +15900,15 @@
       "close": 5090,
       "adjClose": 5090,
       "volume": 1079268
+    },
+    {
+      "date": "2026-12-30",
+      "open": 5200,
+      "high": 5226,
+      "low": 5156,
+      "close": 5166,
+      "adjClose": 5166,
+      "volume": 1122980
     }
   ],
   "corporateActions": {
@@ -15975,9 +15984,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 58
   }
 }

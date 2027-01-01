@@ -3,7 +3,7 @@
   "name": "Vici Properties",
   "market": "US",
   "yahooSymbol": "VICI",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 24.079999923706055,
       "adjClose": 24.079999923706055,
       "volume": 5848600
+    },
+    {
+      "date": "2026-12-30",
+      "open": 24.049999237060547,
+      "high": 24.049999237060547,
+      "low": 23.5,
+      "close": 23.549999237060547,
+      "adjClose": 23.549999237060547,
+      "volume": 8159900
+    },
+    {
+      "date": "2026-12-31",
+      "open": 23.459999084472656,
+      "high": 23.551000595092773,
+      "low": 23.190000534057617,
+      "close": 23.229999542236328,
+      "adjClose": 23.229999542236328,
+      "volume": 7152600
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

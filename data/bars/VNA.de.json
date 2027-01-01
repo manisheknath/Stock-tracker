@@ -3,7 +3,7 @@
   "name": "Vonovia",
   "market": "DE",
   "yahooSymbol": "VNA.DE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16035,6 +16035,15 @@
       "close": 18.014999389648438,
       "adjClose": 18.014999389648438,
       "volume": 1482765
+    },
+    {
+      "date": "2026-12-30",
+      "open": 17.985000610351562,
+      "high": 17.989999771118164,
+      "low": 17.895000457763672,
+      "close": 17.934999465942383,
+      "adjClose": 17.934999465942383,
+      "volume": 1723476
     }
   ],
   "corporateActions": {
@@ -16071,9 +16080,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1781,
+    "barsAvailable": 1782,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 43
   }
 }

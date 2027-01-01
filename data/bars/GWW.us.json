@@ -3,7 +3,7 @@
   "name": "W. W. Grainger",
   "market": "US",
   "yahooSymbol": "GWW",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 1433.0899658203125,
       "adjClose": 1433.0899658203125,
       "volume": 202300
+    },
+    {
+      "date": "2026-12-30",
+      "open": 1427.3599853515625,
+      "high": 1433.1400146484375,
+      "low": 1412.489990234375,
+      "close": 1419.449951171875,
+      "adjClose": 1419.449951171875,
+      "volume": 160300
+    },
+    {
+      "date": "2026-12-31",
+      "open": 1414.280029296875,
+      "high": 1430.6500244140625,
+      "low": 1390.27001953125,
+      "close": 1394.469970703125,
+      "adjClose": 1394.469970703125,
+      "volume": 186800
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

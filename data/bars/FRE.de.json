@@ -3,7 +3,7 @@
   "name": "Fresenius",
   "market": "DE",
   "yahooSymbol": "FRE.DE",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "EUR",
   "exchange": "XETRA",
   "bars": [
@@ -16035,6 +16035,15 @@
       "close": 51.900001525878906,
       "adjClose": 51.900001525878906,
       "volume": 583737
+    },
+    {
+      "date": "2026-12-30",
+      "open": 52.060001373291016,
+      "high": 52.29999923706055,
+      "low": 51.959999084472656,
+      "close": 51.9900016784668,
+      "adjClose": 51.9900016784668,
+      "volume": 689183
     }
   ],
   "corporateActions": {
@@ -16067,9 +16076,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1781,
+    "barsAvailable": 1782,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-30",
     "gaps": 43
   }
 }

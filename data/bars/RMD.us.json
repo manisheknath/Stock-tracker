@@ -3,7 +3,7 @@
   "name": "ResMed",
   "market": "US",
   "yahooSymbol": "RMD",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 239.6199951171875,
       "adjClose": 239.6199951171875,
       "volume": 842200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 239.41000366210938,
+      "high": 240.4199981689453,
+      "low": 235.99000549316406,
+      "close": 237.7899932861328,
+      "adjClose": 237.7899932861328,
+      "volume": 1364200
+    },
+    {
+      "date": "2026-12-31",
+      "open": 235.9199981689453,
+      "high": 237.47999572753906,
+      "low": 235,
+      "close": 237.44000244140625,
+      "adjClose": 237.44000244140625,
+      "volume": 495800
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

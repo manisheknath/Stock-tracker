@@ -3,7 +3,7 @@
   "name": "McDonald's",
   "market": "US",
   "yahooSymbol": "MCD",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 290.1400146484375,
       "adjClose": 290.1400146484375,
       "volume": 2071200
+    },
+    {
+      "date": "2026-12-30",
+      "open": 290.1400146484375,
+      "high": 290.67999267578125,
+      "low": 288.3999938964844,
+      "close": 288.7200012207031,
+      "adjClose": 288.7200012207031,
+      "volume": 1688900
+    },
+    {
+      "date": "2026-12-31",
+      "open": 287.7799987792969,
+      "high": 288.6000061035156,
+      "low": 286.0299987792969,
+      "close": 288.54998779296875,
+      "adjClose": 288.54998779296875,
+      "volume": 1892800
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

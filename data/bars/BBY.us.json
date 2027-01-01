@@ -3,7 +3,7 @@
   "name": "Best Buy",
   "market": "US",
   "yahooSymbol": "BBY",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 95.12000274658203,
       "adjClose": 95.12000274658203,
       "volume": 1760400
+    },
+    {
+      "date": "2026-12-30",
+      "open": 95.33000183105469,
+      "high": 95.48999786376953,
+      "low": 93.83000183105469,
+      "close": 94.11000061035156,
+      "adjClose": 94.11000061035156,
+      "volume": 1948100
+    },
+    {
+      "date": "2026-12-31",
+      "open": 93.43000030517578,
+      "high": 93.76000213623047,
+      "low": 92.30000305175781,
+      "close": 93.44000244140625,
+      "adjClose": 93.44000244140625,
+      "volume": 1603500
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

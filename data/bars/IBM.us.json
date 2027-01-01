@@ -3,7 +3,7 @@
   "name": "IBM",
   "market": "US",
   "yahooSymbol": "IBM",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 284.510009765625,
       "adjClose": 284.510009765625,
       "volume": 2513500
+    },
+    {
+      "date": "2026-12-30",
+      "open": 284.760009765625,
+      "high": 288.5799865722656,
+      "low": 282.80999755859375,
+      "close": 285.5899963378906,
+      "adjClose": 285.5899963378906,
+      "volume": 2662700
+    },
+    {
+      "date": "2026-12-31",
+      "open": 284.67999267578125,
+      "high": 285.25,
+      "low": 277.5400085449219,
+      "close": 279.2200012207031,
+      "adjClose": 279.2200012207031,
+      "volume": 3310200
     }
   ],
   "corporateActions": {
@@ -15946,9 +15964,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

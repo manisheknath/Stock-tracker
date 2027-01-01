@@ -3,7 +3,7 @@
   "name": "NetApp",
   "market": "US",
   "yahooSymbol": "NTAP",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NasdaqGS",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 201.58999633789062,
       "adjClose": 201.58999633789062,
       "volume": 950100
+    },
+    {
+      "date": "2026-12-30",
+      "open": 202.36000061035156,
+      "high": 207.38999938964844,
+      "low": 202,
+      "close": 206.0500030517578,
+      "adjClose": 206.0500030517578,
+      "volume": 1270600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 206.0500030517578,
+      "high": 206.0500030517578,
+      "low": 200.0800018310547,
+      "close": 202.35000610351562,
+      "adjClose": 202.35000610351562,
+      "volume": 1027800
     }
   ],
   "corporateActions": {
@@ -15939,9 +15957,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }

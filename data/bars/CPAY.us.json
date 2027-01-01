@@ -3,7 +3,7 @@
   "name": "Corpay",
   "market": "US",
   "yahooSymbol": "CPAY",
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "currency": "USD",
   "exchange": "NYSE",
   "bars": [
@@ -15819,6 +15819,24 @@
       "close": 468.92999267578125,
       "adjClose": 468.92999267578125,
       "volume": 244800
+    },
+    {
+      "date": "2026-12-30",
+      "open": 468.9800109863281,
+      "high": 470.5199890136719,
+      "low": 462.489990234375,
+      "close": 465.7099914550781,
+      "adjClose": 465.7099914550781,
+      "volume": 301300
+    },
+    {
+      "date": "2026-12-31",
+      "open": 464.8399963378906,
+      "high": 464.989990234375,
+      "low": 459.2200012207031,
+      "close": 461.8699951171875,
+      "adjClose": 461.8699951171875,
+      "volume": 286500
     }
   ],
   "corporateActions": {
@@ -15826,9 +15844,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1757,
+    "barsAvailable": 1759,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-29",
+    "lastDate": "2026-12-31",
     "gaps": 67
   }
 }
