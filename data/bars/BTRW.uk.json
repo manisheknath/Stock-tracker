@@ -3,7 +3,7 @@
   "name": "Barratt Redrow",
   "market": "UK",
   "yahooSymbol": "BTRW.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 297.8999938964844,
       "adjClose": 297.8999938964844,
       "volume": 3701153
+    },
+    {
+      "date": "2026-12-31",
+      "open": 295.8999938964844,
+      "high": 298.6000061035156,
+      "low": 294.4700012207031,
+      "close": 295.70001220703125,
+      "adjClose": 295.70001220703125,
+      "volume": 2385037
     }
   ],
   "corporateActions": {
@@ -15965,9 +15974,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

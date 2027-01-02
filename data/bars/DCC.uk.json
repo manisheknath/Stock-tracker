@@ -3,7 +3,7 @@
   "name": "DCC Energy",
   "market": "UK",
   "yahooSymbol": "DCC.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 6480,
       "adjClose": 6480,
       "volume": 172420
+    },
+    {
+      "date": "2026-12-31",
+      "open": 6480,
+      "high": 6490,
+      "low": 6475,
+      "close": 6475,
+      "adjClose": 6475,
+      "volume": 78654
     }
   ],
   "corporateActions": {
@@ -15969,9 +15978,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

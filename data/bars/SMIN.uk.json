@@ -3,7 +3,7 @@
   "name": "Smiths Group",
   "market": "UK",
   "yahooSymbol": "SMIN.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 2866,
       "adjClose": 2866,
       "volume": 288965
+    },
+    {
+      "date": "2026-12-31",
+      "open": 2855,
+      "high": 2867,
+      "low": 2851.10009765625,
+      "close": 2858,
+      "adjClose": 2858,
+      "volume": 189642
     }
   ],
   "corporateActions": {
@@ -15969,9 +15978,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

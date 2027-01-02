@@ -3,7 +3,7 @@
   "name": "Britannia Industries",
   "market": "IN",
   "yahooSymbol": "BRITANNIA.NS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15594,6 +15594,15 @@
       "close": 4519.89990234375,
       "adjClose": 4519.89990234375,
       "volume": 404529
+    },
+    {
+      "date": "2026-12-31",
+      "open": 4575,
+      "high": 4628.7001953125,
+      "low": 4566,
+      "close": 4594.39990234375,
+      "adjClose": 4594.39990234375,
+      "volume": 256078
     }
   ],
   "corporateActions": {
@@ -15638,9 +15647,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1732,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

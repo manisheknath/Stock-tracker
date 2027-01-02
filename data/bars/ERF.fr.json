@@ -3,7 +3,7 @@
   "name": "Eurofins Scientific",
   "market": "FR",
   "yahooSymbol": "ERF.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 94.62000274658203,
       "adjClose": 94.62000274658203,
       "volume": 131437
+    },
+    {
+      "date": "2026-12-31",
+      "open": 94.66000366210938,
+      "high": 94.9000015258789,
+      "low": 94.41999816894531,
+      "close": 94.68000030517578,
+      "adjClose": 94.68000030517578,
+      "volume": 120230
     }
   ],
   "corporateActions": {
@@ -16182,9 +16191,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

@@ -3,7 +3,7 @@
   "name": "Diploma",
   "market": "UK",
   "yahooSymbol": "DPLM.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 7455,
       "adjClose": 7455,
       "volume": 106367
+    },
+    {
+      "date": "2026-12-31",
+      "open": 7410,
+      "high": 7480,
+      "low": 7410,
+      "close": 7425,
+      "adjClose": 7425,
+      "volume": 165650
     }
   ],
   "corporateActions": {
@@ -15965,9 +15974,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

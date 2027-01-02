@@ -3,7 +3,7 @@
   "name": "Danone",
   "market": "FR",
   "yahooSymbol": "BN.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 66.44000244140625,
       "adjClose": 66.44000244140625,
       "volume": 601552
+    },
+    {
+      "date": "2026-12-31",
+      "open": 66.04000091552734,
+      "high": 66.26000213623047,
+      "low": 65.69999694824219,
+      "close": 66.26000213623047,
+      "adjClose": 66.26000213623047,
+      "volume": 304018
     }
   ],
   "corporateActions": {
@@ -16179,9 +16188,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

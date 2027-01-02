@@ -3,7 +3,7 @@
   "name": "Cummins India",
   "market": "IN",
   "yahooSymbol": "CUMMINSIND.NS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15594,6 +15594,15 @@
       "close": 4100,
       "adjClose": 4100,
       "volume": 1741144
+    },
+    {
+      "date": "2026-12-31",
+      "open": 4150,
+      "high": 4241.60009765625,
+      "low": 4119.89990234375,
+      "close": 4212.7998046875,
+      "adjClose": 4212.7998046875,
+      "volume": 478462
     }
   ],
   "corporateActions": {
@@ -15658,9 +15667,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1732,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

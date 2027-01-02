@@ -3,7 +3,7 @@
   "name": "Wolters Kluwer",
   "market": "NL",
   "yahooSymbol": "WKL.AS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 97.76000213623047,
       "adjClose": 97.76000213623047,
       "volume": 481897
+    },
+    {
+      "date": "2026-12-31",
+      "open": 97.5999984741211,
+      "high": 97.95999908447266,
+      "low": 97.4000015258789,
+      "close": 97.80000305175781,
+      "adjClose": 97.80000305175781,
+      "volume": 320065
     }
   ],
   "corporateActions": {
@@ -16207,9 +16216,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

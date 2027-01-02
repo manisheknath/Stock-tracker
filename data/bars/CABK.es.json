@@ -3,7 +3,7 @@
   "name": "CaixaBank",
   "market": "ES",
   "yahooSymbol": "CABK.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 10.84000015258789,
       "adjClose": 10.84000015258789,
       "volume": 4323158
+    },
+    {
+      "date": "2026-12-31",
+      "open": 10.729999542236328,
+      "high": 10.84000015258789,
+      "low": 10.729999542236328,
+      "close": 10.84000015258789,
+      "adjClose": 10.84000015258789,
+      "volume": 3523930
     }
   ],
   "corporateActions": {
@@ -16173,9 +16182,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

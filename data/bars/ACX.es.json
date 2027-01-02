@@ -3,7 +3,7 @@
   "name": "Acerinox",
   "market": "ES",
   "yahooSymbol": "ACX.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 15.770000457763672,
       "adjClose": 15.770000457763672,
       "volume": 433975
+    },
+    {
+      "date": "2026-12-31",
+      "open": 15.789999961853027,
+      "high": 15.869999885559082,
+      "low": 15.729999542236328,
+      "close": 15.800000190734863,
+      "adjClose": 15.800000190734863,
+      "volume": 271759
     }
   ],
   "corporateActions": {
@@ -16181,9 +16190,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

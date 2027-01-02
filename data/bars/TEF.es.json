@@ -3,7 +3,7 @@
   "name": "Telefónica",
   "market": "ES",
   "yahooSymbol": "TEF.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 3.75600004196167,
       "adjClose": 3.75600004196167,
       "volume": 10058024
+    },
+    {
+      "date": "2026-12-31",
+      "open": 3.746000051498413,
+      "high": 3.750999927520752,
+      "low": 3.7239999771118164,
+      "close": 3.744999885559082,
+      "adjClose": 3.744999885559082,
+      "volume": 4312032
     }
   ],
   "corporateActions": {
@@ -16185,9 +16194,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

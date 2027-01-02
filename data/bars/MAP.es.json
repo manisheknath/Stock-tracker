@@ -3,7 +3,7 @@
   "name": "Mapfre",
   "market": "ES",
   "yahooSymbol": "MAP.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 4.150000095367432,
       "adjClose": 4.150000095367432,
       "volume": 1331821
+    },
+    {
+      "date": "2026-12-31",
+      "open": 4.116000175476074,
+      "high": 4.164000034332275,
+      "low": 4.116000175476074,
+      "close": 4.164000034332275,
+      "adjClose": 4.164000034332275,
+      "volume": 1115251
     }
   ],
   "corporateActions": {
@@ -16193,9 +16202,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

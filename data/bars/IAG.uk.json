@@ -3,7 +3,7 @@
   "name": "International Airlines Group",
   "market": "UK",
   "yahooSymbol": "IAG.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15864,6 +15864,15 @@
       "close": 463.8999938964844,
       "adjClose": 463.8999938964844,
       "volume": 5323560
+    },
+    {
+      "date": "2026-12-31",
+      "open": 457,
+      "high": 459.1000061035156,
+      "low": 455.20001220703125,
+      "close": 457.29998779296875,
+      "adjClose": 457.29998779296875,
+      "volume": 3976812
     }
   ],
   "corporateActions": {
@@ -15892,9 +15901,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1762,
+    "barsAvailable": 1763,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 63
   }
 }

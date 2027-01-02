@@ -3,7 +3,7 @@
   "name": "Safran",
   "market": "FR",
   "yahooSymbol": "SAF.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 330.70001220703125,
       "adjClose": 330.70001220703125,
       "volume": 233692
+    },
+    {
+      "date": "2026-12-31",
+      "open": 328.6000061035156,
+      "high": 328.8999938964844,
+      "low": 325.29998779296875,
+      "close": 328.70001220703125,
+      "adjClose": 328.70001220703125,
+      "volume": 172648
     }
   ],
   "corporateActions": {
@@ -16175,9 +16184,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

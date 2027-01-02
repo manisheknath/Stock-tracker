@@ -3,7 +3,7 @@
   "name": "Unicaja",
   "market": "ES",
   "yahooSymbol": "UNI.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 3.121999979019165,
       "adjClose": 3.121999979019165,
       "volume": 3197642
+    },
+    {
+      "date": "2026-12-31",
+      "open": 3.0999999046325684,
+      "high": 3.124000072479248,
+      "low": 3.0980000495910645,
+      "close": 3.124000072479248,
+      "adjClose": 3.124000072479248,
+      "volume": 1131810
     }
   ],
   "corporateActions": {
@@ -16177,9 +16186,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

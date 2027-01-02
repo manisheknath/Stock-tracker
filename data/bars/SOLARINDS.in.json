@@ -3,7 +3,7 @@
   "name": "Solar Industries",
   "market": "IN",
   "yahooSymbol": "SOLARINDS.NS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15585,6 +15585,15 @@
       "close": 20400,
       "adjClose": 20400,
       "volume": 165800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 20015,
+      "high": 20290,
+      "low": 19885,
+      "close": 20250,
+      "adjClose": 20250,
+      "volume": 102430
     }
   ],
   "corporateActions": {
@@ -15621,9 +15630,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1731,
+    "barsAvailable": 1732,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 95
   }
 }

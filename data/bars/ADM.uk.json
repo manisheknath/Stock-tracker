@@ -3,7 +3,7 @@
   "name": "Admiral Group",
   "market": "UK",
   "yahooSymbol": "ADM.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 4194,
       "adjClose": 4194,
       "volume": 218048
+    },
+    {
+      "date": "2026-12-31",
+      "open": 4134,
+      "high": 4198,
+      "low": 4134,
+      "close": 4176,
+      "adjClose": 4176,
+      "volume": 245789
     }
   ],
   "corporateActions": {
@@ -15973,9 +15982,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

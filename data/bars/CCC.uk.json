@@ -3,7 +3,7 @@
   "name": "Computacenter",
   "market": "UK",
   "yahooSymbol": "CCC.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 5260,
       "adjClose": 5260,
       "volume": 494933
+    },
+    {
+      "date": "2026-12-31",
+      "open": 5325,
+      "high": 5325,
+      "low": 5230,
+      "close": 5255,
+      "adjClose": 5255,
+      "volume": 42758
     }
   ],
   "corporateActions": {
@@ -15969,9 +15978,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

@@ -3,7 +3,7 @@
   "name": "HDFC Life",
   "market": "IN",
   "yahooSymbol": "HDFCLIFE.NS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15594,6 +15594,15 @@
       "close": 578.0499877929688,
       "adjClose": 578.0499877929688,
       "volume": 1778991
+    },
+    {
+      "date": "2026-12-31",
+      "open": 581.1500244140625,
+      "high": 582.5499877929688,
+      "low": 569.2000122070312,
+      "close": 581.8499755859375,
+      "adjClose": 581.8499755859375,
+      "volume": 1804738
     }
   ],
   "corporateActions": {
@@ -15626,9 +15635,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1732,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

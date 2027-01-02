@@ -3,7 +3,7 @@
   "name": "Grifols",
   "market": "ES",
   "yahooSymbol": "GRF.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 10.289999961853027,
       "adjClose": 10.289999961853027,
       "volume": 1447845
+    },
+    {
+      "date": "2026-12-31",
+      "open": 10.260000228881836,
+      "high": 10.329999923706055,
+      "low": 10.204999923706055,
+      "close": 10.329999923706055,
+      "adjClose": 10.329999923706055,
+      "volume": 898037
     }
   ],
   "corporateActions": {
@@ -16153,9 +16162,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

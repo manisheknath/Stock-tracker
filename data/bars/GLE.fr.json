@@ -3,7 +3,7 @@
   "name": "Société Générale",
   "market": "FR",
   "yahooSymbol": "GLE.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 71.29000091552734,
       "adjClose": 71.29000091552734,
       "volume": 988035
+    },
+    {
+      "date": "2026-12-31",
+      "open": 70.73999786376953,
+      "high": 71.05999755859375,
+      "low": 70.63999938964844,
+      "close": 70.81999969482422,
+      "adjClose": 70.81999969482422,
+      "volume": 604566
     }
   ],
   "corporateActions": {
@@ -16183,9 +16192,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

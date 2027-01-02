@@ -3,7 +3,7 @@
   "name": "Publicis",
   "market": "FR",
   "yahooSymbol": "PUB.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 105.6500015258789,
       "adjClose": 105.6500015258789,
       "volume": 175885
+    },
+    {
+      "date": "2026-12-31",
+      "open": 105.1500015258789,
+      "high": 105.44999694824219,
+      "low": 104.8499984741211,
+      "close": 105.44999694824219,
+      "adjClose": 105.44999694824219,
+      "volume": 179941
     }
   ],
   "corporateActions": {
@@ -16179,9 +16188,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

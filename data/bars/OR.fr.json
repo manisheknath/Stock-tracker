@@ -3,7 +3,7 @@
   "name": "L'Oréal",
   "market": "FR",
   "yahooSymbol": "OR.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 453.5,
       "adjClose": 453.5,
       "volume": 157359
+    },
+    {
+      "date": "2026-12-31",
+      "open": 450.95001220703125,
+      "high": 452.5,
+      "low": 449.20001220703125,
+      "close": 452.5,
+      "adjClose": 452.5,
+      "volume": 146706
     }
   ],
   "corporateActions": {
@@ -16179,9 +16188,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

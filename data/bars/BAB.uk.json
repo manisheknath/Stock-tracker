@@ -3,7 +3,7 @@
   "name": "Babcock International",
   "market": "UK",
   "yahooSymbol": "BAB.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 1241.5,
       "adjClose": 1241.5,
       "volume": 490912
+    },
+    {
+      "date": "2026-12-31",
+      "open": 1242.5,
+      "high": 1253.5,
+      "low": 1237,
+      "close": 1243,
+      "adjClose": 1243,
+      "volume": 247016
     }
   ],
   "corporateActions": {
@@ -15945,9 +15954,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

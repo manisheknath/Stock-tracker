@@ -3,7 +3,7 @@
   "name": "Compass Group",
   "market": "UK",
   "yahooSymbol": "CPG.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "USD",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 36.52000045776367,
       "adjClose": 36.52000045776367,
       "volume": 650475
+    },
+    {
+      "date": "2026-12-31",
+      "open": 36.310001373291016,
+      "high": 36.5,
+      "low": 36.15999984741211,
+      "close": 36.459999084472656,
+      "adjClose": 36.459999084472656,
+      "volume": 830033
     }
   ],
   "corporateActions": {
@@ -15961,9 +15970,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

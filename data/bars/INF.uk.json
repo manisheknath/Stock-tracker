@@ -3,7 +3,7 @@
   "name": "Informa",
   "market": "UK",
   "yahooSymbol": "INF.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 916.4000244140625,
       "adjClose": 916.4000244140625,
       "volume": 1098260
+    },
+    {
+      "date": "2026-12-31",
+      "open": 913,
+      "high": 917.7999877929688,
+      "low": 912,
+      "close": 916.4000244140625,
+      "adjClose": 916.4000244140625,
+      "volume": 973175
     }
   ],
   "corporateActions": {
@@ -15953,9 +15962,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

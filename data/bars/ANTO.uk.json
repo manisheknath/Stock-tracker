@@ -3,7 +3,7 @@
   "name": "Antofagasta plc",
   "market": "UK",
   "yahooSymbol": "ANTO.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 2902,
       "adjClose": 2902,
       "volume": 666587
+    },
+    {
+      "date": "2026-12-31",
+      "open": 3127,
+      "high": 3196,
+      "low": 3059,
+      "close": 3083,
+      "adjClose": 3083,
+      "volume": 1285928
     }
   ],
   "corporateActions": {
@@ -15973,9 +15982,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

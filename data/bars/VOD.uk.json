@@ -3,7 +3,7 @@
   "name": "Vodafone Group",
   "market": "UK",
   "yahooSymbol": "VOD.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15900,6 +15900,15 @@
       "close": 126.5,
       "adjClose": 126.5,
       "volume": 29211781
+    },
+    {
+      "date": "2026-12-31",
+      "open": 126.75,
+      "high": 126.8499984741211,
+      "low": 125.3499984741211,
+      "close": 126.4000015258789,
+      "adjClose": 126.4000015258789,
+      "volume": 22437843
     }
   ],
   "corporateActions": {
@@ -15964,9 +15973,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 59
   }
 }

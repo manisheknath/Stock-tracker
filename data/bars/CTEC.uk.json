@@ -3,7 +3,7 @@
   "name": "Convatec",
   "market": "UK",
   "yahooSymbol": "CTEC.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15900,6 +15900,15 @@
       "close": 295,
       "adjClose": 295,
       "volume": 2677112
+    },
+    {
+      "date": "2026-12-31",
+      "open": 294.20001220703125,
+      "high": 295.6000061035156,
+      "low": 293.79998779296875,
+      "close": 295.6000061035156,
+      "adjClose": 295.6000061035156,
+      "volume": 906756
     }
   ],
   "corporateActions": {
@@ -15964,9 +15973,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1766,
+    "barsAvailable": 1767,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 59
   }
 }

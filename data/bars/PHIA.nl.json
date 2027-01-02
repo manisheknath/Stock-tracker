@@ -3,7 +3,7 @@
   "name": "Philips",
   "market": "NL",
   "yahooSymbol": "PHIA.AS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 27.040000915527344,
       "adjClose": 27.040000915527344,
       "volume": 817739
+    },
+    {
+      "date": "2026-12-31",
+      "open": 26.920000076293945,
+      "high": 27.030000686645508,
+      "low": 26.860000610351562,
+      "close": 27.030000686645508,
+      "adjClose": 27.030000686645508,
+      "volume": 320293
     }
   ],
   "corporateActions": {
@@ -16186,9 +16195,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

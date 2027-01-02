@@ -3,7 +3,7 @@
   "name": "Naturgy",
   "market": "ES",
   "yahooSymbol": "NTGY.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 31.700000762939453,
       "adjClose": 31.700000762939453,
       "volume": 557677
+    },
+    {
+      "date": "2026-12-31",
+      "open": 31.6200008392334,
+      "high": 31.700000762939453,
+      "low": 31.559999465942383,
+      "close": 31.600000381469727,
+      "adjClose": 31.600000381469727,
+      "volume": 256855
     }
   ],
   "corporateActions": {
@@ -16221,9 +16230,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

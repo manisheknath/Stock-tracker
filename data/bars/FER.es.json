@@ -3,7 +3,7 @@
   "name": "Ferrovial",
   "market": "ES",
   "yahooSymbol": "FER.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 57.97999954223633,
       "adjClose": 57.97999954223633,
       "volume": 621291
+    },
+    {
+      "date": "2026-12-31",
+      "open": 58.02000045776367,
+      "high": 58.02000045776367,
+      "low": 57.58000183105469,
+      "close": 57.619998931884766,
+      "adjClose": 57.619998931884766,
+      "volume": 437112
     }
   ],
   "corporateActions": {
@@ -16197,9 +16206,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

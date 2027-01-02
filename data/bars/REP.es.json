@@ -3,7 +3,7 @@
   "name": "Repsol",
   "market": "ES",
   "yahooSymbol": "REP.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 28.950000762939453,
       "adjClose": 28.950000762939453,
       "volume": 1393747
+    },
+    {
+      "date": "2026-12-31",
+      "open": 29.25,
+      "high": 29.549999237060547,
+      "low": 29.200000762939453,
+      "close": 29.450000762939453,
+      "adjClose": 29.450000762939453,
+      "volume": 1372947
     }
   ],
   "corporateActions": {
@@ -16185,9 +16194,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

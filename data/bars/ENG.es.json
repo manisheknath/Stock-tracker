@@ -3,7 +3,7 @@
   "name": "Enagás",
   "market": "ES",
   "yahooSymbol": "ENG.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 17.709999084472656,
       "adjClose": 17.709999084472656,
       "volume": 954595
+    },
+    {
+      "date": "2026-12-31",
+      "open": 17.690000534057617,
+      "high": 17.690000534057617,
+      "low": 17.579999923706055,
+      "close": 17.600000381469727,
+      "adjClose": 17.600000381469727,
+      "volume": 441749
     }
   ],
   "corporateActions": {
@@ -16185,9 +16194,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

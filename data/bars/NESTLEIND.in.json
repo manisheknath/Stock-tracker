@@ -3,7 +3,7 @@
   "name": "Nestlé India",
   "market": "IN",
   "yahooSymbol": "NESTLEIND.NS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15594,6 +15594,15 @@
       "close": 1290.0999755859375,
       "adjClose": 1290.0999755859375,
       "volume": 1273694
+    },
+    {
+      "date": "2026-12-31",
+      "open": 1290.0999755859375,
+      "high": 1295.300048828125,
+      "low": 1277.4000244140625,
+      "close": 1283.800048828125,
+      "adjClose": 1283.800048828125,
+      "volume": 625031
     }
   ],
   "corporateActions": {
@@ -15671,9 +15680,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1732,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

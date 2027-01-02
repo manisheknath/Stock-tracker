@@ -3,7 +3,7 @@
   "name": "Shell plc",
   "market": "UK",
   "yahooSymbol": "SHEL.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 3886.5,
       "adjClose": 3886.5,
       "volume": 7438639
+    },
+    {
+      "date": "2026-12-31",
+      "open": 3919,
+      "high": 3944,
+      "low": 3915.5,
+      "close": 3924,
+      "adjClose": 3924,
+      "volume": 4077924
     }
   ],
   "corporateActions": {
@@ -16029,9 +16038,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

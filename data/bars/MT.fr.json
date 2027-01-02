@@ -3,7 +3,7 @@
   "name": "ArcelorMittal",
   "market": "FR",
   "yahooSymbol": "MT.AS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 57.619998931884766,
       "adjClose": 57.619998931884766,
       "volume": 676013
+    },
+    {
+      "date": "2026-12-31",
+      "open": 57.68000030517578,
+      "high": 57.79999923706055,
+      "low": 56.5,
+      "close": 57.52000045776367,
+      "adjClose": 57.52000045776367,
+      "volume": 1150969
     }
   ],
   "corporateActions": {
@@ -16199,9 +16208,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

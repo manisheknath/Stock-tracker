@@ -3,7 +3,7 @@
   "name": "Prosus",
   "market": "NL",
   "yahooSymbol": "PRX.AS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 34.040000915527344,
       "adjClose": 34.040000915527344,
       "volume": 1799226
+    },
+    {
+      "date": "2026-12-31",
+      "open": 34.03499984741211,
+      "high": 34.04999923706055,
+      "low": 33.68000030517578,
+      "close": 34.04999923706055,
+      "adjClose": 34.04999923706055,
+      "volume": 1169707
     }
   ],
   "corporateActions": {
@@ -16186,9 +16195,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

@@ -3,7 +3,7 @@
   "name": "Unilever",
   "market": "UK",
   "yahooSymbol": "ULVR.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 5110,
       "adjClose": 5110,
       "volume": 5230127
+    },
+    {
+      "date": "2026-12-31",
+      "open": 5070,
+      "high": 5088,
+      "low": 5070,
+      "close": 5074,
+      "adjClose": 5074,
+      "volume": 1767374
     }
   ],
   "corporateActions": {
@@ -16036,9 +16045,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

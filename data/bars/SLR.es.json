@@ -3,7 +3,7 @@
   "name": "Solaria",
   "market": "ES",
   "yahooSymbol": "SLR.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 14.420000076293945,
       "adjClose": 14.420000076293945,
       "volume": 486506
+    },
+    {
+      "date": "2026-12-31",
+      "open": 14.399999618530273,
+      "high": 14.510000228881836,
+      "low": 14.380000114440918,
+      "close": 14.414999961853027,
+      "adjClose": 14.414999961853027,
+      "volume": 635431
     }
   ],
   "corporateActions": {
@@ -16132,9 +16141,9 @@
     "dividends": []
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

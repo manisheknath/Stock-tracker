@@ -3,7 +3,7 @@
   "name": "Renault",
   "market": "FR",
   "yahooSymbol": "RNO.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 29,
       "adjClose": 29,
       "volume": 514158
+    },
+    {
+      "date": "2026-12-31",
+      "open": 28.860000610351562,
+      "high": 28.950000762939453,
+      "low": 28.1299991607666,
+      "close": 28.729999542236328,
+      "adjClose": 28.729999542236328,
+      "volume": 757798
     }
   ],
   "corporateActions": {
@@ -16167,9 +16176,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

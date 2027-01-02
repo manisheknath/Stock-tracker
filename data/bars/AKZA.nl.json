@@ -3,7 +3,7 @@
   "name": "AkzoNobel",
   "market": "NL",
   "yahooSymbol": "AKZA.AS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 67.26000213623047,
       "adjClose": 67.26000213623047,
       "volume": 245835
+    },
+    {
+      "date": "2026-12-31",
+      "open": 67.16000366210938,
+      "high": 67.18000030517578,
+      "low": 66.9000015258789,
+      "close": 67.04000091552734,
+      "adjClose": 67.04000091552734,
+      "volume": 165442
     }
   ],
   "corporateActions": {
@@ -16207,9 +16216,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

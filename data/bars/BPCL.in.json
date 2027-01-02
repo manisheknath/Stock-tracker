@@ -3,7 +3,7 @@
   "name": "Bharat Petroleum",
   "market": "IN",
   "yahooSymbol": "BPCL.NS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15594,6 +15594,15 @@
       "close": 296,
       "adjClose": 296,
       "volume": 3906651
+    },
+    {
+      "date": "2026-12-31",
+      "open": 294.25,
+      "high": 295.20001220703125,
+      "low": 291,
+      "close": 295,
+      "adjClose": 295,
+      "volume": 3262818
     }
   ],
   "corporateActions": {
@@ -15665,9 +15674,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1732,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

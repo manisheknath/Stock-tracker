@@ -3,7 +3,7 @@
   "name": "Sacyr",
   "market": "ES",
   "yahooSymbol": "SCYR.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 4.5960001945495605,
       "adjClose": 4.5960001945495605,
       "volume": 1108584
+    },
+    {
+      "date": "2026-12-31",
+      "open": 4.579999923706055,
+      "high": 4.5879998207092285,
+      "low": 4.556000232696533,
+      "close": 4.576000213623047,
+      "adjClose": 4.576000213623047,
+      "volume": 705542
     }
   ],
   "corporateActions": {
@@ -16196,9 +16205,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

@@ -3,7 +3,7 @@
   "name": "Pernod Ricard",
   "market": "FR",
   "yahooSymbol": "RI.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 67.33999633789062,
       "adjClose": 67.33999633789062,
       "volume": 322501
+    },
+    {
+      "date": "2026-12-31",
+      "open": 66.77999877929688,
+      "high": 67.13999938964844,
+      "low": 66.44000244140625,
+      "close": 67.13999938964844,
+      "adjClose": 67.13999938964844,
+      "volume": 248054
     }
   ],
   "corporateActions": {
@@ -16207,9 +16216,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

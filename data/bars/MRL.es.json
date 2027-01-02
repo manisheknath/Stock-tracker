@@ -3,7 +3,7 @@
   "name": "Merlin Properties",
   "market": "ES",
   "yahooSymbol": "MRL.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 11.520000457763672,
       "adjClose": 11.520000457763672,
       "volume": 837424
+    },
+    {
+      "date": "2026-12-31",
+      "open": 11.5,
+      "high": 11.5,
+      "low": 11.380000114440918,
+      "close": 11.420000076293945,
+      "adjClose": 11.420000076293945,
+      "volume": 899907
     }
   ],
   "corporateActions": {
@@ -16189,9 +16198,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

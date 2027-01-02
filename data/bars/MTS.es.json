@@ -3,7 +3,7 @@
   "name": "ArcelorMittal",
   "market": "ES",
   "yahooSymbol": "MTS.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 57.58000183105469,
       "adjClose": 57.58000183105469,
       "volume": 80453
+    },
+    {
+      "date": "2026-12-31",
+      "open": 57.5,
+      "high": 57.7400016784668,
+      "low": 56.52000045776367,
+      "close": 57.2599983215332,
+      "adjClose": 57.2599983215332,
+      "volume": 123159
     }
   ],
   "corporateActions": {
@@ -16181,9 +16190,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

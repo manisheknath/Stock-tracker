@@ -3,7 +3,7 @@
   "name": "Union Bank of India",
   "market": "IN",
   "yahooSymbol": "UNIONBANK.NS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15594,6 +15594,15 @@
       "close": 198.4600067138672,
       "adjClose": 198.4600067138672,
       "volume": 18000388
+    },
+    {
+      "date": "2026-12-31",
+      "open": 198.3000030517578,
+      "high": 198.3000030517578,
+      "low": 193.8300018310547,
+      "close": 197.14999389648438,
+      "adjClose": 197.14999389648438,
+      "volume": 8471128
     }
   ],
   "corporateActions": {
@@ -15622,9 +15631,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1732,
+    "barsAvailable": 1733,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 94
   }
 }

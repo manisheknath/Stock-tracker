@@ -3,7 +3,7 @@
   "name": "Inditex",
   "market": "ES",
   "yahooSymbol": "ITX.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 59.70000076293945,
       "adjClose": 59.70000076293945,
       "volume": 841613
+    },
+    {
+      "date": "2026-12-31",
+      "open": 59.540000915527344,
+      "high": 59.540000915527344,
+      "low": 59.040000915527344,
+      "close": 59.400001525878906,
+      "adjClose": 59.400001525878906,
+      "volume": 673129
     }
   ],
   "corporateActions": {
@@ -16185,9 +16194,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

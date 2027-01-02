@@ -3,7 +3,7 @@
   "name": "RELX",
   "market": "NL",
   "yahooSymbol": "REN.AS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Amsterdam",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 40.52000045776367,
       "adjClose": 40.52000045776367,
       "volume": 587686
+    },
+    {
+      "date": "2026-12-31",
+      "open": 40.400001525878906,
+      "high": 40.47999954223633,
+      "low": 40.2400016784668,
+      "close": 40.36000061035156,
+      "adjClose": 40.36000061035156,
+      "volume": 256755
     }
   ],
   "corporateActions": {
@@ -16207,9 +16216,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

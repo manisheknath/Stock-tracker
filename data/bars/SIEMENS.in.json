@@ -3,7 +3,7 @@
   "name": "Siemens",
   "market": "IN",
   "yahooSymbol": "SIEMENS.NS",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "INR",
   "exchange": "NSE",
   "bars": [
@@ -15585,6 +15585,15 @@
       "close": 3745.39990234375,
       "adjClose": 3745.39990234375,
       "volume": 93589
+    },
+    {
+      "date": "2026-12-31",
+      "open": 3735.5,
+      "high": 3796,
+      "low": 3687,
+      "close": 3781.300048828125,
+      "adjClose": 3781.300048828125,
+      "volume": 106246
     }
   ],
   "corporateActions": {
@@ -15621,9 +15630,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1731,
+    "barsAvailable": 1732,
     "firstDate": "2020-01-01",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 95
   }
 }

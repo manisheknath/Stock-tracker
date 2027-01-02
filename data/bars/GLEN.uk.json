@@ -3,7 +3,7 @@
   "name": "Glencore",
   "market": "UK",
   "yahooSymbol": "GLEN.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15882,6 +15882,15 @@
       "close": 491.25,
       "adjClose": 491.25,
       "volume": 20724341
+    },
+    {
+      "date": "2026-12-31",
+      "open": 528.7999877929688,
+      "high": 530.2000122070312,
+      "low": 516.7000122070312,
+      "close": 517.9000244140625,
+      "adjClose": 517.9000244140625,
+      "volume": 23179947
     }
   ],
   "corporateActions": {
@@ -15938,9 +15947,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1764,
+    "barsAvailable": 1765,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 61
   }
 }

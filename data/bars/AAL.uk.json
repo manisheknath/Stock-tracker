@@ -3,7 +3,7 @@
   "name": "Anglo American plc",
   "market": "UK",
   "yahooSymbol": "AAL.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 3201,
       "adjClose": 3201,
       "volume": 1600564
+    },
+    {
+      "date": "2026-12-31",
+      "open": 3389,
+      "high": 3402.8759765625,
+      "low": 3333,
+      "close": 3355,
+      "adjClose": 3355,
+      "volume": 3043676
     }
   ],
   "corporateActions": {
@@ -15980,9 +15989,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

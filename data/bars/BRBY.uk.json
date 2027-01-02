@@ -3,7 +3,7 @@
   "name": "Burberry Group",
   "market": "UK",
   "yahooSymbol": "BRBY.L",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "GBp",
   "exchange": "LSE",
   "bars": [
@@ -15909,6 +15909,15 @@
       "close": 982.5999755859375,
       "adjClose": 982.5999755859375,
       "volume": 1247618
+    },
+    {
+      "date": "2026-12-31",
+      "open": 972.2000122070312,
+      "high": 979,
+      "low": 962.5999755859375,
+      "close": 975.4000244140625,
+      "adjClose": 975.4000244140625,
+      "volume": 1433873
     }
   ],
   "corporateActions": {
@@ -15945,9 +15954,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1767,
+    "barsAvailable": 1768,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 58
   }
 }

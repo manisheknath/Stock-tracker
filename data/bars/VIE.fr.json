@@ -3,7 +3,7 @@
   "name": "Veolia",
   "market": "FR",
   "yahooSymbol": "VIE.PA",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "Paris",
   "bars": [
@@ -16143,6 +16143,15 @@
       "close": 35.709999084472656,
       "adjClose": 35.709999084472656,
       "volume": 803836
+    },
+    {
+      "date": "2026-12-31",
+      "open": 35.63999938964844,
+      "high": 35.63999938964844,
+      "low": 35.279998779296875,
+      "close": 35.4900016784668,
+      "adjClose": 35.4900016784668,
+      "volume": 496460
     }
   ],
   "corporateActions": {
@@ -16179,9 +16188,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1793,
+    "barsAvailable": 1794,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 32
   }
 }

@@ -3,7 +3,7 @@
   "name": "Redeia Corporación",
   "market": "ES",
   "yahooSymbol": "RED.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 17.010000228881836,
       "adjClose": 17.010000228881836,
       "volume": 725109
+    },
+    {
+      "date": "2026-12-31",
+      "open": 16.969999313354492,
+      "high": 16.969999313354492,
+      "low": 16.860000610351562,
+      "close": 16.959999084472656,
+      "adjClose": 16.959999084472656,
+      "volume": 363648
     }
   ],
   "corporateActions": {
@@ -16189,9 +16198,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

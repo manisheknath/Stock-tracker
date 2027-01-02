@@ -3,7 +3,7 @@
   "name": "International Airlines Group",
   "market": "ES",
   "yahooSymbol": "IAG.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 5.550000190734863,
       "adjClose": 5.550000190734863,
       "volume": 3278787
+    },
+    {
+      "date": "2026-12-31",
+      "open": 5.495999813079834,
+      "high": 5.510000228881836,
+      "low": 5.461999893188477,
+      "close": 5.50600004196167,
+      "adjClose": 5.50600004196167,
+      "volume": 2148559
     }
   ],
   "corporateActions": {
@@ -16153,9 +16162,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }

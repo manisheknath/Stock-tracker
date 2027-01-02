@@ -3,7 +3,7 @@
   "name": "Logista",
   "market": "ES",
   "yahooSymbol": "LOG.MC",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "currency": "EUR",
   "exchange": "MCE",
   "bars": [
@@ -16125,6 +16125,15 @@
       "close": 37.58000183105469,
       "adjClose": 37.58000183105469,
       "volume": 133202
+    },
+    {
+      "date": "2026-12-31",
+      "open": 37.68000030517578,
+      "high": 37.68000030517578,
+      "low": 37.36000061035156,
+      "close": 37.65999984741211,
+      "adjClose": 37.65999984741211,
+      "volume": 74600
     }
   ],
   "corporateActions": {
@@ -16189,9 +16198,9 @@
     ]
   },
   "dataQuality": {
-    "barsAvailable": 1791,
+    "barsAvailable": 1792,
     "firstDate": "2020-01-02",
-    "lastDate": "2026-12-30",
+    "lastDate": "2026-12-31",
     "gaps": 34
   }
 }
